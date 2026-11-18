@@ -1,3 +1,5 @@
+import { vendorSpendReadSql } from "../services/vendorSpendRead.js";
+import { withVendorRead, vendorReadFailure } from "../services/vendorReadBudget.js";
 import { runResumableMoneyImports } from "../services/resumableMoneyImports.service.js";
 import { readMoneyImportCoverage } from "../services/moneyImportCoverage.js";
 import {financeElectionCycle} from "../utils/financeElectionCycle.js";
@@ -405,7 +407,7 @@ router.post("/sync", requirePlatformOperator, async (req, res) => {
 
 router.get("/spend", async (req, res) => {
   try {
-    await ensureVendorFecTables();
+    const payload = await withVendorRead(pool, async (db) => {
 
     // Page reads never trigger provider imports.
 
@@ -427,8 +429,8 @@ router.get("/spend", async (req, res) => {
 
     const whereSql = getWhereSql();
 
-    const vendorResult = await pool.query(
-      `
+    const vendorResult = await db.query(
+      vendorSpendReadSql(`
         SELECT
           vendor_name,
           MIN(payee_name) AS payee_name,
@@ -448,12 +450,12 @@ router.get("/spend", async (req, res) => {
         GROUP BY vendor_name
         ORDER BY contract_value DESC, vendor_name ASC
         LIMIT $5
-      `,
+      `),
       values
     );
 
-    const categoryResult = await pool.query(
-      `
+    const categoryResult = await db.query(
+      vendorSpendReadSql(`
         SELECT
           COALESCE(category, 'Campaign Operations') AS category,
           COUNT(DISTINCT vendor_name)::int AS vendor_count,
@@ -464,12 +466,12 @@ router.get("/spend", async (req, res) => {
         GROUP BY category
         ORDER BY total_amount DESC
         LIMIT 20
-      `,
+      `),
       values.slice(0, 4)
     );
 
-    const stateResult = await pool.query(
-      `
+    const stateResult = await db.query(
+      vendorSpendReadSql(`
         SELECT
           COALESCE(state, payee_state, 'National') AS state,
           COUNT(DISTINCT vendor_name)::int AS vendor_count,
@@ -480,12 +482,12 @@ router.get("/spend", async (req, res) => {
         GROUP BY COALESCE(state, payee_state, 'National')
         ORDER BY total_amount DESC
         LIMIT 50
-      `,
+      `),
       values.slice(0, 4)
     );
 
-    const committeeResult = await pool.query(
-      `
+    const committeeResult = await db.query(
+      vendorSpendReadSql(`
         SELECT
           committee_id,
           COALESCE(committee_name, 'Unknown Committee') AS committee_name,
@@ -497,7 +499,7 @@ router.get("/spend", async (req, res) => {
         GROUP BY committee_id, committee_name
         ORDER BY total_amount DESC
         LIMIT 25
-      `,
+      `),
       values.slice(0, 4)
     );
 
@@ -577,9 +579,9 @@ router.get("/spend", async (req, res) => {
       due: gap.severity === "High" ? "Today" : "This Week",
     }));
 
-    res.json({
+    return {
       cycle: financeElectionCycle(cycle),
-      import_coverage: await readMoneyImportCoverage(pool,"vendors",financeElectionCycle(cycle)),
+      import_coverage: await readMoneyImportCoverage(db,"vendors",financeElectionCycle(cycle)),
       results,
       vendors: results,
       rows: results,
@@ -634,12 +636,13 @@ router.get("/spend", async (req, res) => {
       },
 
       _live_fec: true,
+    };
     });
+    res.json(payload);
   } catch (error) {
-    console.error("Vendor FEC spend failed:", error);
-    res.status(error.statusCode || 500).json({
-      error: error.message || "Failed to load FEC vendor spending",
-    });
+    const failure = vendorReadFailure(error);
+    console.error("Vendor FEC spend failed:", { code: error.code || "UNKNOWN" });
+    res.status(failure.status).json(failure.body);
   }
 });
 
