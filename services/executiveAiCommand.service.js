@@ -318,16 +318,7 @@ export async function seedExecutiveAiCommand(workspaceId = 1) {
 
 export async function getExecutiveAiCommand(workspaceId = 1) {
   try {
-    await ensureExecutiveAiCommandSchema(pool);
 
-    const existing = await pool.query(
-      `SELECT id FROM executive_ai_command_briefs WHERE workspace_id = $1 LIMIT 1`,
-      [workspaceId]
-    );
-
-    if (!existing.rows.length) {
-      await seedExecutiveAiCommand(workspaceId);
-    }
 
     const [briefResult, missionsResult, actionsResult, timelineResult] = await Promise.all([
       pool.query(
@@ -389,6 +380,8 @@ export async function getExecutiveAiCommand(workspaceId = 1) {
     };
 
     return {
+      source: "stored-command-records",
+      provenance: "Stored records may include historical sample data; not independently verified live intelligence.",
       summary,
       brief,
       missions,
@@ -396,7 +389,7 @@ export async function getExecutiveAiCommand(workspaceId = 1) {
     };
   } catch (error) {
     console.error("[Executive AI Command] service fallback:", error);
-    return fallbackData(workspaceId);
+    throw error;
   }
 }
 
@@ -444,19 +437,9 @@ export async function generateExecutiveAiMission(workspaceId = 1, payload = {}) 
   };
 }
 
-export async function getExecutiveAiCommandHealth() {
-  await ensureExecutiveAiCommandSchema(pool);
-
-  const result = await pool.query(`
-    SELECT COUNT(*)::int AS brief_count, MAX(updated_at) AS last_updated
-    FROM executive_ai_command_briefs
-  `);
-
-  return {
-    ok: true,
-    service: "executive-ai-command-platform",
-    brief_count: result.rows[0]?.brief_count || 0,
-    last_updated: result.rows[0]?.last_updated || null,
-    timestamp: new Date().toISOString(),
-  };
+export async function getExecutiveAiCommandHealth(workspaceId) {
+  const data = await getExecutiveAiCommand(workspaceId);
+  return { ok: true, service: "executive-ai-command-platform", workspace_id: workspaceId,
+    brief_count: data.summary.activeCommandBriefs, source: data.source,
+    timestamp: new Date().toISOString() };
 }

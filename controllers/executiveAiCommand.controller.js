@@ -1,100 +1,42 @@
-import {
-  getExecutiveAiCommand,
-  seedExecutiveAiCommand,
-  generateExecutiveAiMission,
-  getExecutiveAiCommandHealth,
-} from "../services/executiveAiCommand.service.js";
+import { getExecutiveAiCommand, getExecutiveAiCommandHealth } from "../services/executiveAiCommand.service.js";
+import { assertOwnedWorkspace, currentFirmId } from "../middleware/authorization.middleware.js";
 
-function workspaceIdFrom(req) {
-  return Number(req.query?.workspace_id || req.body?.workspace_id || req.user?.workspace_id || 1);
+function parseWorkspace(value) {
+  const text = String(value ?? "");
+  return /^[1-9]\d*$/.test(text) && Number.isSafeInteger(Number(text)) ? Number(text) : null;
 }
-
-export async function getExecutiveAiCommandController(req, res) {
+async function ownedWorkspace(req, res) {
+  const firm = currentFirmId(req);
+  if (!firm) { res.status(403).json({ ok: false, error: "Firm access required" }); return null; }
+  const queryId = req.query?.workspace_id;
+  const bodyId = req.body?.workspace_id;
+  if (queryId != null && bodyId != null && String(queryId) !== String(bodyId)) {
+    res.status(400).json({ ok: false, error: "Conflicting workspace IDs" }); return null;
+  }
+  const id = parseWorkspace(queryId ?? bodyId);
+  if (!id) { res.status(400).json({ ok: false, error: "Explicit workspace_id required" }); return null; }
+  if (!(await assertOwnedWorkspace(id, firm))) {
+    res.status(404).json({ ok: false, error: "Workspace unavailable" }); return null;
+  }
+  return id;
+}
+async function read(req, res, health) {
   try {
-    const workspaceId = workspaceIdFrom(req);
-    const data = await getExecutiveAiCommand(workspaceId);
-
-    res.json({
-      ok: true,
-      workspace_id: workspaceId,
-      ...data,
-    });
-  } catch (error) {
-    console.error("[Executive AI Command] GET failed:", error);
-
-    res.status(200).json({
-      ok: false,
-      workspace_id: workspaceIdFrom(req),
-      error: "Executive AI Command fallback returned after backend error.",
-      summary: {
-        activeCommandBriefs: 0,
-        activeExecutiveMissions: 0,
-        queuedApprovalActions: 0,
-        nationalReadinessPercentage: 0,
-        aiConfidencePercentage: 0,
-        executionRiskPercentage: 0,
-      },
-      brief: null,
-      missions: [],
-      timeline: [],
-    });
+    const id = await ownedWorkspace(req, res);
+    if (!id) return;
+    const data = health ? await getExecutiveAiCommandHealth(id) : await getExecutiveAiCommand(id);
+    return res.json({ ...data, ok: true, workspace_id: id });
+  } catch {
+    return res.status(503).json({ ok: false, error: "Executive command data unavailable. No sample results substituted." });
   }
 }
-
-export async function seedExecutiveAiCommandController(req, res) {
+export function getExecutiveAiCommandController(req, res) { return read(req, res, false); }
+export function getExecutiveAiCommandHealthController(req, res) { return read(req, res, true); }
+async function unavailableMutation(req, res) {
   try {
-    const workspaceId = workspaceIdFrom(req);
-    const result = await seedExecutiveAiCommand(workspaceId);
-
-    res.json({
-      ok: true,
-      workspace_id: workspaceId,
-      ...result,
-    });
-  } catch (error) {
-    console.error("[Executive AI Command] SEED failed:", error);
-
-    res.status(200).json({
-      ok: false,
-      workspace_id: workspaceIdFrom(req),
-      error: "Seed failed, but route remained stable.",
-    });
-  }
+    if (!(await ownedWorkspace(req, res))) return;
+    return res.status(409).json({ ok: false, error: "Sample seeding and template generation are disabled. No records changed." });
+  } catch { return res.status(503).json({ ok: false, error: "Workspace validation unavailable" }); }
 }
-
-export async function generateExecutiveAiMissionController(req, res) {
-  try {
-    const workspaceId = workspaceIdFrom(req);
-    const result = await generateExecutiveAiMission(workspaceId, req.body || {});
-
-    res.json({
-      ok: true,
-      workspace_id: workspaceId,
-      ...result,
-    });
-  } catch (error) {
-    console.error("[Executive AI Command] GENERATE failed:", error);
-
-    res.status(200).json({
-      ok: false,
-      workspace_id: workspaceIdFrom(req),
-      error: "Mission generation failed, but route remained stable.",
-    });
-  }
-}
-
-export async function getExecutiveAiCommandHealthController(req, res) {
-  try {
-    const data = await getExecutiveAiCommandHealth();
-    res.json(data);
-  } catch (error) {
-    console.error("[Executive AI Command] HEALTH failed:", error);
-
-    res.status(200).json({
-      ok: false,
-      service: "executive-ai-command-platform",
-      error: "Health check fallback returned after backend error.",
-      timestamp: new Date().toISOString(),
-    });
-  }
-}
+export const seedExecutiveAiCommandController = unavailableMutation;
+export const generateExecutiveAiMissionController = unavailableMutation;
