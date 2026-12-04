@@ -15,7 +15,7 @@ test('actual monitor warns on held stale progress but retains genuine errors',as
  for(const last_error of [null,'REAL_ERROR']){
   let report;
   const client={query:async sql=>({rows:sql.startsWith('SELECT')?[{lane:'political-money',cycle:2026,scope_key:'national',status:'paused',updated_at:'2026-01-01',held_at:'today',hold_reason:'Deferred',last_error}]:[]}),release(){}};
-  const context=vm.createContext({heldScopeWarning,moneyRefreshIntervals:()=>({}),moneyRefreshDecision:()=>({}),pool:{connect:async()=>client,end:async()=>{}},Date,process:{exitCode:0},console:{log:v=>report=JSON.parse(v),error(){}}});
+  const context=vm.createContext({acknowledgedMoneyFailure:async()=>false,heldScopeWarning,moneyRefreshIntervals:()=>({}),moneyRefreshDecision:()=>({}),pool:{connect:async()=>client,end:async()=>{}},Date,process:{exitCode:0},console:{log:v=>report=JSON.parse(v),error(){}}});
   await vm.runInContext('(async()=>{'+source+'})()',context);
   assert.equal(report.alerts.length,last_error?1:0);
   assert.match(report.warnings[0],/intentionally held/);

@@ -1,10 +1,11 @@
+import {acknowledgedMoneyFailure} from '../services/moneyFailureSupersession.js';
 import 'dotenv/config';
 import {pool} from '../db/pool.js';
 import {heldScopeWarning} from '../services/moneyScopeHold.js';
 import {moneyRefreshIntervals,moneyRefreshDecision} from '../services/moneyStoragePolicy.js';
 const client=await pool.connect();
 try{
- await client.query('BEGIN READ ONLY');
+ await client.query('BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY');
  const r=await client.query(`SELECT c.lane,c.cycle,c.scope_key,c.published_at,c.needs_scores,
  s.status,s.pages,s.records,s.last_error,s.updated_at,s.completed_at,s.cutoff::text,p.cutoff::text AS published_cutoff,
  h.held_at,h.reason AS hold_reason
@@ -21,7 +22,10 @@ try{
   if(holdWarning){
     row.next_due_at=null;
     warnings.push(holdWarning);
-    if(row.last_error)alerts.push(`${label}: ${row.last_error}`);
+    if(row.last_error){
+      if(await acknowledgedMoneyFailure(client,row))warnings.push(`${label}: historical failure acknowledged as superseded; original error preserved`);
+      else if(row.last_error)alerts.push(`${label}: ${row.last_error}`);
+    }
     if(row.needs_scores)warnings.push(`${label}: score rebuild pending`);
     continue;
   }
