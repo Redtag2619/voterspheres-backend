@@ -1,3 +1,4 @@
+import { normalizeCandidateWebsite } from "./candidateWebsiteUrl.js";
 import pool from "../config/database.js";
 import { enrichCandidateWithFecCommitteeContact } from "./fec.service.js";
 
@@ -30,10 +31,7 @@ function unique(values = []) {
 }
 
 function safeUrl(value) {
-  const next = clean(value);
-  if (!next) return null;
-  if (next.startsWith("http://") || next.startsWith("https://")) return next;
-  return `https://${next}`;
+  return normalizeCandidateWebsite(value);
 }
 
 function normalizeEmail(value) {
