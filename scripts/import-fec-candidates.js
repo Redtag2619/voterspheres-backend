@@ -1,20 +1,17 @@
+import "dotenv/config";
+import {createFecHttpClient} from "../services/fecHttpClient.js";
 import pool from "../config/database.js";
+import {directoryCycles, dedupeCandidateCycles, checkCandidateCycleStorage} from "./lib/candidateDirectoryIdentity.mjs";
 
 const FEC_API_KEY = process.env.FEC_API_KEY;
 const FEC_BASE_URL = process.env.FEC_BASE_URL || "https://api.open.fec.gov/v1";
-const FEC_CYCLES = (process.env.FEC_CYCLES || "2026,2024")
-  .split(",")
-  .map((v) => Number(v.trim()))
-  .filter(Boolean);
+const FEC_CYCLES = directoryCycles(process.env.FEC_CYCLES || "2026,2024");
 
 const PER_PAGE = Math.min(Math.max(Number(process.env.FEC_PER_PAGE || 100), 1), 100);
 const ACTIVE_ONLY = String(process.env.FEC_ACTIVE_ONLY || "true") === "true";
 const DRY_RUN = String(process.env.FEC_DRY_RUN || "false") === "true";
 
-if (!FEC_API_KEY) {
-  console.error("Missing FEC_API_KEY in environment");
-  process.exit(1);
-}
+
 
 function clean(value) {
   if (value === undefined || value === null) return null;
@@ -155,42 +152,10 @@ function normalizeCandidate(record, cycle) {
   };
 }
 
-async function ensureSchema() {
-  await pool.query(`
-    ALTER TABLE candidates
-    ADD COLUMN IF NOT EXISTS fec_candidate_id TEXT
-  `);
-
-  await pool.query(`
-    CREATE UNIQUE INDEX IF NOT EXISTS idx_candidates_fec_candidate_id
-    ON candidates(fec_candidate_id)
-  `);
-}
-
+// Share one serialized, paced, bounded-retry client across every page and cycle.
+const requestDirectory = createFecHttpClient();
 async function fetchJson(url) {
-  const response = await fetch(url, {
-    headers: {
-      "User-Agent": "VoterSpheres/1.0 (+https://voterspheres.org)",
-      Accept: "application/json"
-    }
-  });
-
-  const text = await response.text();
-  let data = null;
-
-  try {
-    data = text ? JSON.parse(text) : null;
-  } catch {
-    data = null;
-  }
-
-  if (!response.ok) {
-    throw new Error(
-      `FEC request failed ${response.status}: ${data?.message || text || "Unknown error"}`
-    );
-  }
-
-  return data;
+  return requestDirectory(url);
 }
 
 function buildCandidatesUrl({ cycle, page }) {
@@ -217,11 +182,20 @@ async function fetchCycleCandidates(cycle) {
     const url = buildCandidatesUrl({ cycle, page });
     console.log(`Fetching FEC cycle ${cycle}, page ${page}...`);
 
-    const payload = await fetchJson(url);
-    const results = Array.isArray(payload?.results) ? payload.results : [];
-    const pagination = payload?.pagination || {};
-
-    totalPages = Number(pagination.pages || 1);
+    let payload;
+    try {
+      payload = await fetchJson(url);
+    } catch (error) {
+      error.cycle = cycle;
+      error.page = page;
+      throw error;
+    }
+    const declaredPages = Number(payload?.pagination?.pages);
+    if (!Array.isArray(payload?.results) || !payload?.pagination || !Number.isInteger(declaredPages) || declaredPages < 0 || payload.results.length > PER_PAGE || (declaredPages === 0 && payload.results.length)) {
+      throw Object.assign(new Error("Invalid FEC directory page"), {code:"INVALID_FEC_DIRECTORY_PAGE",cycle,page});
+    }
+    const results = payload.results;
+    totalPages = declaredPages;
 
     for (const row of results) {
       all.push(normalizeCandidate(row, cycle));
@@ -277,7 +251,7 @@ async function upsertCandidate(candidate) {
       $1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,
       $20,$21,$22,$23,$24,$25,$26,$27,$28,$29,$30,$31,$32,$33,$34,NOW()
     )
-    ON CONFLICT (fec_candidate_id, election_year)
+    ON CONFLICT (fec_candidate_id, election_year) WHERE fec_candidate_id IS NOT NULL
     DO UPDATE SET
       full_name = COALESCE(EXCLUDED.full_name, candidates.full_name),
       name = COALESCE(EXCLUDED.name, candidates.name),
@@ -288,11 +262,9 @@ async function upsertCandidate(candidate) {
       state = COALESCE(EXCLUDED.state, candidates.state),
       state_code = COALESCE(EXCLUDED.state_code, candidates.state_code),
       election = COALESCE(EXCLUDED.election, candidates.election),
-      election_year = COALESCE(EXCLUDED.election_year, candidates.election_year),
       election_type = COALESCE(EXCLUDED.election_type, candidates.election_type),
       campaign_status = COALESCE(EXCLUDED.campaign_status, candidates.campaign_status),
       incumbent = COALESCE(EXCLUDED.incumbent, candidates.incumbent),
-      contact_source = 'fec_import',
       updated_at = NOW()
     RETURNING id, fec_candidate_id, full_name
   `;
@@ -338,37 +310,22 @@ async function upsertCandidate(candidate) {
   return result.rows[0];
 }
 
-function dedupeByFecId(candidates) {
-  const map = new Map();
-
-  for (const candidate of candidates) {
-    if (!candidate.fec_candidate_id) continue;
-
-    const existing = map.get(candidate.fec_candidate_id);
-    if (!existing) {
-      map.set(candidate.fec_candidate_id, candidate);
-      continue;
-    }
-
-    const existingYear = Number(existing.election_year || 0);
-    const currentYear = Number(candidate.election_year || 0);
-
-    if (currentYear >= existingYear) {
-      map.set(candidate.fec_candidate_id, candidate);
-    }
-  }
-
-  return [...map.values()];
-}
-
 async function main() {
+  const args = process.argv.slice(2);
+  if (args.some(arg => arg !== "--check-storage")) throw Object.assign(new Error("Unsupported argument; configure imports with FEC_CYCLES and FEC_DRY_RUN."), {code:"INVALID_DIRECTORY_ARGUMENT"});
+  if (args.includes("--check-storage")) {
+    console.log(JSON.stringify(await checkCandidateCycleStorage(pool), null, 2));
+    return;
+  }
+  if (!FEC_API_KEY) throw Object.assign(new Error("Missing FEC_API_KEY"), {code:"FEC_KEY_MISSING"});
   console.log("Starting FEC candidate import...");
   console.log(`Cycles: ${FEC_CYCLES.join(", ")}`);
   console.log(`Per page: ${PER_PAGE}`);
   console.log(`Active only: ${ACTIVE_ONLY}`);
   console.log(`Dry run: ${DRY_RUN}`);
 
-  await ensureSchema();
+  // Never install or alter schema from an importer. Preview does not query the database.
+  if (!DRY_RUN) await checkCandidateCycleStorage(pool);
 
   const imported = [];
   for (const cycle of FEC_CYCLES) {
@@ -377,13 +334,13 @@ async function main() {
     imported.push(...cycleCandidates);
   }
 
-  const deduped = dedupeByFecId(imported);
-  console.log(`Deduped to ${deduped.length} unique FEC candidates`);
+  const deduped = dedupeCandidateCycles(imported);
+  console.log(`Deduped to ${deduped.length} unique candidate-cycle records`);
 
   if (DRY_RUN) {
     console.log("Dry run complete. Sample:");
     console.log(JSON.stringify(deduped.slice(0, 10), null, 2));
-    process.exit(0);
+    return;
   }
 
   let inserted = 0;
@@ -406,13 +363,10 @@ async function main() {
   console.log(`Imported/updated: ${inserted}`);
   console.log(`Failed: ${failed}`);
 
-  await pool.end();
+  if (failed) process.exitCode = 1;
 }
 
-main().catch(async (error) => {
-  console.error("Fatal import error:", error);
-  try {
-    await pool.end();
-  } catch {}
-  process.exit(1);
-});
+main().catch(error => {
+  console.error(JSON.stringify({ok:false, code:error.code || "DIRECTORY_IMPORT_FAILED", provider_status:error.providerStatus ?? null, attempts:error.attempts ?? null, cycle:error.cycle ?? null, page:error.page ?? null}));
+  process.exitCode = 1;
+}).finally(() => pool.end());
