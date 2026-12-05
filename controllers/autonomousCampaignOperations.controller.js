@@ -1,100 +1,42 @@
-import {
-  getAutonomousCampaignOperations,
-  seedAutonomousCampaignOperations,
-  generateAutonomousOperationPlan,
-  getAutonomousCampaignOperationsHealth,
-} from "../services/autonomousCampaignOperations.service.js";
+import { getAutonomousCampaignOperations, getAutonomousCampaignOperationsHealth } from "../services/autonomousCampaignOperations.service.js";
+import { assertOwnedWorkspace, currentFirmId } from "../middleware/authorization.middleware.js";
 
-function workspaceIdFrom(req) {
-  return Number(req.query?.workspace_id || req.body?.workspace_id || req.user?.workspace_id || 1);
+function parseWorkspace(value) {
+  const text = String(value ?? "");
+  return /^[1-9]\d*$/.test(text) && Number.isSafeInteger(Number(text)) ? Number(text) : null;
 }
-
-export async function getAutonomousCampaignOperationsController(req, res) {
+async function ownedWorkspace(req, res) {
+  const firm = currentFirmId(req);
+  if (!firm) { res.status(403).json({ ok: false, error: "Firm access required" }); return null; }
+  const queryId = req.query?.workspace_id;
+  const bodyId = req.body?.workspace_id;
+  if (queryId != null && bodyId != null && String(queryId) !== String(bodyId)) {
+    res.status(400).json({ ok: false, error: "Conflicting workspace IDs" }); return null;
+  }
+  const id = parseWorkspace(queryId ?? bodyId);
+  if (!id) { res.status(400).json({ ok: false, error: "Explicit workspace_id required" }); return null; }
+  if (!(await assertOwnedWorkspace(id, firm))) {
+    res.status(404).json({ ok: false, error: "Workspace unavailable" }); return null;
+  }
+  return id;
+}
+async function read(req, res, health) {
   try {
-    const workspaceId = workspaceIdFrom(req);
-    const data = await getAutonomousCampaignOperations(workspaceId);
-
-    res.json({
-      ok: true,
-      workspace_id: workspaceId,
-      ...data,
-    });
-  } catch (error) {
-    console.error("[Autonomous Campaign Operations] GET failed:", error);
-
-    res.status(200).json({
-      ok: false,
-      workspace_id: workspaceIdFrom(req),
-      error: "Autonomous Campaign Operations fallback returned after backend error.",
-      summary: {
-        activeOperationPlans: 0,
-        queuedAutonomousTasks: 0,
-        highPriorityAlerts: 0,
-        averageAutomationReadinessPercentage: 0,
-        averageOperationalImpactPercentage: 0,
-        averageExecutionRiskPercentage: 0,
-      },
-      plans: [],
-      alerts: [],
-      playbooks: [],
-    });
+    const id = await ownedWorkspace(req, res);
+    if (!id) return;
+    const data = health ? await getAutonomousCampaignOperationsHealth(id) : await getAutonomousCampaignOperations(id);
+    return res.json({ ...data, ok: true, workspace_id: id });
+  } catch {
+    return res.status(503).json({ ok: false, error: "Autonomous operations data unavailable. No sample results substituted." });
   }
 }
-
-export async function seedAutonomousCampaignOperationsController(req, res) {
+export function getAutonomousCampaignOperationsController(req, res) { return read(req, res, false); }
+export function getAutonomousCampaignOperationsHealthController(req, res) { return read(req, res, true); }
+async function unavailableMutation(req, res) {
   try {
-    const workspaceId = workspaceIdFrom(req);
-    const result = await seedAutonomousCampaignOperations(workspaceId);
-
-    res.json({
-      ok: true,
-      workspace_id: workspaceId,
-      ...result,
-    });
-  } catch (error) {
-    console.error("[Autonomous Campaign Operations] SEED failed:", error);
-
-    res.status(200).json({
-      ok: false,
-      workspace_id: workspaceIdFrom(req),
-      error: "Seed failed, but route remained stable.",
-    });
-  }
+    if (!(await ownedWorkspace(req, res))) return;
+    return res.status(409).json({ ok: false, error: "Sample seeding and template generation are disabled. No records changed." });
+  } catch { return res.status(503).json({ ok: false, error: "Workspace validation unavailable" }); }
 }
-
-export async function generateAutonomousOperationPlanController(req, res) {
-  try {
-    const workspaceId = workspaceIdFrom(req);
-    const result = await generateAutonomousOperationPlan(workspaceId, req.body || {});
-
-    res.json({
-      ok: true,
-      workspace_id: workspaceId,
-      ...result,
-    });
-  } catch (error) {
-    console.error("[Autonomous Campaign Operations] GENERATE failed:", error);
-
-    res.status(200).json({
-      ok: false,
-      workspace_id: workspaceIdFrom(req),
-      error: "Plan generation failed, but route remained stable.",
-    });
-  }
-}
-
-export async function getAutonomousCampaignOperationsHealthController(req, res) {
-  try {
-    const data = await getAutonomousCampaignOperationsHealth();
-    res.json(data);
-  } catch (error) {
-    console.error("[Autonomous Campaign Operations] HEALTH failed:", error);
-
-    res.status(200).json({
-      ok: false,
-      service: "autonomous-campaign-operations",
-      error: "Health check fallback returned after backend error.",
-      timestamp: new Date().toISOString(),
-    });
-  }
-}
+export const seedAutonomousCampaignOperationsController = unavailableMutation;
+export const generateAutonomousOperationPlanController = unavailableMutation;

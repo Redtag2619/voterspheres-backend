@@ -308,17 +308,6 @@ export async function seedAutonomousCampaignOperations(workspaceId = 1) {
 
 export async function getAutonomousCampaignOperations(workspaceId = 1) {
   try {
-    await ensureAutonomousCampaignOperationsSchema(pool);
-
-    const existing = await pool.query(
-      `SELECT id FROM autonomous_operations_plans WHERE workspace_id = $1 LIMIT 1`,
-      [workspaceId]
-    );
-
-    if (!existing.rows.length) {
-      await seedAutonomousCampaignOperations(workspaceId);
-    }
-
     const [plansResult, tasksResult, alertsResult, playbooksResult] = await Promise.all([
       pool.query(
         `
@@ -383,6 +372,8 @@ export async function getAutonomousCampaignOperations(workspaceId = 1) {
     };
 
     return {
+      source: "stored-operations-records",
+      provenance: "Stored records may include historical sample or template data.",
       summary,
       plans,
       alerts: alertsResult.rows,
@@ -390,7 +381,7 @@ export async function getAutonomousCampaignOperations(workspaceId = 1) {
     };
   } catch (error) {
     console.error("[Autonomous Campaign Operations] service fallback:", error);
-    return fallbackData(workspaceId);
+    throw error;
   }
 }
 
@@ -445,19 +436,8 @@ export async function generateAutonomousOperationPlan(workspaceId = 1, payload =
   };
 }
 
-export async function getAutonomousCampaignOperationsHealth() {
-  await ensureAutonomousCampaignOperationsSchema(pool);
-
-  const result = await pool.query(`
-    SELECT COUNT(*)::int AS plan_count, MAX(updated_at) AS last_updated
-    FROM autonomous_operations_plans
-  `);
-
-  return {
-    ok: true,
-    service: "autonomous-campaign-operations",
-    plan_count: result.rows[0]?.plan_count || 0,
-    last_updated: result.rows[0]?.last_updated || null,
-    timestamp: new Date().toISOString(),
-  };
+export async function getAutonomousCampaignOperationsHealth(workspaceId) {
+ const data=await getAutonomousCampaignOperations(workspaceId);
+ return {ok:true,service:"autonomous-campaign-operations",workspace_id:workspaceId,source:data.source,
+   plan_count:data.plans.length,timestamp:new Date().toISOString()};
 }
