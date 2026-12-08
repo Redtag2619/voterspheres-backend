@@ -1,0 +1,583 @@
+{
+  "version": 1,
+  "researched_at": "2026-12-08",
+  "items": [
+    {
+      "directory_id": "web:majoritystrategies.com",
+      "name": "Majority Strategies",
+      "firm_name": "Majority Strategies",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://www.majoritystrategies.com/",
+      "email": null,
+      "phone": null,
+      "services": "Design, targeting, print production and mailing",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.majoritystrategies.com/services/print/"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://www.majoritystrategies.com/"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://www.majoritystrategies.com/contact/"
+        }
+      ],
+      "contact_status": "Website only",
+      "contact_delivery_verified": false,
+      "reach_note": "All 50 states claimed on firm website",
+      "identity_review_note": "",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:deliverstrategies.com",
+      "name": "Deliver Strategies",
+      "firm_name": "Deliver Strategies",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://www.deliverstrategies.com/",
+      "email": "info@deliverstrategies.com",
+      "phone": "703-341-4440",
+      "services": "Strategy, creative, analytics and mail execution",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.deliverstrategies.com/about"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://www.deliverstrategies.com/"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "Nationwide service claimed on firm website",
+      "identity_review_note": "Public contact address in Arlington VA; do not infer headquarters from PO box",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:strategygroup.com",
+      "name": "The Strategy Group",
+      "firm_name": "The Strategy Group",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://strategygroup.com/",
+      "email": "Info@strategygroup.com",
+      "phone": null,
+      "services": "Political direct mail, targeting and creative",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://strategygroup.com/"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://strategygroup.com/contact/"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "National firm; offices listed in Chicago Cleveland Washington DC and Los Angeles",
+      "identity_review_note": "Distinct from similarly named The Strategy Group Company / tsgco.com",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:missioncontrolinc.net",
+      "name": "Mission Control",
+      "firm_name": "Mission Control",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://www.missioncontrolinc.net/",
+      "email": null,
+      "phone": null,
+      "services": "Political mail messaging, creative and targeting",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.missioncontrolinc.net/why-our-clients-win"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://www.missioncontrolinc.net/contact"
+        }
+      ],
+      "contact_status": "Website only",
+      "contact_delivery_verified": false,
+      "reach_note": "Geographic coverage not independently established in this shortlist",
+      "identity_review_note": "Use public contact page; no email inferred",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:fp1.com",
+      "name": "FP1 Strategies",
+      "firm_name": "FP1 Strategies",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://fp1.com/",
+      "email": "fp1@fp1strategies.com",
+      "phone": "202-677-7060",
+      "services": "Voter-contact mail, creative, production and delivery tracking",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://fp1.com/services/direct-mail/"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://fp1.com/about/"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://fp1.com/contact/"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "Nationwide production options described by firm",
+      "identity_review_note": "",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:axiomstrategies.com",
+      "name": "Axiom Strategies",
+      "firm_name": "Axiom Strategies",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://axiomstrategies.com/",
+      "email": null,
+      "phone": null,
+      "services": "Full-service political consulting including persuasive direct mail",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://axiomstrategies.com/axiom-experience/"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://axiomstrategies.com/"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://axiomstrategies.com/contact/"
+        }
+      ],
+      "contact_status": "Website only",
+      "contact_delivery_verified": false,
+      "reach_note": "Campaign experience in all 50 states claimed by firm",
+      "identity_review_note": "Umbrella firm: check affiliates before creating separate vendor identities",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:oursobeychok.com",
+      "name": "Ourso Beychok",
+      "firm_name": "Ourso Beychok",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://www.oursobeychok.com/",
+      "email": null,
+      "phone": null,
+      "services": "Persuasion direct mail and strategic communications",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.oursobeychok.com/"
+        }
+      ],
+      "contact_status": "Website only",
+      "contact_delivery_verified": false,
+      "reach_note": "More than 20 states claimed by firm",
+      "identity_review_note": "National shortlist inclusion does not mean verified service availability in every state",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:marginofvictory.com",
+      "name": "Margin of Victory Partners",
+      "firm_name": "Margin of Victory Partners",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://www.marginofvictory.com/",
+      "email": null,
+      "phone": null,
+      "services": "Direct mail with emphasis on state legislative campaigns",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.marginofvictory.com/"
+        }
+      ],
+      "contact_status": "Website only",
+      "contact_delivery_verified": false,
+      "reach_note": "Service coverage by state not verified in this shortlist",
+      "identity_review_note": "Website brands business as Margin of Victory; legal entity name unverified",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:thepivot.com",
+      "name": "The Pivot Group",
+      "firm_name": "The Pivot Group",
+      "category": "Direct Mail",
+      "state": "DC",
+      "location_note": "Public office listed in Washington, DC",
+      "website": "https://www.thepivot.com/",
+      "email": null,
+      "phone": "202-524-0048",
+      "services": "Political direct mail, campaign strategy, targeting, data analytics and in-house design/production",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.thepivot.com/"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://www.thepivot.com/services/"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://www.thepivot.com/contact/"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "Firm describes campaign experience across the country; Washington DC public office listed",
+      "identity_review_note": "Public office: 712 H St NE Unit 606 Washington DC 20002. Email masked in retrieved official contact page; not inferred. No legal-entity or FEC-vendor mapping asserted.",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:arenawins.com",
+      "name": "Arena",
+      "firm_name": "Arena",
+      "category": "Direct Mail",
+      "state": "UT",
+      "location_note": "Headquarters listed in Salt Lake City, UT",
+      "website": "https://arenawins.com/",
+      "email": null,
+      "phone": "801-595-8339",
+      "services": "Political direct mail planning, targeting, design, production and delivery",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://arenawins.com/mail/"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "Official page lists Salt Lake City HQ and multiple US offices",
+      "identity_review_note": "Distinct from arena.run; check Arena Communications naming before inserting",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:creativedirect.net",
+      "name": "Creative Direct",
+      "firm_name": "Creative Direct",
+      "category": "Direct Mail",
+      "state": "VA",
+      "location_note": "Public office listed in Richmond, VA",
+      "website": "https://creativedirect.net/",
+      "email": null,
+      "phone": "804-204-1030",
+      "services": "Political direct mail and voter-contact creative",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://creativedirect.net/"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "Firm describes work across the country; public Richmond VA address",
+      "identity_review_note": "Some site links use flywheelsites.com; retain canonical creativedirect.net domain",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:resonancecampaigns.com",
+      "name": "Resonance Campaigns",
+      "firm_name": "Resonance Campaigns",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://resonancecampaigns.com/",
+      "email": null,
+      "phone": "202-808-9905",
+      "services": "Political direct mail and digital communications",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://resonancecampaigns.com/our-mission/"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "Firm describes itself as a national progressive firm",
+      "identity_review_note": "No candidate/client or FEC payment mapping established by this research",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:bznd.com",
+      "name": "Bergmann Zwerdling Norton Direct (BZND)",
+      "firm_name": "Bergmann Zwerdling Norton Direct (BZND)",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://bznd.com/",
+      "email": null,
+      "phone": null,
+      "services": "Persuasion, turnout and campaign direct mail",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://bznd.com/"
+        }
+      ],
+      "contact_status": "Website only",
+      "contact_delivery_verified": false,
+      "reach_note": "Official website describes nationwide campaign work",
+      "identity_review_note": "Site also uses BZD in copy; reconcile brand aliases before insertion",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:bouchardgold.com",
+      "name": "Bouchard Gold Partners",
+      "firm_name": "Bouchard Gold Partners",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://www.bouchardgold.com/",
+      "email": null,
+      "phone": "512-330-9599",
+      "services": "Persuasion direct mail and creative",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.bouchardgold.com/"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "Official site lists Austin TX and Alexandria VA offices",
+      "identity_review_note": "Site uses Bouchard Gold Communications and Bouchard Gold Partners; treat as one research prospect until legal identity reviewed",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:mdwcommunications.com",
+      "name": "MDW Communications",
+      "firm_name": "MDW Communications",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://www.mdwcommunications.com/",
+      "email": "info@mdwcomm.com",
+      "phone": "954-372-7630",
+      "services": "Political direct mail strategy, creative and production",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.mdwcommunications.com/services.html"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "State-by-state service coverage not verified",
+      "identity_review_note": "Website/email use different domains; public email is explicitly listed on official services page",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:bigdogstrategies.com",
+      "name": "Big Dog Strategies",
+      "firm_name": "Big Dog Strategies",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://www.bigdogstrategies.com/",
+      "email": null,
+      "phone": null,
+      "services": "Political direct mail and general campaign consulting",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.bigdogstrategies.com/"
+        }
+      ],
+      "contact_status": "Website only",
+      "contact_delivery_verified": false,
+      "reach_note": "Firm describes national political consulting experience",
+      "identity_review_note": "bigpoliticalmail.com also brands itself Big Dog Strategies; not an additional separate firm",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:wampoldstrategies.com",
+      "name": "Wampold Strategies",
+      "firm_name": "Wampold Strategies",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://www.wampoldstrategies.com/",
+      "email": null,
+      "phone": null,
+      "services": "Political campaign direct mail, messaging and targeting",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.wampoldstrategies.com/direct-mail/"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://www.wampoldstrategies.com/"
+        }
+      ],
+      "contact_status": "Website only",
+      "contact_delivery_verified": false,
+      "reach_note": "Firm reports campaign wins in 31 states",
+      "identity_review_note": "Geographic experience is self-reported; current state-by-state availability not independently confirmed",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:offsetdirect.com",
+      "name": "Offset Direct",
+      "firm_name": "Offset Direct",
+      "category": "Direct Mail",
+      "state": "DC",
+      "location_note": "Website lists Washington, DC",
+      "website": "https://www.offsetdirect.com/",
+      "email": "hello@offsetdirect.com",
+      "phone": null,
+      "services": "Political communications, direct mail production, creative and campaign support",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.offsetdirect.com/"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "Official website lists Washington DC; service availability by state not verified",
+      "identity_review_note": "Brand name appears as both Offset and Offset Direct",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:democracypartners.com",
+      "name": "Democracy Partners",
+      "firm_name": "Democracy Partners",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://democracypartners.com/",
+      "email": null,
+      "phone": "866-532-3367",
+      "services": "Persuasion and GOTV mail programs",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://democracypartners.com/services/direct-mail"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "Firm describes offices and experience throughout the US",
+      "identity_review_note": "Network/partner model; do not automatically duplicate partner firms as separate entities",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:magnoliagovstrategies.com",
+      "name": "Magnolia Government Strategies",
+      "firm_name": "Magnolia Government Strategies",
+      "category": "Direct Mail",
+      "state": "LA",
+      "location_note": "Public address listed in New Orleans, LA",
+      "website": "https://www.magnoliagovstrategies.com/",
+      "email": "info@magnoliagovstrategies.com",
+      "phone": null,
+      "services": "Political direct mail, design, print, variable-data mail and voter data",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.magnoliagovstrategies.com/"
+        }
+      ],
+      "contact_status": "Published (unverified)",
+      "contact_delivery_verified": false,
+      "reach_note": "Official site lists New Orleans LA; nationwide coverage not verified",
+      "identity_review_note": "Do not treat website campaign-finance assertions as verified compliance guidance",
+      "fec_relationship_status": "Not assessed"
+    },
+    {
+      "directory_id": "web:methodstrategies.com",
+      "name": "Method Strategies",
+      "firm_name": "Method Strategies",
+      "category": "Direct Mail",
+      "state": null,
+      "location_note": "No single consultant location assigned from reviewed sources",
+      "website": "https://www.methodstrategies.com/",
+      "email": null,
+      "phone": null,
+      "services": "Political direct mail, data-driven targeting and campaign consulting",
+      "source": "curated_official_website",
+      "research_date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.methodstrategies.com/work"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://www.methodstrategies.com/"
+        }
+      ],
+      "contact_status": "Website only",
+      "contact_delivery_verified": false,
+      "reach_note": "Firm describes federal state and local political work and national mail experience",
+      "identity_review_note": "Do not infer current clients or merge with other firms based on staff histories",
+      "fec_relationship_status": "Not assessed"
+    }
+  ]
+}

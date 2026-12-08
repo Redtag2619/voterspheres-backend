@@ -1,4 +1,5 @@
 import express from "express";
+import {getDirectMailDirectory} from "../services/directMailDirectory.service.js";
 import { pool } from "../db/pool.js";
 
 const router = express.Router();
@@ -71,6 +72,12 @@ async function seedConsultantsIfEmpty() {
       ('Keystone Field Partners', 'Keystone Field Partners', 'Field Operations', 'Pennsylvania', 'https://example.com', 'hello@example.com', '', 'active', 'Field operations and voter contact', 'manual_live_seed', NOW())
   `);
 }
+
+// This catalog endpoint is read-only: do not call the legacy table/seed helper.
+router.get("/direct-mail-directory", (req,res) => {
+  try { return res.json(getDirectMailDirectory(req.query || {})); }
+  catch(error) { return res.status(error.statusCode || 500).json({ok:false,code:error.code || "DIRECT_MAIL_DIRECTORY_FAILED",error:error.statusCode===400?error.message:"Unable to load Direct Mail directory"}); }
+});
 
 router.get("/states", async (_req, res) => {
   try {
