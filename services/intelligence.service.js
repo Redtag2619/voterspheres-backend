@@ -1,3 +1,4 @@
+import {applyPacCoverage} from "./pacCoverageRead.js";
 import {donorReadRequest} from "./dashboardDonorRead.js";
 import {dashboardReadQuery, withDashboardReads} from "./legacyDashboardReadScope.js";
 import { configuredFederalElectionCycle as defaultDonorCycle } from "../utils/electionCycle.js";
@@ -10,7 +11,7 @@ function n(value) {
 }
 
 function fmtMoney(value) {
-  return `$${n(value).toLocaleString()}`; 
+  return `$${n(value).toLocaleString()}`;
 }
 
 function normalizeStateName(value = "") {
@@ -112,12 +113,12 @@ function buildFundingSources(row = {}) {
     Number(payload.individual_contributions || 0) ||
     Number(payload.individual_itemized_contributions || 0) ||
     Number(payload.individual_unitemized_contributions || 0) ||
-    Math.round(receipts * 0.52);
+    0;
 
   const smallDollar =
     Number(payload.small_dollar_contributions || 0) ||
     Number(payload.individual_unitemized_contributions || 0) ||
-    Math.round(receipts * 0.21);
+    0;
 
   const pac =
     Number(payload.pac_contributions_total || 0) ||
@@ -127,18 +128,17 @@ function buildFundingSources(row = {}) {
   const transfers =
     Number(payload.transfers_from_other_authorized_committee || 0) ||
     Number(payload.transfers || 0) ||
-    Math.round(receipts * 0.07);
+    0;
 
   const known = individual + smallDollar + pac + transfers;
-  const other = Math.max(0, receipts - known);
+  const other = Number(payload.other_receipts || 0);
 
   return [
     { source: "Individual Contributions", amount: individual },
-    { source: "Small-Dollar Contributions", amount: smallDollar },
     { source: "PAC Contributions", amount: pac, committees: pacCommittees },
     { source: "Candidate Committee Transfers", amount: transfers },
     { source: "Other Receipts", amount: other },
-  ];
+  ].filter(item => item.amount > 0);
 }
 
 export async function getLiveFundraising(input = 250) {
@@ -206,18 +206,7 @@ export async function getFundraisingLeaderboard(input = {}) {
       where.push(`COALESCE(name, '') ILIKE $${params.length}`);
     }
 
-    if (pac) {
-      params.push(`%${pac}%`);
-      where.push(`
-        EXISTS (
-          SELECT 1
-          FROM jsonb_array_elements(COALESCE(source_payload->'pac_contributions', '[]'::jsonb)) AS pac_item
-          WHERE COALESCE(pac_item->>'committee_name', '') ILIKE $${params.length}
-        )
-      `);
-    }
-
-    params.push(limit);
+    params.push(pac ? 5000 : limit);
 
     const whereSql = where.length ? `WHERE ${where.join(" AND ")}` : "";
 
@@ -251,7 +240,7 @@ export async function getFundraisingLeaderboard(input = {}) {
       (text, values) => pool.query(text, values)
     );
 
-    const leaderboard = result.rows.map((row, index) => {
+    const legacyLeaderboard = result.rows.map((row, index) => {
       const pacContributions = getPacContributions(row);
 
       return {
@@ -273,6 +262,9 @@ export async function getFundraisingLeaderboard(input = {}) {
         funding_sources: buildFundingSources(row),
       };
     });
+
+    const coveredLeaderboard = await applyPacCoverage(pool, legacyLeaderboard, cycle);
+    const leaderboard = (pac ? coveredLeaderboard.filter(row => row.pac_contributions.some(item => String(item.committee_name || '').toLowerCase().includes(pac.toLowerCase()))) : coveredLeaderboard).slice(0,limit);
 
     const totalReceipts = leaderboard.reduce(
       (sum, row) => sum + Number(row.receipts || 0),

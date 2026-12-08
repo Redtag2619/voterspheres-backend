@@ -139,11 +139,11 @@ function buildInsights({ candidates, pacs, summary }) {
   });
 
   insights.push({
-    type: "PAC Dependency",
+    type: "Observed Committee Receipts",
     tone: summary.pac_dependency_percentage >= 40 ? "warning" : "info",
-    title: `${summary.pac_dependency_percentage}% named PAC dependency`,
+    title: `${summary.pac_dependency_percentage}% observed committee share (partial)`,
     description:
-      "This estimates the share of visible receipts tied to named PAC and committee contribution records.",
+      "This is the share represented by observed committee receipts in the visible candidate universe. Coverage is partial and scope-limited; missing evidence is unknown. It does not measure influence or independent expenditures.",
   });
 
   return insights;
