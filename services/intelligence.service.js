@@ -122,8 +122,7 @@ function buildFundingSources(row = {}) {
   const pac =
     Number(payload.pac_contributions_total || 0) ||
     pacCommitteeTotal ||
-    Number(payload.other_political_committee_contributions || 0) ||
-    Math.round(receipts * 0.16);
+    Number(payload.other_political_committee_contributions || 0);
 
   const transfers =
     Number(payload.transfers_from_other_authorized_committee || 0) ||
