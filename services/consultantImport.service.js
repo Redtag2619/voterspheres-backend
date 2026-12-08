@@ -323,7 +323,7 @@ async function fetchCandidateBatch(options = {}) {
   const offset = Math.max(num(options.offset, 0), 0);
   const cycle = num(options.cycle, getFecConfig().defaultCycle);
   const params = [limit, offset, cycle];
-  const where = [`c.fec_candidate_id IS NOT NULL`, `(c.election_year IS NULL OR c.election_year = $3)`];
+  const where = [`c.fec_candidate_id IS NOT NULL`, `c.election_year = $3`];
 
   if (options.state) {
     params.push(normalizeState(options.state));
@@ -653,13 +653,17 @@ async function refreshConsultantScores(cycle) {
 }
 
 export async function importConsultantsFromFec(options = {}) {
-  await ensureConsultantImportSchema();
+  if (options.dryRun !== true) {
+    const error = createHttpError("Legacy consultant import is paused: transaction-level identity storage is required before writes can resume.",409);
+    error.code = "CONSULTANT_TRANSACTION_LEDGER_REQUIRED";
+    throw error;
+  }
 
   const cycle = num(options.cycle, getFecConfig().defaultCycle);
   const candidateLimit = Math.min(Math.max(num(options.candidateLimit || options.limit, 25), 1), 500);
   const offset = Math.max(num(options.offset, 0), 0);
   const maxPages = Math.min(Math.max(num(options.maxPages, getFecConfig().maxPages), 1), 25);
-  const dryRun = Boolean(options.dryRun);
+  const dryRun = options.dryRun === true;
 
   const candidates = await fetchCandidateBatch({
     cycle,
@@ -733,7 +737,7 @@ export async function importConsultantsFromFec(options = {}) {
     await refreshConsultantScores(cycle);
   }
 
-  await pool.query(
+  if (!dryRun) await pool.query(
     `
       INSERT INTO consultant_import_runs (
         cycle,

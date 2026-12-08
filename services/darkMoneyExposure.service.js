@@ -1,3 +1,4 @@
+import {COMMITTEE_EVIDENCE_CTE,EVIDENCE_REVIEW_NOTE,markEvidenceReview} from "./committeeEvidenceReview.js";
 import {financeElectionCycle} from "../utils/financeElectionCycle.js";
 import {readMoneyImportCoverage} from "./moneyImportCoverage.js";
 import pool from "../config/database.js";
@@ -169,15 +170,17 @@ async function evidenceByCommittee(cycle) {
 
 async function legacyCommitteeRows(cycle) {
   const result = await pool.query(
-    `WITH base AS (
+    `${COMMITTEE_EVIDENCE_CTE}, base AS (
        SELECT r.committee_id,
               COALESCE(
                 NULLIF(TRIM(r.committee_name), ''),
                 r.committee_id
               ) AS committee_name,
               COUNT(*)::int AS relationship_rows,
-              COUNT(DISTINCT r.consultant_id)::int AS consultant_count,
-              COUNT(DISTINCT r.candidate_id)::int AS candidate_count,
+              SUM(r.evidence_copy_count)::int AS stored_relationship_rows,
+              BOOL_OR(r.evidence_review_required) AS evidence_review_required,
+              COUNT(DISTINCT COALESCE(NULLIF(r.source_payload->>'recipient_name',''),'consultant:'||r.consultant_id::text))::int AS consultant_count,
+              (SELECT COUNT(DISTINCT COALESCE(e.linked_fec_candidate_id,'local:'||e.candidate_id::text))::int FROM evidence_source e WHERE e.committee_id=r.committee_id) AS candidate_count,
               COUNT(DISTINCT r.candidate_state)::int AS state_count,
               COUNT(DISTINCT r.candidate_party)::int AS party_count,
               COUNT(DISTINCT r.category)::int AS category_count,
@@ -196,7 +199,7 @@ async function legacyCommitteeRows(cycle) {
                 FILTER (
                   WHERE NULLIF(TRIM(r.category), '') IS NOT NULL
                 ) AS categories
-         FROM consultant_candidate_relationships r
+         FROM evidence_rows r
         WHERE r.cycle = $1
           AND r.committee_id IS NOT NULL
           AND TRIM(r.committee_id) <> ''
@@ -366,7 +369,7 @@ export async function getDarkMoneyExposure(options = {}) {
   for (const legacy of legacyRows) {
     const committeeId = clean(legacy.committee_id);
     const linked = evidence.get(committeeId) || {};
-    merged.set(committeeId, unifiedRow(legacy, linked));
+    merged.set(committeeId, markEvidenceReview(unifiedRow(legacy, linked)));
   }
 
   for (const [committeeId, linked] of evidence.entries()) {
@@ -434,7 +437,8 @@ export async function getDarkMoneyExposure(options = {}) {
         (row) => row.dark_money_indicator
       ).length,
       evidence_only_organizations: evidenceOnlyCount,
-      total_amount: totalAmount,
+      total_amount: rows.some(row=>row.evidence_review_required)?null:totalAmount,
+      evidence_review_required: rows.some(row=>row.evidence_review_required),
     },
     results: rows,
     top_exposure: rows.slice(0, 10),
@@ -446,7 +450,7 @@ export async function getDarkMoneyExposure(options = {}) {
       `${rows.length} committees are represented in the Political Money Exposure model.`,
       `${evidenceOnlyCount} organizations were added from the source-backed political-money evidence registry.`,
       `${rows.filter((row) => row.dark_money_indicator).length} records contain source-backed dark-money review indicators.`,
-      `${moneyLabel(totalAmount)} in mapped political-money and consultant-related activity is represented.`,
+      rows.some(row=>row.evidence_review_required)?EVIDENCE_REVIEW_NOTE:`${moneyLabel(totalAmount)} in mapped political-money and consultant-related activity is represented.`,
       "Indicators require cited evidence and human review; they are not findings of unlawful conduct.",
     ],
   };
@@ -468,7 +472,7 @@ export async function getDarkMoneyExposureProfile(
   const cycle = financeElectionCycle(options.cycle);
 
   const relationships = await pool.query(
-    `SELECT r.*,
+    `${COMMITTEE_EVIDENCE_CTE} SELECT r.*,
             c.name AS consultant_name,
             c.firm_name,
             c.category AS consultant_category,
@@ -479,7 +483,7 @@ export async function getDarkMoneyExposureProfile(
             c.influence_score,
             c.exposure_score,
             c.risk_label
-       FROM consultant_candidate_relationships r
+       FROM evidence_rows r
        LEFT JOIN consultants c
          ON c.id = r.consultant_id
       WHERE r.cycle = $1
@@ -513,6 +517,8 @@ export async function getDarkMoneyExposureProfile(
           ? "political_money_evidence"
           : "consultant_relationships",
     relationships: relationships.rows,
+    evidence_review_required: relationships.rows.some(row=>row.evidence_review_required),
+    evidence_review_note: EVIDENCE_REVIEW_NOTE,
     political_money: evidenceProfile,
   };
 }
