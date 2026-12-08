@@ -1,3 +1,4 @@
+import {classifyPacIssue,PAC_JOB_SELECTION_SQL} from './pacCoverageStatus.js';
 import crypto from 'node:crypto';
 import {createFecHttpClient} from './fecHttpClient.js';
 import {PAC_SCOPE,fail,committeeUrl,committeePage,receiptUrl,receiptPage,parseFecMoneyJson} from './pacCoverageProtocol.js';
@@ -25,7 +26,7 @@ export async function restartJob(client,job){return transaction(client,async()=>
  await client.query(`UPDATE pac_coverage_jobs SET scan_id=$3,phase='committees',state='{}'::jsonb,cutoff=CURRENT_DATE,pages=0,next_due_at=CASE WHEN last_error='FEC_RATE_LIMIT' THEN next_due_at ELSE NULL END,last_error=NULL,updated_at=now() WHERE candidate_id=$1 AND cycle=$2`,[job.candidate_id,job.cycle,crypto.randomUUID()]);
 });}
 export async function runPacCoverage(pool,options,{fetchImpl=globalThis.fetch,createClient=createFecHttpClient,onProgress=()=>{}}={}){
- const client=await pool.connect();let locked=false,requests=0,pages=0,published=0,budgetDenied=false,retryAt=null;const errors=[],excluded=[],verified=new Set();
+ const client=await pool.connect();let locked=false,requests=0,pages=0,published=0,budgetDenied=false,retryAt=null;const errors=[],warnings=[],excluded=[],verified=new Set();
  try{
   locked=(await client.query("SELECT pg_try_advisory_lock(hashtextextended('voterspheres:pac-coverage:v1',0)) AS acquired")).rows[0]?.acquired===true;
   if(!locked)throw fail('PAC_IMPORT_LOCK_BUSY');await requirePacStorage(client);
@@ -41,10 +42,7 @@ export async function runPacCoverage(pool,options,{fetchImpl=globalThis.fetch,cr
   if(options.restart){const existing=await client.query('SELECT * FROM pac_coverage_jobs WHERE cycle=ANY($1::int[]) AND candidate_id=ANY($2::text[])',[options.cycles,options.ids]);for(const job of existing.rows)await restartJob(client,job);}
   const request=createClient({fetchImpl:async(...args)=>{if(requests>=options.requests){budgetDenied=true;throw fail('PAC_REQUEST_BUDGET');}requests++;const response=await fetchImpl(...args);const header=response.headers?.get('retry-after');if(header){const seconds=Number(header);const time=String(header).trim()!==''&&Number.isFinite(seconds)?Date.now()+seconds*1000:Date.parse(header);if(Number.isFinite(time))retryAt=Math.max(retryAt||0,time);}return response;},decodeResponse:async response=>parseFecMoneyJson(await response.text())});
   while(pages<options.pages&&requests<options.requests){
-   const found=await client.query(`SELECT *,cutoff::text AS cutoff FROM pac_coverage_jobs
-      WHERE cycle=ANY($1::int[]) AND (cardinality($2::text[])=0 OR candidate_id=ANY($2::text[]))
-      AND NOT(candidate_id||':'||cycle::text=ANY($3::text[])) AND (next_due_at IS NULL OR next_due_at<=now())
-      ORDER BY (phase<>'finished' AND pages>0) DESC,updated_at,candidate_id,cycle LIMIT 1`,[options.cycles,options.ids,excluded]);
+   const found=await client.query(PAC_JOB_SELECTION_SQL,[options.cycles,options.ids,excluded]);
    let job=found.rows[0];if(!job)break;
    if(job.phase==='finished'){
     await restartJob(client,job);continue;
@@ -73,10 +71,10 @@ export async function runPacCoverage(pool,options,{fetchImpl=globalThis.fetch,cr
      await commitStep(client,job,{phase:'receipts',state,records:result.records});pages++;onProgress({candidate_id:job.candidate_id,cycle:job.cycle,pages_committed:pages,provider_requests:requests});
     }
    }catch(error){if(budgetDenied)break;
-    const code=String(error.code||'PAC_IMPORT_FAILED');errors.push({candidate_id:job.candidate_id,cycle:job.cycle,code,provider_status:error.providerStatus||null});excluded.push(job.candidate_id+':'+job.cycle);
-    await client.query(`UPDATE pac_coverage_jobs SET last_error=$3,next_due_at=$4::timestamptz,updated_at=now() WHERE candidate_id=$1 AND cycle=$2`,[job.candidate_id,job.cycle,code,new Date(Math.max(Date.now()+3600000,retryAt||0)).toISOString()]);
+    const code=String(error.code||'PAC_IMPORT_FAILED');const issue=classifyPacIssue(code);(issue.expected?warnings:errors).push({candidate_id:job.candidate_id,cycle:job.cycle,code,status:issue.status,provider_status:error.providerStatus||null});excluded.push(job.candidate_id+':'+job.cycle);
+    await client.query(`UPDATE pac_coverage_jobs SET last_error=$3,next_due_at=$4::timestamptz,updated_at=now() WHERE candidate_id=$1 AND cycle=$2`,[job.candidate_id,job.cycle,code,new Date(Math.max(Date.now()+issue.retryMs,retryAt||0)).toISOString()]);
    }
   }
-  return {ok:errors.length===0,pages_committed:pages,provider_requests:requests,published,errors,budget_exhausted:pages>=options.pages||requests>=options.requests,scope:PAC_SCOPE,policy:'Paused progress is not complete coverage. Prior publications remain visible. No AI tokens used.'};
+  return {ok:errors.length===0,pages_committed:pages,provider_requests:requests,published,errors,warnings,budget_exhausted:pages>=options.pages||requests>=options.requests,scope:PAC_SCOPE,policy:'Paused progress is not complete coverage. Prior publications remain visible. No AI tokens used.'};
  }finally{try{if(locked)await client.query("SELECT pg_advisory_unlock(hashtextextended('voterspheres:pac-coverage:v1',0))");}finally{client.release();}}
 }
