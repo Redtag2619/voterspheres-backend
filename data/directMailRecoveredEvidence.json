@@ -1,0 +1,153 @@
+{
+  "ok": true,
+  "mode": "offline_pivot_evidence_display_preview",
+  "generated_at": "2026-12-09T21:08:08.659Z",
+  "source_dates": {
+    "matching": "2026-12-09T16:36:20.273Z",
+    "detail": "2026-12-09T16:44:34.376Z",
+    "recovery": "2026-12-09T21:00:23.865Z"
+  },
+  "source_hashes": {
+    "matching": "75ef83b3aeb1dde583c32bc3073a079e696cfa818ecd50c02dbc22360c8c9a59",
+    "detail": "d7ddb58839b2fa31589b7b3d44c4bc75ed8a7d7c40ecfd6e6150da832839b08e",
+    "recovery": "7b74f5c0d4f8784439c0229497dd2f41e0b1f22a938b2e5fb09906dbbcf89b97",
+    "catalog": "78ec77bc08818f5de4f6c13fd3b2ba8e15a0ed10d0867814eb6f33831278b538"
+  },
+  "proposed_firm": {
+    "directory_id": "web:thepivot.com",
+    "name": "The Pivot Group",
+    "website": "https://www.thepivot.com/",
+    "services": "Political direct mail, campaign strategy, targeting, data analytics and in-house design/production",
+    "location_note": "Public office listed in Washington, DC",
+    "proposed_consultant_ids": [
+      "17303",
+      "17333",
+      "17356"
+    ],
+    "identity_status": "Proposed display grouping; not an approved database mapping"
+  },
+  "payments": [
+    {
+      "relationship_id": "17345",
+      "original_consultant_id": "17356",
+      "committee_id": "C00648493",
+      "committee_name": "CASTEN FOR CONGRESS",
+      "candidate": {
+        "local_id": "264",
+        "fec_id": "H8IL06139",
+        "name": "CASTEN, SEAN",
+        "cycle": 2026,
+        "authorization_status": "Stored association; not independently reverified"
+      },
+      "date": "2026-02-17",
+      "amount": "57642.32",
+      "recipient": {
+        "name": "THE PIVOT GROUP, INC.",
+        "street_1": null,
+        "street_2": null,
+        "city": "WASHINGTON",
+        "state": "DC",
+        "zip": "200023627"
+      },
+      "transaction_id": "500270870",
+      "sub_id": "4082420261584659287",
+      "file_number": "2003820",
+      "stored_image_number": "202603059837890255",
+      "recovered_image_number": "202608039899321115",
+      "image_changed": true,
+      "amendment_indicator": "N",
+      "amendment_indicator_desc": "NO CHANGE",
+      "amendment_version": null,
+      "is_amended": null,
+      "most_recent": null,
+      "memoed_subtotal": false,
+      "memoed": null,
+      "report_type": "12P",
+      "disbursement_description": "PRINTING, PRODUCTION, AND POSTAGE",
+      "provider_record_sha256": "f007dfd5d22e6d7b130ff6acd46d8e07791b0b5d4c8b73b939f137b94e3f7ae0",
+      "filing_review_status": "Filing version and amendment chain not reconciled"
+    },
+    {
+      "relationship_id": "17322",
+      "original_consultant_id": "17333",
+      "committee_id": "C00648493",
+      "committee_name": "CASTEN FOR CONGRESS",
+      "candidate": {
+        "local_id": "264",
+        "fec_id": "H8IL06139",
+        "name": "CASTEN, SEAN",
+        "cycle": 2026,
+        "authorization_status": "Stored association; not independently reverified"
+      },
+      "date": "2026-03-04",
+      "amount": "50595.6",
+      "recipient": {
+        "name": "THE PIVOT GROUP, INC.",
+        "street_1": null,
+        "street_2": null,
+        "city": "WASHINGTON",
+        "state": "DC",
+        "zip": "200023627"
+      },
+      "transaction_id": "500273800",
+      "sub_id": "4082120261584500993",
+      "file_number": "2003822",
+      "stored_image_number": "202604159857301519",
+      "recovered_image_number": "202608039899321441",
+      "image_changed": true,
+      "amendment_indicator": "N",
+      "amendment_indicator_desc": "NO CHANGE",
+      "amendment_version": null,
+      "is_amended": null,
+      "most_recent": null,
+      "memoed_subtotal": false,
+      "memoed": null,
+      "report_type": "Q1",
+      "disbursement_description": "PRINTING, PRODUCTION, AND POSTAGE",
+      "provider_record_sha256": "e3582b62866f0b0f1248996d75dfdcd0dbf7e34c00dc253bc3a37671455f2b5f",
+      "filing_review_status": "Filing version and amendment chain not reconciled"
+    },
+    {
+      "relationship_id": "17292",
+      "original_consultant_id": "17303",
+      "committee_id": "C00648493",
+      "committee_name": "CASTEN FOR CONGRESS",
+      "candidate": {
+        "local_id": "264",
+        "fec_id": "H8IL06139",
+        "name": "CASTEN, SEAN",
+        "cycle": 2026,
+        "authorization_status": "Stored association; not independently reverified"
+      },
+      "date": "2026-03-23",
+      "amount": "53445.6",
+      "recipient": {
+        "name": "THE PIVOT GROUP, INC.",
+        "street_1": null,
+        "street_2": null,
+        "city": "WASHINGTON",
+        "state": "DC",
+        "zip": "200023627"
+      },
+      "transaction_id": "500273801",
+      "sub_id": "4082120261584500994",
+      "file_number": "2003822",
+      "stored_image_number": "202604159857301519",
+      "recovered_image_number": "202608039899321441",
+      "image_changed": true,
+      "amendment_indicator": "N",
+      "amendment_indicator_desc": "NO CHANGE",
+      "amendment_version": null,
+      "is_amended": null,
+      "most_recent": null,
+      "memoed_subtotal": false,
+      "memoed": null,
+      "report_type": "Q1",
+      "disbursement_description": "PRINTING, PRODUCTION, AND POSTAGE",
+      "provider_record_sha256": "8a134235114fb322c630bbf3fe10a0e5ed585a9a9df6758b6d137b5c9d647b4e",
+      "filing_review_status": "Filing version and amendment chain not reconciled"
+    }
+  ],
+  "review_status": "Ready for human identity and filing review",
+  "policy": "Offline display preview only. One sourced firm card, three separate observed records. No database access, live API requests, firm linking, merging, deletions, totals, amendment reconciliation or deployment. Existing consultant IDs and legacy references retained."
+}

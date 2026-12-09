@@ -1,3 +1,4 @@
+import {getDirectMailRecoveredEvidence} from './directMailRecoveredEvidence.js';
 import fs from 'node:fs';
 const catalog=JSON.parse(fs.readFileSync(new URL('../data/directMailDirectory.json',import.meta.url),'utf8'));
 const text=value=>String(value??'').trim();
@@ -14,6 +15,6 @@ export function getDirectMailDirectory(input={}){
   (!text(input.contact)||fold(row.contact_status)===fold(input.contact)))
  .sort((a,b)=>a.name.localeCompare(b.name));
  return {ok:true,source:'curated_official_website',researched_at:catalog.researched_at,total:rows.length,page,limit,
- results:structuredClone(rows.slice((page-1)*limit,page*limit)),
+ results:structuredClone(rows.slice((page-1)*limit,page*limit)).map(row=>({...row,recovered_fec_evidence:getDirectMailRecoveredEvidence(row.directory_id)})),
  policy:'Sourced public directory listings, not a complete national census or proof of current operating availability. No FEC identity, candidate relationship, spending, contact delivery or influence verification is implied.'};
 }
