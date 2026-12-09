@@ -1,8 +1,21 @@
+import {getVendorLedgerCoverage,getVendorLedgerTransactions} from "../services/vendorLedgerRead.service.js";
 import express from "express";
 import {getDirectMailDirectory} from "../services/directMailDirectory.service.js";
 import { pool } from "../db/pool.js";
 
 const router = express.Router();
+
+// Existing mount verifies JWTs. These read-only routes also reject missing auth context.
+router.get("/vendor-ledger/coverage", async (req, res) => {
+  if (!req.user?.id) return res.status(401).json({ok:false,error:"Authentication required"});
+  try { return res.json(await getVendorLedgerCoverage(pool)); }
+  catch (error) { console.error("Vendor ledger coverage:", error.code || "LEDGER_READ_FAILED"); return res.status(error.statusCode || 503).json({ok:false,code:error.code || "LEDGER_READ_FAILED",error:"Vendor archive coverage unavailable."}); }
+});
+router.get("/vendor-ledger/transactions", async (req, res) => {
+  if (!req.user?.id) return res.status(401).json({ok:false,error:"Authentication required"});
+  try { return res.json(await getVendorLedgerTransactions(pool, req.query || {})); }
+  catch (error) { console.error("Vendor ledger read:", error.code || "LEDGER_READ_FAILED"); return res.status(error.statusCode || 503).json({ok:false,code:error.code || "LEDGER_READ_FAILED",error:error.code === "LEDGER_SCAN_CHANGED" ? "Archive changed; reload results." : "Unable to read this archive window."}); }
+});
 
 function text(value = "") {
   return String(value || "").trim();
