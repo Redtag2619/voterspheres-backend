@@ -1,9 +1,17 @@
+import {getDirectMailPageEvidence} from "../services/directMailPageEvidence.service.js";
 import {getVendorLedgerCoverage,getVendorLedgerTransactions} from "../services/vendorLedgerRead.service.js";
 import express from "express";
 import {getDirectMailDirectory} from "../services/directMailDirectory.service.js";
 import { pool } from "../db/pool.js";
 
 const router = express.Router();
+
+router.get("/direct-mail-evidence", (req,res) => {
+  if (!req.user?.id) return res.status(401).json({ok:false,error:"Authentication required"});
+  try { return res.json(getDirectMailPageEvidence(req.query || {})); }
+  catch(error) { return res.status(error.statusCode || 503).json({ok:false,code:error.statusCode===400?error.code:"DIRECTORY_EVIDENCE_UNAVAILABLE",error:error.statusCode===400?"Invalid evidence filters.":"Saved evidence unavailable."}); }
+});
+
 
 // Existing mount verifies JWTs. These read-only routes also reject missing auth context.
 router.get("/vendor-ledger/coverage", async (req, res) => {
