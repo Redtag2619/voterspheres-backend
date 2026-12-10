@@ -36,9 +36,10 @@ router.post("/generate", requireAuth, async (req, res) => {
     return res.status(201).json({ ok: true, report });
   } catch (error) {
     console.error("[intelligence-reports] generate failed", error);
-    return res.status(500).json({
-      error: "Failed to generate intelligence report.",
-      detail: error.message,
+    const status = [400,403,404].includes(error.statusCode) ? error.statusCode : 500;
+    return res.status(status).json({
+      error: status === 500 ? "Failed to generate intelligence report." : error.message,
+      code: status === 500 ? "REPORT_GENERATION_FAILED" : error.code || "REPORT_SCOPE_REJECTED",
     });
   }
 });
