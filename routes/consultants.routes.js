@@ -1,3 +1,4 @@
+import {getSharedConsultantEvidence,getSharedEvidenceDirectory} from "../services/sharedConsultantEvidence.service.js";
 import {getDirectMailPageEvidence} from "../services/directMailPageEvidence.service.js";
 import {getVendorLedgerCoverage,getVendorLedgerTransactions} from "../services/vendorLedgerRead.service.js";
 import express from "express";
@@ -5,6 +6,18 @@ import {getDirectMailDirectory} from "../services/directMailDirectory.service.js
 import { pool } from "../db/pool.js";
 
 const router = express.Router();
+
+router.get("/shared-evidence/directory", (req,res) => {
+  if (!req.user?.id) return res.status(401).json({ok:false,error:"Authentication required"});
+  try { return res.json(getSharedEvidenceDirectory()); }
+  catch { return res.status(503).json({ok:false,code:"SHARED_EVIDENCE_UNAVAILABLE",error:"Saved evidence unavailable."}); }
+});
+router.get("/shared-evidence", (req,res) => {
+  if (!req.user?.id) return res.status(401).json({ok:false,error:"Authentication required"});
+  try { return res.json(getSharedConsultantEvidence(req.query || {})); }
+  catch(error) { return res.status(error.statusCode===400?400:503).json({ok:false,code:error.statusCode===400?"INVALID_SHARED_EVIDENCE_SCOPE":"SHARED_EVIDENCE_UNAVAILABLE",error:error.statusCode===400?"Invalid evidence scope.":"Saved evidence unavailable."}); }
+});
+
 
 router.get("/direct-mail-evidence", (req,res) => {
   if (!req.user?.id) return res.status(401).json({ok:false,error:"Authentication required"});

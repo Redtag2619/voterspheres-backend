@@ -1,3 +1,4 @@
+import {appendSharedCandidateEvidence} from './sharedConsultantEvidence.service.js';
 import { buildExecutivePollingEvidence, appendExecutivePollingSummary } from './executivePollingEvidence.service.js';
 import { executeExecutiveVoiceTool } from "./executiveVoiceTools.service.js";
 import {
@@ -825,5 +826,5 @@ export default { getCandidateIntelligenceBundle };
 
 
 export async function getCandidateIntelligenceBundle(args = {}) {
-  return appendExecutivePollingSummary(await getCandidateIntelligenceBundleCore(args));
+  return appendSharedCandidateEvidence(appendExecutivePollingSummary(await getCandidateIntelligenceBundleCore(args)));
 }
