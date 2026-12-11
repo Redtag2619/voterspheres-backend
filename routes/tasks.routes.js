@@ -390,6 +390,10 @@ router.get("/", async (req, res) => {
     const firmId = firmIdFromRequest(req);
     if (!firmId) return res.status(403).json({ error: "Firm access required" });
     const workspaceId = text(req.query.workspace_id || req.query.campaign_id);
+    const taskId = text(req.query.task_id);
+    if (taskId && (!/^[1-9]\d*$/.test(taskId) || !Number.isSafeInteger(Number(taskId)))) {
+      return res.status(400).json({error:"Invalid task id"});
+    }
 
     const result = await pool.query(
       `
@@ -401,6 +405,7 @@ router.get("/", async (req, res) => {
         AND ($4 = '' OR COALESCE(assigned_to_user_id, '') = $4)
         AND ($6 = '' OR COALESCE(firm_id::text, '') = $6)
         AND ($7 = '' OR COALESCE(workspace_id::text, '') = $7)
+        AND ($8 = '' OR id::text = $8)
       ORDER BY
         CASE LOWER(COALESCE(status, 'open'))
           WHEN 'open' THEN 0
@@ -413,7 +418,7 @@ router.get("/", async (req, res) => {
         created_at DESC
       LIMIT $5
       `,
-      [status, source, assignedTo, assignedToUserId, limit, String(firmId || ""), String(workspaceId || "")]
+      [status, source, assignedTo, assignedToUserId, limit, String(firmId || ""), String(workspaceId || ""), taskId]
     );
 
     res.json({

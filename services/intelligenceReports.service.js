@@ -68,24 +68,26 @@ export async function generateIntelligenceReport({ user = {}, payload = {} }) {
   return result.rows[0];
 }
 
-export async function listIntelligenceReports({ user = {}, limit = 50 }) {
-  await ensureIntelligenceReportsTable();
-
+export async function listIntelligenceReports({ user = {}, limit = 50, workspaceId = null }) {
   const firmId = getFirmId(user);
-  if (!firmId) throw new Error("Missing firm context.");
-
-  const result = await pool.query(
-    `
-      SELECT id, firm_id, workspace_id, title, report_type, state, status,
-             executive_summary, created_at, updated_at
-      FROM intelligence_reports
-      WHERE firm_id = $1
-      ORDER BY created_at DESC
-      LIMIT $2
-    `,
-    [firmId, Number(limit || 50)]
-  );
-
+  if (!firmId) throw Object.assign(new Error("Missing firm context."), {statusCode:403});
+  let scope = null;
+  if (workspaceId !== null && workspaceId !== undefined && workspaceId !== "") {
+    if (!/^[1-9]\d*$/.test(String(workspaceId)) || !Number.isSafeInteger(Number(workspaceId))) {
+      throw Object.assign(new Error("Invalid campaign workspace."), {statusCode:400});
+    }
+    scope = Number(workspaceId);
+    if (!(await assertOwnedWorkspace(scope,firmId))) throw Object.assign(new Error("Workspace not found."), {statusCode:404});
+  }
+  await ensureIntelligenceReportsTable();
+  const boundedLimit = Math.max(1,Math.min(100,Math.trunc(Number(limit)) || 50));
+  const result = await pool.query(`
+    SELECT id, firm_id, workspace_id, title, report_type, state, status,
+           executive_summary, created_at, updated_at
+    FROM intelligence_reports
+    WHERE firm_id = $1 AND ($3::integer IS NULL OR workspace_id = $3)
+    ORDER BY created_at DESC, id DESC LIMIT $2
+  `,[firmId,boundedLimit,scope]);
   return result.rows;
 }
 

@@ -14,15 +14,14 @@ router.get("/", requireAuth, async (req, res) => {
     const reports = await listIntelligenceReports({
       user: req.user || req.auth || {},
       limit: req.query.limit || 50,
+      workspaceId: req.query.workspace_id ?? null,
     });
 
     return res.json({ ok: true, reports });
   } catch (error) {
     console.error("[intelligence-reports] list failed", error);
-    return res.status(500).json({
-      error: "Failed to load intelligence reports.",
-      detail: error.message,
-    });
+    const status=[400,403,404].includes(error.statusCode)?error.statusCode:500;
+    return res.status(status).json({error:status===500?"Failed to load intelligence reports.":error.message});
   }
 });
 
