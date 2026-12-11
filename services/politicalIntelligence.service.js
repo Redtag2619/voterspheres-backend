@@ -1,18 +1,10 @@
 import { pool } from "../db/pool.js";
+import { selectPoliticalGraph } from "./politicalGraphSelection.js";
 
 function getFirmId(user = {}) {
   return user.firmId || user.firm_id || user.firm?.id || null;
 }
 
-async function safeQuery(sql, params = []) {
-  try {
-    const result = await pool.query(sql, params);
-    return result.rows || [];
-  } catch (error) {
-    console.warn("[political-intelligence] skipped query:", error.message);
-    return [];
-  }
-}
 
 function clean(value = "") {
   return String(value || "")
@@ -56,12 +48,24 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
   const firmId = getFirmId(user);
   if (!firmId) throw new Error("Missing firm context.");
 
+  const sources = [];
+  async function safeQuery(sql, params = []) {
+    const source = /FROM\s+([\w.]+)/i.exec(sql)?.[1] || 'unknown';
+    try {
+      const result = await pool.query(sql, params);
+      sources.push({source, status:'available', records:result.rows.length});
+      return result.rows;
+    } catch {
+      sources.push({source, status:'unavailable', records:null});
+      return [];
+    }
+  }
   const workspaces = await safeQuery(
     `
-      SELECT id, name, campaign_name, title, state, office, cycle, status
-      FROM workspaces
-      WHERE firm_id = $1
-      ORDER BY updated_at DESC NULLS LAST, created_at DESC NULLS LAST
+      SELECT to_jsonb(src)->'id' AS id, to_jsonb(src)->'name' AS name, to_jsonb(src)->'campaign_name' AS campaign_name, to_jsonb(src)->'title' AS title, to_jsonb(src)->'state' AS state, to_jsonb(src)->'office' AS office, to_jsonb(src)->'cycle' AS cycle, to_jsonb(src)->'status' AS status
+      FROM workspaces src
+      WHERE src.firm_id = $1
+      ORDER BY to_jsonb(src)->>'updated_at' DESC NULLS LAST, to_jsonb(src)->>'created_at' DESC NULLS LAST
       LIMIT 60
     `,
     [firmId]
@@ -69,10 +73,10 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
 
   const signals = await safeQuery(
     `
-      SELECT id, title, summary, state, signal_type, risk, severity, signal_score, workspace_id, created_at
-      FROM political_signals
-      WHERE firm_id = $1
-      ORDER BY signal_score DESC NULLS LAST, created_at DESC NULLS LAST
+      SELECT to_jsonb(src)->'id' AS id, to_jsonb(src)->'title' AS title, to_jsonb(src)->'summary' AS summary, to_jsonb(src)->'state' AS state, to_jsonb(src)->'signal_type' AS signal_type, to_jsonb(src)->'risk' AS risk, to_jsonb(src)->'severity' AS severity, to_jsonb(src)->'signal_score' AS signal_score, to_jsonb(src)->'workspace_id' AS workspace_id, to_jsonb(src)->'created_at' AS created_at
+      FROM political_signals src
+      WHERE src.firm_id = $1
+      ORDER BY NULLIF(to_jsonb(src)->>'signal_score', '')::numeric DESC NULLS LAST, to_jsonb(src)->>'created_at' DESC NULLS LAST
       LIMIT 100
     `,
     [firmId]
@@ -80,10 +84,10 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
 
   const clients = await safeQuery(
     `
-      SELECT id, client_name, organization, state, status, health_status, monthly_retainer
-      FROM consultant_clients
-      WHERE firm_id = $1
-      ORDER BY updated_at DESC NULLS LAST, created_at DESC NULLS LAST
+      SELECT to_jsonb(src)->'id' AS id, to_jsonb(src)->'client_name' AS client_name, to_jsonb(src)->'organization' AS organization, to_jsonb(src)->'state' AS state, to_jsonb(src)->'status' AS status, to_jsonb(src)->'health_status' AS health_status, to_jsonb(src)->'monthly_retainer' AS monthly_retainer
+      FROM consultant_clients src
+      WHERE src.firm_id = $1
+      ORDER BY to_jsonb(src)->>'updated_at' DESC NULLS LAST, to_jsonb(src)->>'created_at' DESC NULLS LAST
       LIMIT 80
     `,
     [firmId]
@@ -91,10 +95,10 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
 
   const projects = await safeQuery(
     `
-      SELECT id, client_id, project_name, project_type, status, owner, projected_revenue, actual_cost
-      FROM consultant_projects
-      WHERE firm_id = $1
-      ORDER BY updated_at DESC NULLS LAST, created_at DESC NULLS LAST
+      SELECT to_jsonb(src)->'id' AS id, to_jsonb(src)->'client_id' AS client_id, to_jsonb(src)->'project_name' AS project_name, to_jsonb(src)->'project_type' AS project_type, to_jsonb(src)->'status' AS status, to_jsonb(src)->'owner' AS owner, to_jsonb(src)->'projected_revenue' AS projected_revenue, to_jsonb(src)->'actual_cost' AS actual_cost
+      FROM consultant_projects src
+      WHERE src.firm_id = $1
+      ORDER BY to_jsonb(src)->>'updated_at' DESC NULLS LAST, to_jsonb(src)->>'created_at' DESC NULLS LAST
       LIMIT 80
     `,
     [firmId]
@@ -102,10 +106,10 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
 
   const vendors = await safeQuery(
     `
-      SELECT id, name, vendor_name, category, state, status, risk, coverage_tier
-      FROM vendors
-      WHERE firm_id = $1
-      ORDER BY updated_at DESC NULLS LAST, created_at DESC NULLS LAST
+      SELECT to_jsonb(src)->'id' AS id, to_jsonb(src)->'name' AS name, to_jsonb(src)->'vendor_name' AS vendor_name, to_jsonb(src)->'category' AS category, to_jsonb(src)->'state' AS state, to_jsonb(src)->'status' AS status, to_jsonb(src)->'risk' AS risk, to_jsonb(src)->'coverage_tier' AS coverage_tier
+      FROM vendors src
+      WHERE src.firm_id = $1
+      ORDER BY to_jsonb(src)->>'updated_at' DESC NULLS LAST, to_jsonb(src)->>'created_at' DESC NULLS LAST
       LIMIT 80
     `,
     [firmId]
@@ -113,10 +117,10 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
 
   const reports = await safeQuery(
     `
-      SELECT id, title, report_type, state, status, created_at
-      FROM intelligence_reports
-      WHERE firm_id = $1
-      ORDER BY created_at DESC
+      SELECT to_jsonb(src)->'id' AS id, to_jsonb(src)->'title' AS title, to_jsonb(src)->'report_type' AS report_type, to_jsonb(src)->'state' AS state, to_jsonb(src)->'status' AS status, to_jsonb(src)->'created_at' AS created_at
+      FROM intelligence_reports src
+      WHERE src.firm_id = $1
+      ORDER BY to_jsonb(src)->>'created_at' DESC
       LIMIT 60
     `,
     [firmId]
@@ -124,10 +128,10 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
 
   const crmContacts = await safeQuery(
     `
-      SELECT id, full_name, organization, role_type, state, workspace_id
-      FROM campaign_crm_contacts
-      WHERE firm_id = $1
-      ORDER BY updated_at DESC NULLS LAST, created_at DESC NULLS LAST
+      SELECT to_jsonb(src)->'id' AS id, to_jsonb(src)->'full_name' AS full_name, to_jsonb(src)->'organization' AS organization, to_jsonb(src)->'role_type' AS role_type, to_jsonb(src)->'state' AS state, to_jsonb(src)->'workspace_id' AS workspace_id
+      FROM campaign_crm_contacts src
+      WHERE src.firm_id = $1
+      ORDER BY to_jsonb(src)->>'updated_at' DESC NULLS LAST, to_jsonb(src)->>'created_at' DESC NULLS LAST
       LIMIT 80
     `,
     [firmId]
@@ -135,10 +139,10 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
 
   const tasks = await safeQuery(
     `
-      SELECT id, title, status, priority, state, workspace_id, source
-      FROM public.operational_tasks
-      WHERE firm_id = $1
-      ORDER BY updated_at DESC NULLS LAST, created_at DESC NULLS LAST
+      SELECT to_jsonb(src)->'id' AS id, to_jsonb(src)->'title' AS title, to_jsonb(src)->'status' AS status, to_jsonb(src)->'priority' AS priority, to_jsonb(src)->'state' AS state, to_jsonb(src)->'workspace_id' AS workspace_id, to_jsonb(src)->'source' AS source
+      FROM public.operational_tasks src
+      WHERE src.firm_id = $1
+      ORDER BY to_jsonb(src)->>'updated_at' DESC NULLS LAST, to_jsonb(src)->>'created_at' DESC NULLS LAST
       LIMIT 80
     `,
     [firmId]
@@ -255,41 +259,9 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
     else edges.push(edge("firm", id, "tracks task", "firm_task", 1));
   }
 
-  const q = String(query || "").toLowerCase();
-  let filteredNodes = nodes.filter((n) => {
-    if (state && n.state !== state) return false;
-    if (type && n.type !== type) return false;
-    if (!q) return true;
-
-    return [
-      n.label,
-      n.type,
-      n.state,
-      n.risk,
-      n.meta?.organization,
-      n.meta?.category,
-      n.meta?.role_type,
-      n.meta?.project_type,
-      n.meta?.summary,
-    ]
-      .filter(Boolean)
-      .join(" ")
-      .toLowerCase()
-      .includes(q);
-  });
-
-  const nodeIds = new Set(filteredNodes.map((n) => n.id));
-  const filteredEdges = edges.filter((e) => nodeIds.has(e.source) && nodeIds.has(e.target));
-
-  const connectedIds = new Set();
-  for (const e of filteredEdges) {
-    connectedIds.add(e.source);
-    connectedIds.add(e.target);
-  }
-
-  if (q || state || type) {
-    filteredNodes = filteredNodes.filter((n) => n.id === "firm" || connectedIds.has(n.id) || n.type === type);
-  }
+  const selection = selectPoliticalGraph({nodes, edges, query, state, type});
+  const filteredNodes = selection.nodes;
+  const filteredEdges = selection.edges;
 
   const counts = filteredNodes.reduce((acc, n) => {
     acc[n.type] = (acc[n.type] || 0) + 1;
@@ -314,8 +286,11 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
       contacts: counts.contact || 0,
       tasks: counts.task || 0,
     },
-    nodes: filteredNodes.slice(0, 260),
-    edges: filteredEdges.slice(0, 420),
+    nodes: filteredNodes,
+    edges: filteredEdges,
+    sources,
+    coverage: selection.coverage,
+    scope: {firm_id:String(firmId), state, type, query},
     type_counts: counts,
     updated_at: new Date().toISOString(),
   };
