@@ -659,7 +659,7 @@ export async function getExecutiveWorkspaceDashboard({
 
         `
 
-          SELECT id, title, COALESCE(to_jsonb(campaign_crm_activities)->>'type', to_jsonb(campaign_crm_activities)->>'activity_type') AS type, status, priority, due_date, workspace_id, created_at
+          SELECT id, title, COALESCE(to_jsonb(campaign_crm_activities)->>'type', to_jsonb(campaign_crm_activities)->>'activity_type') AS type, CASE WHEN completed_at IS NOT NULL THEN 'completed' ELSE COALESCE(NULLIF(metadata->>'status', ''), 'open') END AS status, NULLIF(metadata->>'priority', '') AS priority, due_at AS due_date, workspace_id, created_at
 
           FROM campaign_crm_activities
 
@@ -677,7 +677,7 @@ export async function getExecutiveWorkspaceDashboard({
 
     : await readSource("activities", `
 
-        SELECT id, title, COALESCE(to_jsonb(campaign_crm_activities)->>'type', to_jsonb(campaign_crm_activities)->>'activity_type') AS type, status, priority, due_date, workspace_id, created_at
+        SELECT id, title, COALESCE(to_jsonb(campaign_crm_activities)->>'type', to_jsonb(campaign_crm_activities)->>'activity_type') AS type, CASE WHEN completed_at IS NOT NULL THEN 'completed' ELSE COALESCE(NULLIF(metadata->>'status', ''), 'open') END AS status, NULLIF(metadata->>'priority', '') AS priority, due_at AS due_date, workspace_id, created_at
 
         FROM campaign_crm_activities
 
