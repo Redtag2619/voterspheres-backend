@@ -2313,7 +2313,14 @@ export async function getDecisionIntelligence(input = {}) {
 
   const decisions = finalizeDecisions(candidates, effectiveWorkspaceId);
 
-  const sourceStatus = normalizeSourceStatus(sourceResults, uei);
+  const materialSummary=obj(workspace?.material_alerts_summary);
+  const materialSource=typeof materialSummary.fec_available==='boolean' ? [{
+    key:'political_money_material_alerts',ok:materialSummary.fec_available,
+    status:materialSummary.fec_available?'available':'unavailable',optional:true,
+    duration_ms:materialSummary.fec_duration_ms ?? null,
+    error:materialSummary.fec_available?'':clean(materialSummary.fec_error_code||'MATERIAL_ALERTS_SOURCE_UNAVAILABLE'),
+  }] : [];
+  const sourceStatus = normalizeSourceStatus([...sourceResults,...materialSource], uei);
 
 
 
@@ -2359,7 +2366,7 @@ export async function getDecisionIntelligence(input = {}) {
 
   const primaryDecision = decisions[0] || null;
 
-  const mode = decisions.length > 0 ? "live-synthesis" : "live-no-material-decisions";
+  const mode = materialSummary.fec_available===false ? "live-partial-evidence" : decisions.length > 0 ? "live-synthesis" : "live-no-material-decisions";
 
 
 
@@ -2409,11 +2416,11 @@ export async function getDecisionIntelligence(input = {}) {
 
     briefing: {
 
-      headline: primaryDecision?.title || "No material executive decision is currently required.",
+      headline: primaryDecision?.title || (materialSummary.fec_available===false ? "Political-money material alerts are unavailable; other workspace sources were evaluated." : "No material executive decision is currently required."),
 
-      strategic_summary: primaryDecision?.rationale || "Authoritative sources were reviewed and no evidence-backed decision crossed the current materiality threshold.",
+      strategic_summary: primaryDecision?.rationale || (materialSummary.fec_available===false ? "No decision crossed the threshold in evaluated sources. Political-money material alerts were not evaluated, so this is not an all-clear assessment." : "Authoritative sources were reviewed and no evidence-backed decision crossed the current materiality threshold."),
 
-      recommended_action: primaryDecision?.recommendation || "Maintain the current operating posture and continue monitoring authoritative intelligence sources.",
+      recommended_action: primaryDecision?.recommendation || (materialSummary.fec_available===false ? "Review the unavailable political-money evidence before drawing a complete assessment." : "Maintain the current operating posture and continue monitoring authoritative intelligence sources."),
 
       decision_window: primaryDecision?.urgency_score >= 85
 
@@ -2478,6 +2485,7 @@ export async function getDecisionIntelligence(input = {}) {
       executive_workspace: {
 
         source_status: arr(workspace?.source_status),
+        material_alerts_summary: obj(workspace?.material_alerts_summary),
 
         summary: obj(workspace?.summary),
 

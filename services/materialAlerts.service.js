@@ -1,6 +1,6 @@
 ﻿import { getDarkMoneyExposure } from "./darkMoneyExposure.service.js";
 
- 
+
 
 const ENTITY_MAP = {
 
@@ -18,7 +18,7 @@ const ENTITY_MAP = {
 
 };
 
- 
+
 
 function clean(value = "") {
 
@@ -58,7 +58,7 @@ function clean(value = "") {
 
 }
 
- 
+
 
 function number(value = 0) {
 
@@ -68,7 +68,7 @@ function number(value = 0) {
 
 }
 
- 
+
 
 function money(value = 0) {
 
@@ -86,7 +86,7 @@ function money(value = 0) {
 
 }
 
- 
+
 
 function extractHref(value = "") {
 
@@ -98,7 +98,7 @@ function extractHref(value = "") {
 
 }
 
- 
+
 
 function extractAnchorText(value = "") {
 
@@ -108,7 +108,7 @@ function extractAnchorText(value = "") {
 
 }
 
- 
+
 
 function rank(value = "") {
 
@@ -124,7 +124,7 @@ function rank(value = "") {
 
 }
 
- 
+
 
 function severityForScore(score) {
 
@@ -140,7 +140,7 @@ function severityForScore(score) {
 
 }
 
- 
+
 
 function normalizeNarrativeSignal(signal = {}) {
 
@@ -168,7 +168,7 @@ function normalizeNarrativeSignal(signal = {}) {
 
   const score = number(signal.signal_score || signal.score);
 
- 
+
 
   return {
 
@@ -202,7 +202,7 @@ function normalizeNarrativeSignal(signal = {}) {
 
 }
 
- 
+
 
 function normalizePoliticalMoney(row = {}) {
 
@@ -214,7 +214,7 @@ function normalizePoliticalMoney(row = {}) {
 
   const activity = amount > 0 ? `${money(amount)} in mapped activity` : "mapped political-money activity";
 
- 
+
 
   return {
 
@@ -266,7 +266,7 @@ function normalizePoliticalMoney(row = {}) {
 
 }
 
- 
+
 
 export async function getExecutiveMaterialAlerts({
 
@@ -283,8 +283,10 @@ export async function getExecutiveMaterialAlerts({
   let politicalMoneyRows = [];
 
   let politicalMoneyAvailable = true;
+  let politicalMoneyErrorCode = null;
+  const politicalMoneyStarted=Date.now();
 
- 
+
 
   try {
 
@@ -296,6 +298,8 @@ export async function getExecutiveMaterialAlerts({
 
       limit: 25,
 
+      materialAlertsRead: true,
+
     });
 
     politicalMoneyRows = Array.isArray(result?.results) ? result.results : [];
@@ -303,12 +307,13 @@ export async function getExecutiveMaterialAlerts({
   } catch (error) {
 
     politicalMoneyAvailable = false;
+    politicalMoneyErrorCode = ["MATERIAL_ALERTS_READ_TIMEOUT","57014"].includes(error?.code) ? "MATERIAL_ALERTS_READ_TIMEOUT" : "MATERIAL_ALERTS_SOURCE_UNAVAILABLE";
 
     console.warn("[material-alerts] political-money source unavailable:", error.message);
 
   }
 
- 
+
 
   const fecAlerts = politicalMoneyRows
 
@@ -318,7 +323,7 @@ export async function getExecutiveMaterialAlerts({
 
     .sort((a, b) => b.score - a.score);
 
- 
+
 
   const narrativeAlerts = (Array.isArray(signals) ? signals : [])
 
@@ -326,7 +331,7 @@ export async function getExecutiveMaterialAlerts({
 
     .sort((a, b) => rank(b.severity) - rank(a.severity) || b.score - a.score);
 
- 
+
 
   const requestedLimit = Math.min(8, Math.max(1, number(limit) || 4));
 
@@ -340,7 +345,7 @@ export async function getExecutiveMaterialAlerts({
 
   ];
 
- 
+
 
   if (selected.length < requestedLimit) {
 
@@ -348,7 +353,7 @@ export async function getExecutiveMaterialAlerts({
 
   }
 
- 
+
 
   return {
 
@@ -362,7 +367,14 @@ export async function getExecutiveMaterialAlerts({
 
       fec_available: politicalMoneyAvailable,
 
-      fec_records: fecAlerts.length,
+      fec_status: politicalMoneyAvailable ? 'available' : 'unavailable',
+      fec_error_code: politicalMoneyErrorCode,
+      fec_duration_ms: Date.now()-politicalMoneyStarted,
+      fec_read_budget_ms: 4000,
+      fec_availability_note: politicalMoneyAvailable ? null : 'Political-money alerts were not evaluated. Missing alerts are not evidence of no activity.',
+
+
+      fec_records: politicalMoneyAvailable ? fecAlerts.length : null,
 
       narrative_records: narrativeAlerts.length,
 
@@ -376,7 +388,7 @@ export async function getExecutiveMaterialAlerts({
 
 }
 
- 
+
 
 export default { getExecutiveMaterialAlerts };
 

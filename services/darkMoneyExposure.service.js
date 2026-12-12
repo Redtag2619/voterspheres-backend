@@ -1,3 +1,4 @@
+import {withMaterialReadBudget} from "./materialAlertReadBudget.js";
 import {COMMITTEE_EVIDENCE_CTE,EVIDENCE_REVIEW_NOTE,markEvidenceReview} from "./committeeEvidenceReview.js";
 import {financeElectionCycle} from "../utils/financeElectionCycle.js";
 import {readMoneyImportCoverage} from "./moneyImportCoverage.js";
@@ -55,8 +56,8 @@ function moneyLabel(value) {
   return `$${Math.round(amount).toLocaleString()}`;
 }
 
-async function schemaAvailable() {
-  const result = await pool.query(
+async function schemaAvailable(db=pool) {
+  const result = await db.query(
     `SELECT to_regclass('public.political_money_scores') AS scores`
   );
 
@@ -80,10 +81,10 @@ export async function ensureDarkMoneyExposureSchema() {
   );
 }
 
-async function evidenceByCommittee(cycle) {
-  if (!(await schemaAvailable())) return new Map();
+async function evidenceByCommittee(cycle, db=pool) {
+  if (!(await schemaAvailable(db))) return new Map();
 
-  const result = await pool.query(
+  const result = await db.query(
     `WITH transaction_totals AS (
        SELECT source_organization_id AS organization_id,
               COALESCE(
@@ -168,8 +169,8 @@ async function evidenceByCommittee(cycle) {
   );
 }
 
-async function legacyCommitteeRows(cycle) {
-  const result = await pool.query(
+async function legacyCommitteeRows(cycle, db=pool) {
+  const result = await db.query(
     `${COMMITTEE_EVIDENCE_CTE}, base AS (
        SELECT r.committee_id,
               COALESCE(
@@ -180,7 +181,7 @@ async function legacyCommitteeRows(cycle) {
               SUM(r.evidence_copy_count)::int AS stored_relationship_rows,
               BOOL_OR(r.evidence_review_required) AS evidence_review_required,
               COUNT(DISTINCT COALESCE(NULLIF(r.source_payload->>'recipient_name',''),'consultant:'||r.consultant_id::text))::int AS consultant_count,
-              (SELECT COUNT(DISTINCT COALESCE(e.linked_fec_candidate_id,'local:'||e.candidate_id::text))::int FROM evidence_source e WHERE e.committee_id=r.committee_id) AS candidate_count,
+              COALESCE(MAX(cc.candidate_count),0)::int AS candidate_count,
               COUNT(DISTINCT r.candidate_state)::int AS state_count,
               COUNT(DISTINCT r.candidate_party)::int AS party_count,
               COUNT(DISTINCT r.category)::int AS category_count,
@@ -200,6 +201,12 @@ async function legacyCommitteeRows(cycle) {
                   WHERE NULLIF(TRIM(r.category), '') IS NOT NULL
                 ) AS categories
          FROM evidence_rows r
+         LEFT JOIN (
+           SELECT committee_id,
+                  COUNT(DISTINCT COALESCE(linked_fec_candidate_id,'local:'||candidate_id::text))::int AS candidate_count
+             FROM evidence_source
+            GROUP BY committee_id
+         ) cc ON cc.committee_id=r.committee_id
         WHERE r.cycle = $1
           AND r.committee_id IS NOT NULL
           AND TRIM(r.committee_id) <> ''
@@ -348,7 +355,15 @@ function matchesFilters(row, options = {}) {
 }
 
 export async function getDarkMoneyExposure(options = {}) {
-  await ensureDarkMoneyExposureSchema();
+  // Validate the requested cycle before opening a database connection.
+  financeElectionCycle(options.cycle);
+  if(options.materialAlertsRead === true){
+    return withMaterialReadBudget(pool, db=>loadDarkMoneyExposure(options,db));
+  }
+  return loadDarkMoneyExposure(options,pool);
+}
+
+async function loadDarkMoneyExposure(options,db) {
 
   const cycle = financeElectionCycle(options.cycle);
   const limit = limitValue(options.limit);
@@ -360,8 +375,8 @@ export async function getDarkMoneyExposure(options = {}) {
   );
 
   const [legacyRows, evidence] = await Promise.all([
-    legacyCommitteeRows(cycle),
-    evidenceByCommittee(cycle),
+    legacyCommitteeRows(cycle,db),
+    evidenceByCommittee(cycle,db),
   ]);
 
   const merged = new Map();
@@ -416,7 +431,7 @@ export async function getDarkMoneyExposure(options = {}) {
     build: POLITICAL_MONEY_BUILD,
     cycle,
     limit,
-    import_coverage: await readMoneyImportCoverage(pool,"political-money",cycle),
+    import_coverage: await readMoneyImportCoverage(db,"political-money",cycle),
     filters: {
       cycle,
       state: clean(options.state).toUpperCase(),
@@ -460,8 +475,6 @@ export async function getDarkMoneyExposureProfile(
   committeeId,
   options = {}
 ) {
-  await ensureDarkMoneyExposureSchema();
-
   const id = clean(committeeId);
   if (!id) {
     const error = new Error("Invalid committee id");
