@@ -1,6 +1,6 @@
 import { pool } from "../db/pool.js";
 
- 
+
 
 import { getUnifiedExecutiveIntelligence } from "./unifiedExecutiveIntelligence.service.js";
 
@@ -16,7 +16,7 @@ import { getCoalitionActions, getCoalitionRankings } from "./coalitionIntelligen
 
 import { getInfluenceAlerts, getInfluenceRankings } from "./influence.service.js";
 
- 
+
 
 /**
 
@@ -32,7 +32,7 @@ import { getInfluenceAlerts, getInfluenceRankings } from "./influence.service.js
 
  */
 
- 
+
 
 const BUILD = "2.0.0-live-synthesis";
 
@@ -44,7 +44,7 @@ const MAX_SIGNALS = Number(process.env.DECISION_INTELLIGENCE_MAX_SIGNALS || 20);
 
 const MATERIALITY_THRESHOLD = Number(process.env.DECISION_INTELLIGENCE_MATERIALITY_THRESHOLD || 68);
 
- 
+
 
 const NATIONAL_VALUES = new Set([
 
@@ -64,7 +64,7 @@ const NATIONAL_VALUES = new Set([
 
 ]);
 
- 
+
 
 const clean = (value = "") => String(value ?? "").trim();
 
@@ -76,7 +76,7 @@ const obj = (value) => (value && typeof value === "object" && !Array.isArray(val
 
 const nowIso = () => new Date().toISOString();
 
- 
+
 
 function number(value, fallback = 0) {
 
@@ -86,7 +86,7 @@ function number(value, fallback = 0) {
 
 }
 
- 
+
 
 function integer(value, fallback = 0) {
 
@@ -94,7 +94,7 @@ function integer(value, fallback = 0) {
 
 }
 
- 
+
 
 function clamp(value, min = 0, max = 100) {
 
@@ -102,7 +102,7 @@ function clamp(value, min = 0, max = 100) {
 
 }
 
- 
+
 
 function average(values = []) {
 
@@ -114,7 +114,7 @@ function average(values = []) {
 
 }
 
- 
+
 
 function unique(values = []) {
 
@@ -122,7 +122,7 @@ function unique(values = []) {
 
 }
 
- 
+
 
 function firstDefined(...values) {
 
@@ -136,7 +136,7 @@ function firstDefined(...values) {
 
 }
 
- 
+
 
 function firstText(...values) {
 
@@ -152,7 +152,7 @@ function firstText(...values) {
 
 }
 
- 
+
 
 function safeDate(value) {
 
@@ -164,7 +164,7 @@ function safeDate(value) {
 
 }
 
- 
+
 
 function isNational(value = "") {
 
@@ -172,7 +172,7 @@ function isNational(value = "") {
 
 }
 
- 
+
 
 function normalizeState(value = "") {
 
@@ -184,7 +184,7 @@ function normalizeState(value = "") {
 
 }
 
- 
+
 
 function getFirmId(user = {}) {
 
@@ -204,7 +204,7 @@ function getFirmId(user = {}) {
 
 }
 
- 
+
 
 function canonicalPriority(value = "") {
 
@@ -222,7 +222,7 @@ function canonicalPriority(value = "") {
 
 }
 
- 
+
 
 function priorityWeight(priority = "") {
 
@@ -242,7 +242,7 @@ function priorityWeight(priority = "") {
 
 }
 
- 
+
 
 function canonicalRisk(value = "") {
 
@@ -260,7 +260,7 @@ function canonicalRisk(value = "") {
 
 }
 
- 
+
 
 function statusFromPriority(priority = "") {
 
@@ -274,7 +274,7 @@ function statusFromPriority(priority = "") {
 
 }
 
- 
+
 
 function smartRoute(text = "", explicitRoute = "") {
 
@@ -282,7 +282,7 @@ function smartRoute(text = "", explicitRoute = "") {
 
   if (explicit.startsWith("/")) return explicit;
 
- 
+
 
   const value = lower(text);
 
@@ -312,7 +312,7 @@ function smartRoute(text = "", explicitRoute = "") {
 
 }
 
- 
+
 
 function withTimeout(promise, timeoutMs, label) {
 
@@ -332,13 +332,13 @@ function withTimeout(promise, timeoutMs, label) {
 
   });
 
- 
+
 
   return Promise.race([promise, timeout]).finally(() => clearTimeout(timeoutId));
 
 }
 
- 
+
 
 async function runSource(key, loader, { optional = false } = {}) {
 
@@ -392,7 +392,7 @@ async function runSource(key, loader, { optional = false } = {}) {
 
 }
 
- 
+
 
 async function resolveWorkspace(workspaceId) {
 
@@ -400,7 +400,7 @@ async function resolveWorkspace(workspaceId) {
 
   if (!Number.isFinite(id) || id <= 0) return null;
 
- 
+
 
   const result = await pool.query(
 
@@ -446,13 +446,13 @@ async function resolveWorkspace(workspaceId) {
 
   );
 
- 
+
 
   return result.rows?.[0] || null;
 
 }
 
- 
+
 
 function normalizeRequest(input = {}) {
 
@@ -476,7 +476,7 @@ function normalizeRequest(input = {}) {
 
   }
 
- 
+
 
   const source = obj(input);
 
@@ -498,7 +498,7 @@ function normalizeRequest(input = {}) {
 
 }
 
- 
+
 
 async function resolveExecutionContext(input = {}) {
 
@@ -506,7 +506,7 @@ async function resolveExecutionContext(input = {}) {
 
   const requestedWorkspace = request.workspaceId ? await resolveWorkspace(request.workspaceId) : null;
 
- 
+
 
   if (request.workspaceId && !requestedWorkspace) {
 
@@ -518,13 +518,13 @@ async function resolveExecutionContext(input = {}) {
 
   }
 
- 
+
 
   const authenticatedFirmId = getFirmId(request.user);
 
   const workspaceFirmId = Number(requestedWorkspace?.firm_id || 0);
 
- 
+
 
   if (authenticatedFirmId && workspaceFirmId && authenticatedFirmId !== workspaceFirmId) {
 
@@ -536,7 +536,7 @@ async function resolveExecutionContext(input = {}) {
 
   }
 
- 
+
 
   const firmId = authenticatedFirmId || workspaceFirmId;
 
@@ -550,7 +550,7 @@ async function resolveExecutionContext(input = {}) {
 
   }
 
- 
+
 
   // Backward compatibility for the existing controller, which historically
 
@@ -570,7 +570,7 @@ async function resolveExecutionContext(input = {}) {
 
       };
 
- 
+
 
   return {
 
@@ -590,13 +590,13 @@ async function resolveExecutionContext(input = {}) {
 
 }
 
- 
+
 
 function normalizeSourceStatus(sourceResults = [], uei = {}) {
 
   const map = new Map();
 
- 
+
 
   for (const item of arr(uei?.source_status)) {
 
@@ -626,7 +626,7 @@ function normalizeSourceStatus(sourceResults = [], uei = {}) {
 
   }
 
- 
+
 
   for (const item of arr(sourceResults)) {
 
@@ -652,19 +652,19 @@ function normalizeSourceStatus(sourceResults = [], uei = {}) {
 
   }
 
- 
+
 
   return [...map.values()];
 
 }
 
- 
+
 
 function normalizeSignals(uei = {}, workspace = {}) {
 
   const output = [];
 
- 
+
 
   for (const item of arr(uei?.signals)) {
 
@@ -716,7 +716,7 @@ function normalizeSignals(uei = {}, workspace = {}) {
 
   }
 
- 
+
 
   for (const item of arr(workspace?.material_alerts)) {
 
@@ -762,7 +762,7 @@ function normalizeSignals(uei = {}, workspace = {}) {
 
   }
 
- 
+
 
   const seen = new Set();
 
@@ -780,7 +780,7 @@ function normalizeSignals(uei = {}, workspace = {}) {
 
 }
 
- 
+
 
 function materialSignals(signals = []) {
 
@@ -796,7 +796,7 @@ function materialSignals(signals = []) {
 
 }
 
- 
+
 
 function evidenceRef({ source, id = null, title = "", detail = "", route = "", state = "", score = null, priority = "", observedAt = null }) {
 
@@ -824,7 +824,7 @@ function evidenceRef({ source, id = null, title = "", detail = "", route = "", s
 
 }
 
- 
+
 
 function createCandidate({
 
@@ -882,7 +882,7 @@ function createCandidate({
 
   );
 
- 
+
 
   return {
 
@@ -932,7 +932,7 @@ function createCandidate({
 
 }
 
- 
+
 
 function buildWorkspaceExecutionCandidate(workspace = {}) {
 
@@ -946,11 +946,11 @@ function buildWorkspaceExecutionCandidate(workspace = {}) {
 
   const readiness = clamp(summary?.workspace_readiness_score);
 
- 
+
 
   if (urgentTasks <= 0 && pressure < 75) return null;
 
- 
+
 
   const evidence = arr(workspace?.executive_actions).slice(0, 5).map((item) =>
 
@@ -974,7 +974,7 @@ function buildWorkspaceExecutionCandidate(workspace = {}) {
 
   );
 
- 
+
 
   evidence.unshift(
 
@@ -998,7 +998,7 @@ function buildWorkspaceExecutionCandidate(workspace = {}) {
 
   );
 
- 
+
 
   const priority = pressure >= 90 || urgentTasks >= 8
 
@@ -1010,7 +1010,7 @@ function buildWorkspaceExecutionCandidate(workspace = {}) {
 
       : "medium";
 
- 
+
 
   return createCandidate({
 
@@ -1058,7 +1058,7 @@ function buildWorkspaceExecutionCandidate(workspace = {}) {
 
 }
 
- 
+
 
 function buildClientRiskCandidate(workspace = {}) {
 
@@ -1070,7 +1070,7 @@ function buildClientRiskCandidate(workspace = {}) {
 
   if (atRiskClients <= 0) return null;
 
- 
+
 
   const ratio = clients > 0 ? atRiskClients / clients : 0;
 
@@ -1080,7 +1080,7 @@ function buildClientRiskCandidate(workspace = {}) {
 
   const urgency = clamp(55 + atRiskClients * 7);
 
- 
+
 
   const evidence = [
 
@@ -1104,7 +1104,7 @@ function buildClientRiskCandidate(workspace = {}) {
 
   ];
 
- 
+
 
   return createCandidate({
 
@@ -1150,7 +1150,7 @@ function buildClientRiskCandidate(workspace = {}) {
 
 }
 
- 
+
 
 function buildMaterialAlertCandidate(workspace = {}, signals = []) {
 
@@ -1160,7 +1160,7 @@ function buildMaterialAlertCandidate(workspace = {}, signals = []) {
 
   if (!alerts.length && !material.length) return null;
 
- 
+
 
   const top = [...material].sort((a, b) => number(b.signal_score) - number(a.signal_score)).slice(0, 6);
 
@@ -1190,7 +1190,7 @@ function buildMaterialAlertCandidate(workspace = {}, signals = []) {
 
   );
 
- 
+
 
   return createCandidate({
 
@@ -1226,7 +1226,7 @@ function buildMaterialAlertCandidate(workspace = {}, signals = []) {
 
 }
 
- 
+
 
 function buildPoliticalSignalCandidate(uei = {}, signals = []) {
 
@@ -1238,13 +1238,13 @@ function buildPoliticalSignalCandidate(uei = {}, signals = []) {
 
   const totalSignals = integer(scopedSummary?.political_signals);
 
- 
+
 
   // Signal volume by itself is not a decision. Material evidence is required.
 
   if (!material.length && criticalCount <= 0) return null;
 
- 
+
 
   const top = [...material]
 
@@ -1258,7 +1258,7 @@ function buildPoliticalSignalCandidate(uei = {}, signals = []) {
 
     .slice(0, 6);
 
- 
+
 
   const evidence = top.map((item) =>
 
@@ -1286,11 +1286,11 @@ function buildPoliticalSignalCandidate(uei = {}, signals = []) {
 
   );
 
- 
+
 
   const topScore = top.length ? Math.max(...top.map((item) => number(item.signal_score))) : 70;
 
- 
+
 
   return createCandidate({
 
@@ -1336,7 +1336,7 @@ function buildPoliticalSignalCandidate(uei = {}, signals = []) {
 
 }
 
- 
+
 
 function buildUeiRecommendationCandidate(uei = {}) {
 
@@ -1348,7 +1348,7 @@ function buildUeiRecommendationCandidate(uei = {}) {
 
   ].filter(Boolean);
 
- 
+
 
   const material = recommendations.filter((item) => {
 
@@ -1358,13 +1358,13 @@ function buildUeiRecommendationCandidate(uei = {}) {
 
   });
 
- 
+
 
   const briefingRecommendation = clean(uei?.briefing?.recommended_action);
 
   if (!material.length && !briefingRecommendation) return null;
 
- 
+
 
   const evidence = material.slice(0, 5).map((item) =>
 
@@ -1392,7 +1392,7 @@ function buildUeiRecommendationCandidate(uei = {}) {
 
   );
 
- 
+
 
   const explicitPriority = material.length
 
@@ -1400,7 +1400,7 @@ function buildUeiRecommendationCandidate(uei = {}) {
 
     : "medium";
 
- 
+
 
   return createCandidate({
 
@@ -1450,7 +1450,7 @@ function buildUeiRecommendationCandidate(uei = {}) {
 
 }
 
- 
+
 
 function buildStrategyCandidate(strategyResult = {}, uei = {}) {
 
@@ -1460,7 +1460,7 @@ function buildStrategyCandidate(strategyResult = {}, uei = {}) {
 
   const recommendations = scoped.length ? scoped : direct;
 
- 
+
 
   const material = recommendations
 
@@ -1468,11 +1468,11 @@ function buildStrategyCandidate(strategyResult = {}, uei = {}) {
 
     .slice(0, 5);
 
- 
+
 
   if (!material.length) return null;
 
- 
+
 
   const evidence = material.map((item) =>
 
@@ -1500,7 +1500,7 @@ function buildStrategyCandidate(strategyResult = {}, uei = {}) {
 
   );
 
- 
+
 
   return createCandidate({
 
@@ -1536,7 +1536,7 @@ function buildStrategyCandidate(strategyResult = {}, uei = {}) {
 
 }
 
- 
+
 
 function buildForecastCandidate(forecastSummary = {}, battlegrounds = [], state = "") {
 
@@ -1544,7 +1544,7 @@ function buildForecastCandidate(forecastSummary = {}, battlegrounds = [], state 
 
   const rows = arr(battlegrounds);
 
- 
+
 
   const materialRows = rows
 
@@ -1560,13 +1560,13 @@ function buildForecastCandidate(forecastSummary = {}, battlegrounds = [], state 
 
     .slice(0, 5);
 
- 
+
 
   const summaryRisk = number(firstDefined(summary?.risk_score, summary?.national_risk, summary?.volatility_score, 0));
 
   if (!materialRows.length && summaryRisk < 70) return null;
 
- 
+
 
   const evidence = materialRows.map((item) =>
 
@@ -1594,7 +1594,7 @@ function buildForecastCandidate(forecastSummary = {}, battlegrounds = [], state 
 
   );
 
- 
+
 
   return createCandidate({
 
@@ -1630,7 +1630,7 @@ function buildForecastCandidate(forecastSummary = {}, battlegrounds = [], state 
 
 }
 
- 
+
 
 function buildCoalitionCandidate(rankings = [], actions = [], state = "") {
 
@@ -1640,11 +1640,11 @@ function buildCoalitionCandidate(rankings = [], actions = [], state = "") {
 
     .slice(0, 5);
 
- 
+
 
   if (!materialActions.length) return null;
 
- 
+
 
   const evidence = materialActions.map((item) =>
 
@@ -1672,7 +1672,7 @@ function buildCoalitionCandidate(rankings = [], actions = [], state = "") {
 
   );
 
- 
+
 
   const topRanking = arr(rankings)[0];
 
@@ -1704,7 +1704,7 @@ function buildCoalitionCandidate(rankings = [], actions = [], state = "") {
 
   }
 
- 
+
 
   return createCandidate({
 
@@ -1740,7 +1740,7 @@ function buildCoalitionCandidate(rankings = [], actions = [], state = "") {
 
 }
 
- 
+
 
 function buildInfluenceCandidate(rankings = [], alerts = [], state = "") {
 
@@ -1750,11 +1750,11 @@ function buildInfluenceCandidate(rankings = [], alerts = [], state = "") {
 
     .slice(0, 5);
 
- 
+
 
   if (!materialAlerts.length) return null;
 
- 
+
 
   const evidence = materialAlerts.map((item) =>
 
@@ -1782,7 +1782,7 @@ function buildInfluenceCandidate(rankings = [], alerts = [], state = "") {
 
   );
 
- 
+
 
   const topRanking = arr(rankings)[0];
 
@@ -1814,7 +1814,7 @@ function buildInfluenceCandidate(rankings = [], alerts = [], state = "") {
 
   }
 
- 
+
 
   return createCandidate({
 
@@ -1850,7 +1850,7 @@ function buildInfluenceCandidate(rankings = [], alerts = [], state = "") {
 
 }
 
- 
+
 
 function candidateSimilarityKey(candidate = {}) {
 
@@ -1866,13 +1866,13 @@ function candidateSimilarityKey(candidate = {}) {
 
 }
 
- 
+
 
 function mergeCandidates(candidates = []) {
 
   const map = new Map();
 
- 
+
 
   for (const candidate of arr(candidates).filter(Boolean)) {
 
@@ -1886,7 +1886,7 @@ function mergeCandidates(candidates = []) {
 
     }
 
- 
+
 
     const existing = map.get(key);
 
@@ -1894,7 +1894,7 @@ function mergeCandidates(candidates = []) {
 
     const secondary = preferred === candidate ? existing : candidate;
 
- 
+
 
     map.set(key, {
 
@@ -1910,13 +1910,13 @@ function mergeCandidates(candidates = []) {
 
   }
 
- 
+
 
   return [...map.values()];
 
 }
 
- 
+
 
 function materialCandidates(candidates = []) {
 
@@ -1930,7 +1930,7 @@ function materialCandidates(candidates = []) {
 
     if (evidenceCount <= 0) return false;
 
- 
+
 
     return (
 
@@ -1946,7 +1946,7 @@ function materialCandidates(candidates = []) {
 
 }
 
- 
+
 
 function decisionOptions(candidate = {}) {
 
@@ -1956,7 +1956,7 @@ function decisionOptions(candidate = {}) {
 
   const baseConfidence = clamp(candidate?.confidence_score);
 
- 
+
 
   return [
 
@@ -2030,7 +2030,7 @@ function decisionOptions(candidate = {}) {
 
 }
 
- 
+
 
 function decisionActions(candidate = {}, workspaceId = null) {
 
@@ -2058,7 +2058,7 @@ function decisionActions(candidate = {}, workspaceId = null) {
 
 }
 
- 
+
 
 function finalizeDecisions(candidates = [], workspaceId = null) {
 
@@ -2140,7 +2140,7 @@ function finalizeDecisions(candidates = [], workspaceId = null) {
 
 }
 
- 
+
 
 export async function getDecisionIntelligence(input = {}) {
 
@@ -2166,7 +2166,7 @@ export async function getDecisionIntelligence(input = {}) {
 
   } = context;
 
- 
+
 
   const sourceResults = await Promise.all([
 
@@ -2178,9 +2178,42 @@ export async function getDecisionIntelligence(input = {}) {
 
     runSource("executive_workspace", () =>
 
-      getExecutiveWorkspaceDashboard({ user, workspaceId })
+      getExecutiveWorkspaceDashboard({ user, workspaceId, requireSourceReads: true })
 
-    ),
+    )
+  ]);
+
+  const primarySourceMap=Object.fromEntries(sourceResults.map(item=>[item.key,item]));
+
+  if (!primarySourceMap.unified_executive_intelligence?.ok) {
+
+    const error = new Error("Unified Executive Intelligence is unavailable; Decision Intelligence cannot synthesize authoritative decisions.");
+
+    error.statusCode = 503;
+
+    error.detail = primarySourceMap.unified_executive_intelligence?.error || "";
+
+    throw error;
+
+  }
+
+
+
+  if (!primarySourceMap.executive_workspace?.ok) {
+
+    const error = new Error("Executive Workspace is unavailable; Decision Intelligence cannot validate workspace execution context.");
+
+    error.statusCode = 503;
+
+    error.detail = primarySourceMap.executive_workspace?.error || "";
+
+    throw error;
+
+  }
+
+
+
+  sourceResults.push(...await Promise.all([
 
     runSource("executive_mission_control", () =>
 
@@ -2210,9 +2243,9 @@ export async function getDecisionIntelligence(input = {}) {
 
     runSource("influence_alerts", () => getInfluenceAlerts({ state, limit: 30 }), { optional: true }),
 
-  ]);
+  ]));
 
- 
+
 
   const sourceMap = Object.fromEntries(sourceResults.map((item) => [item.key, item]));
 
@@ -2222,35 +2255,7 @@ export async function getDecisionIntelligence(input = {}) {
 
   const missionControl = obj(sourceMap.executive_mission_control?.data);
 
- 
 
-  if (!sourceMap.unified_executive_intelligence?.ok) {
-
-    const error = new Error("Unified Executive Intelligence is unavailable; Decision Intelligence cannot synthesize authoritative decisions.");
-
-    error.statusCode = 503;
-
-    error.detail = sourceMap.unified_executive_intelligence?.error || "";
-
-    throw error;
-
-  }
-
- 
-
-  if (!sourceMap.executive_workspace?.ok) {
-
-    const error = new Error("Executive Workspace is unavailable; Decision Intelligence cannot validate workspace execution context.");
-
-    error.statusCode = 503;
-
-    error.detail = sourceMap.executive_workspace?.error || "";
-
-    throw error;
-
-  }
-
- 
 
   const selectedWorkspace = obj(workspace?.selected_workspace).id
 
@@ -2258,11 +2263,11 @@ export async function getDecisionIntelligence(input = {}) {
 
     : requestedWorkspace || {};
 
- 
+
 
   const effectiveWorkspaceId = Number(selectedWorkspace?.id || workspaceId || 0) || null;
 
- 
+
 
   if (workspaceId && effectiveWorkspaceId && Number(workspaceId) !== Number(effectiveWorkspaceId)) {
 
@@ -2274,13 +2279,13 @@ export async function getDecisionIntelligence(input = {}) {
 
   }
 
- 
+
 
   const signals = normalizeSignals(uei, workspace);
 
   const materialSignalRows = materialSignals(signals);
 
- 
+
 
   const candidates = [
 
@@ -2304,13 +2309,13 @@ export async function getDecisionIntelligence(input = {}) {
 
   ].filter(Boolean);
 
- 
+
 
   const decisions = finalizeDecisions(candidates, effectiveWorkspaceId);
 
   const sourceStatus = normalizeSourceStatus(sourceResults, uei);
 
- 
+
 
   const availableSources = sourceStatus.filter((item) => item.status === "available").length;
 
@@ -2318,7 +2323,7 @@ export async function getDecisionIntelligence(input = {}) {
 
   const unavailableSources = sourceStatus.filter((item) => item.status === "unavailable").length;
 
- 
+
 
   const summary = {
 
@@ -2350,13 +2355,13 @@ export async function getDecisionIntelligence(input = {}) {
 
   };
 
- 
+
 
   const primaryDecision = decisions[0] || null;
 
   const mode = decisions.length > 0 ? "live-synthesis" : "live-no-material-decisions";
 
- 
+
 
   return {
 
@@ -2472,6 +2477,8 @@ export async function getDecisionIntelligence(input = {}) {
 
       executive_workspace: {
 
+        source_status: arr(workspace?.source_status),
+
         summary: obj(workspace?.summary),
 
         portfolio_summary: obj(workspace?.portfolio_summary),
@@ -2494,7 +2501,7 @@ export async function getDecisionIntelligence(input = {}) {
 
 }
 
- 
+
 
 /**
 
@@ -2524,7 +2531,7 @@ export async function seedDecisionIntelligence(workspaceId = null) {
 
 }
 
- 
+
 
 export async function getDecisionIntelligenceHealth() {
 
@@ -2532,7 +2539,7 @@ export async function getDecisionIntelligenceHealth() {
 
   let legacyTablesPresent = false;
 
- 
+
 
   try {
 
@@ -2540,7 +2547,7 @@ export async function getDecisionIntelligenceHealth() {
 
     legacyTablesPresent = Boolean(tableResult.rows?.[0]?.table_name);
 
- 
+
 
     if (legacyTablesPresent) {
 
@@ -2556,7 +2563,7 @@ export async function getDecisionIntelligenceHealth() {
 
   }
 
- 
+
 
   return {
 

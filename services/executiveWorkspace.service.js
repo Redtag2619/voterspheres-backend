@@ -1,8 +1,9 @@
 import { pool } from "../db/pool.js";
+import { loadWorkspaceSources } from "./workspaceSourceReads.js";
 
 import { getExecutiveMaterialAlerts } from "./materialAlerts.service.js";
 
- 
+
 
 function getFirmId(user = {}) {
 
@@ -10,7 +11,7 @@ function getFirmId(user = {}) {
 
 }
 
- 
+
 
 async function safeQuery(sql, params = []) {
 
@@ -30,7 +31,7 @@ async function safeQuery(sql, params = []) {
 
 }
 
- 
+
 
 function number(value = 0) {
 
@@ -38,7 +39,7 @@ function number(value = 0) {
 
 }
 
- 
+
 
 function normalize(value = "") {
 
@@ -46,7 +47,7 @@ function normalize(value = "") {
 
 }
 
- 
+
 
 function sameId(left, right) {
 
@@ -60,7 +61,7 @@ function sameId(left, right) {
 
 }
 
- 
+
 
 function riskTone(value = "") {
 
@@ -82,7 +83,7 @@ function riskTone(value = "") {
 
 }
 
- 
+
 
 function isOpenStatus(status = "") {
 
@@ -94,7 +95,7 @@ function isOpenStatus(status = "") {
 
 }
 
- 
+
 
 function isUrgentPriority(priority = "") {
 
@@ -108,7 +109,7 @@ function isUrgentPriority(priority = "") {
 
 }
 
- 
+
 
 function serializeWorkspace(row = {}) {
 
@@ -146,7 +147,7 @@ function serializeWorkspace(row = {}) {
 
 }
 
- 
+
 
 function isDefaultWorkspace(workspace = {}) {
 
@@ -154,7 +155,7 @@ function isDefaultWorkspace(workspace = {}) {
 
 }
 
- 
+
 
 function isNationalState(value = "") {
 
@@ -164,7 +165,7 @@ function isNationalState(value = "") {
 
 }
 
- 
+
 
 function stateMatches(rowState = "", workspaceState = "") {
 
@@ -182,7 +183,7 @@ function stateMatches(rowState = "", workspaceState = "") {
 
 }
 
- 
+
 
 function scopeAssignedRows(
 
@@ -200,7 +201,7 @@ function scopeAssignedRows(
 
   const includeUnassigned = includeDefaultUnassigned && isDefaultWorkspace(selectedWorkspace);
 
- 
+
 
   return rows.filter((row) => {
 
@@ -218,7 +219,7 @@ function scopeAssignedRows(
 
 }
 
- 
+
 
 function scopeWorkspaceContextRows(rows = [], selectedWorkspace = null) {
 
@@ -228,7 +229,7 @@ function scopeWorkspaceContextRows(rows = [], selectedWorkspace = null) {
 
   const selectedState = selectedWorkspace.state || "";
 
- 
+
 
   return rows.filter((row) => {
 
@@ -244,7 +245,7 @@ function scopeWorkspaceContextRows(rows = [], selectedWorkspace = null) {
 
 }
 
- 
+
 
 function scopeStateContextRows(rows = [], selectedWorkspace = null) {
 
@@ -254,7 +255,7 @@ function scopeStateContextRows(rows = [], selectedWorkspace = null) {
 
 }
 
- 
+
 
 function vendorGapStatus(vendor = {}) {
 
@@ -278,7 +279,7 @@ function vendorGapStatus(vendor = {}) {
 
     .toLowerCase();
 
- 
+
 
   return [
 
@@ -300,7 +301,7 @@ function vendorGapStatus(vendor = {}) {
 
 }
 
- 
+
 
 function workspaceScopeDescription(selectedWorkspace = null) {
 
@@ -312,13 +313,13 @@ function workspaceScopeDescription(selectedWorkspace = null) {
 
 }
 
- 
+
 
 export async function getExecutiveWorkspaces({ user = {} }) {
 
   const firmId = getFirmId(user);
 
- 
+
 
   const workspaces = firmId
 
@@ -406,7 +407,7 @@ export async function getExecutiveWorkspaces({ user = {} }) {
 
       `);
 
- 
+
 
   return {
 
@@ -416,7 +417,7 @@ export async function getExecutiveWorkspaces({ user = {} }) {
 
 }
 
- 
+
 
 export async function getExecutiveWorkspaceDashboard({
 
@@ -424,15 +425,34 @@ export async function getExecutiveWorkspaceDashboard({
 
   workspaceId = null,
 
+  requireSourceReads = false,
+
 }) {
 
   const firmId = getFirmId(user);
 
- 
+
+
+  if(requireSourceReads && !firmId){const error=new Error('Missing authenticated firm context.');error.statusCode=401;throw error;}
+
+  const sourceStatus = [];
+  async function readSource(key, sql, params=[]) {
+    const started=Date.now();
+    try {
+      const result=await pool.query(sql,params);
+      sourceStatus.push({key,status:'available',duration_ms:Date.now()-started,records:result.rows?.length||0});
+      return result.rows||[];
+    } catch(error) {
+      sourceStatus.push({key,status:'unavailable',duration_ms:Date.now()-started,records:null});
+      console.warn('[executive-workspace] source unavailable:',key,error.code||'QUERY_FAILED');
+      if(requireSourceReads){const failure=new Error('Executive Workspace source unavailable: '+key+'.');failure.code='WORKSPACE_SOURCE_UNAVAILABLE';failure.statusCode=503;throw failure;}
+      return [];
+    }
+  }
 
   const workspaces = firmId
 
-    ? await safeQuery(
+    ? await readSource("workspaces",
 
         `
 
@@ -478,7 +498,7 @@ export async function getExecutiveWorkspaceDashboard({
 
       )
 
-    : await safeQuery(`
+    : await readSource("workspaces", `
 
         SELECT
 
@@ -516,7 +536,14 @@ export async function getExecutiveWorkspaceDashboard({
 
       `);
 
- 
+
+
+  if(requireSourceReads && workspaceId && !workspaces.some(row=>sameId(row.id,workspaceId))) {
+    const exact=await readSource('selected_workspace',
+      'SELECT id, firm_id, name, slug, candidate_name, state, office, cycle, status, description, metadata, created_at, updated_at FROM workspaces WHERE id=$1 AND firm_id=$2 LIMIT 1', [workspaceId,firmId]);
+    if(!exact.length){const error=new Error('Requested workspace is unavailable in the authenticated firm.');error.statusCode=403;throw error;}
+    workspaces.push(exact[0]);
+  }
 
   const selectedWorkspace =
 
@@ -526,21 +553,22 @@ export async function getExecutiveWorkspaceDashboard({
 
     null;
 
- 
+
 
   const selectedId = selectedWorkspace?.id || null;
 
   const state = selectedWorkspace?.state || "";
 
- 
+
 
   // Load the firm's authoritative source rows once. The response below returns
 
   // selected-workspace data, while portfolio_summary preserves firm-wide totals.
 
-  const firmTasks = firmId
+  const { firmTasks, firmSignals, firmContacts, firmActivities, firmReports, firmVendors, firmClients, firmInvoices } = await loadWorkspaceSources({
+    firmTasks: async () => firmId
 
-    ? await safeQuery(
+    ? await readSource("tasks",
 
         `
 
@@ -562,7 +590,7 @@ export async function getExecutiveWorkspaceDashboard({
 
       )
 
-    : await safeQuery(`
+    : await readSource("tasks", `
 
         SELECT id, title, description, status, priority, state, source,
 
@@ -574,11 +602,8 @@ export async function getExecutiveWorkspaceDashboard({
 
         LIMIT 200
 
-      `);
-
- 
-
-  const firmSignals = await safeQuery(`
+      `),
+    firmSignals: async () => await readSource("signals", `
 
     SELECT id, title, summary, state, signal_type, risk, severity,
 
@@ -590,13 +615,10 @@ export async function getExecutiveWorkspaceDashboard({
 
     LIMIT 200
 
-  `);
+  `),
+    firmContacts: async () => firmId
 
- 
-
-  const firmContacts = firmId
-
-    ? await safeQuery(
+    ? await readSource("contacts",
 
         `
 
@@ -618,7 +640,7 @@ export async function getExecutiveWorkspaceDashboard({
 
       )
 
-    : await safeQuery(`
+    : await readSource("contacts", `
 
         SELECT id, full_name, organization, role_type, state, workspace_id,
 
@@ -630,17 +652,14 @@ export async function getExecutiveWorkspaceDashboard({
 
         LIMIT 200
 
-      `);
+      `),
+    firmActivities: async () => firmId
 
- 
-
-  const firmActivities = firmId
-
-    ? await safeQuery(
+    ? await readSource("activities",
 
         `
 
-          SELECT id, title, type, status, priority, due_date, workspace_id, created_at
+          SELECT id, title, COALESCE(to_jsonb(campaign_crm_activities)->>'type', to_jsonb(campaign_crm_activities)->>'activity_type') AS type, status, priority, due_date, workspace_id, created_at
 
           FROM campaign_crm_activities
 
@@ -656,9 +675,9 @@ export async function getExecutiveWorkspaceDashboard({
 
       )
 
-    : await safeQuery(`
+    : await readSource("activities", `
 
-        SELECT id, title, type, status, priority, due_date, workspace_id, created_at
+        SELECT id, title, COALESCE(to_jsonb(campaign_crm_activities)->>'type', to_jsonb(campaign_crm_activities)->>'activity_type') AS type, status, priority, due_date, workspace_id, created_at
 
         FROM campaign_crm_activities
 
@@ -666,13 +685,10 @@ export async function getExecutiveWorkspaceDashboard({
 
         LIMIT 200
 
-      `);
+      `),
+    firmReports: async () => firmId
 
- 
-
-  const firmReports = firmId
-
-    ? await safeQuery(
+    ? await readSource("reports",
 
         `
 
@@ -692,7 +708,7 @@ export async function getExecutiveWorkspaceDashboard({
 
       )
 
-    : await safeQuery(`
+    : await readSource("reports", `
 
         SELECT id, title, report_type, state, status, workspace_id, created_at
 
@@ -702,15 +718,8 @@ export async function getExecutiveWorkspaceDashboard({
 
         LIMIT 200
 
-      `);
-
- 
-
-  // These production tables do not currently expose workspace_id, so they are
-
-  // used only as geographic context for the selected workspace.
-
-  const firmVendors = await safeQuery(`
+      `),
+    firmVendors: async () => await readSource("vendors", `
 
     SELECT id, name, vendor_name, category, status, state, city, services,
 
@@ -722,13 +731,10 @@ export async function getExecutiveWorkspaceDashboard({
 
     LIMIT 200
 
-  `);
+  `),
+    firmClients: async () => firmId
 
- 
-
-  const firmClients = firmId
-
-    ? await safeQuery(
+    ? await readSource("clients",
 
         `
 
@@ -750,7 +756,7 @@ export async function getExecutiveWorkspaceDashboard({
 
       )
 
-    : await safeQuery(`
+    : await readSource("clients", `
 
         SELECT id, client_name, organization, state, status, health_status,
 
@@ -762,13 +768,10 @@ export async function getExecutiveWorkspaceDashboard({
 
         LIMIT 200
 
-      `);
+      `),
+    firmInvoices: async () => firmId
 
- 
-
-  const firmInvoices = firmId
-
-    ? await safeQuery(
+    ? await readSource("invoices",
 
         `
 
@@ -792,7 +795,7 @@ export async function getExecutiveWorkspaceDashboard({
 
       )
 
-    : await safeQuery(`
+    : await readSource("invoices", `
 
         SELECT i.id, i.title, i.amount, i.status, i.due_date, i.created_at,
 
@@ -806,9 +809,8 @@ export async function getExecutiveWorkspaceDashboard({
 
         LIMIT 200
 
-      `);
-
- 
+      `),
+  });
 
   const tasks = scopeAssignedRows(firmTasks, selectedWorkspace, {
 
@@ -838,8 +840,9 @@ export async function getExecutiveWorkspaceDashboard({
 
   const invoices = scopeStateContextRows(firmInvoices, selectedWorkspace);
 
- 
 
+
+  const materialStarted=Date.now();
   const materialAlerts = await getExecutiveMaterialAlerts({
 
     signals,
@@ -852,7 +855,10 @@ export async function getExecutiveWorkspaceDashboard({
 
   });
 
- 
+
+
+  sourceStatus.push({key:'material_alerts',status:materialAlerts.summary?.fec_available===false?'degraded':'available',duration_ms:Date.now()-materialStarted});
+  console.info('[executive-workspace] source timings:',JSON.stringify(sourceStatus.map(({key,status,duration_ms})=>({key,status,duration_ms}))));
 
   const openTasks = tasks.filter((task) => isOpenStatus(task.status));
 
@@ -882,7 +888,7 @@ export async function getExecutiveWorkspaceDashboard({
 
     .reduce((sum, invoice) => sum + number(invoice.amount), 0);
 
- 
+
 
   const pressureScore = Math.min(
 
@@ -908,13 +914,13 @@ export async function getExecutiveWorkspaceDashboard({
 
   );
 
- 
+
 
   const workspaceActivityCount =
 
     tasks.length + contacts.length + activities.length + reports.length + signals.length;
 
- 
+
 
   const workspaceReadinessScore = Math.min(
 
@@ -940,7 +946,7 @@ export async function getExecutiveWorkspaceDashboard({
 
   );
 
- 
+
 
   const executiveActions = [
 
@@ -1042,7 +1048,7 @@ export async function getExecutiveWorkspaceDashboard({
 
   ].slice(0, 10);
 
- 
+
 
   const firmOpenTasks = firmTasks.filter((task) => isOpenStatus(task.status));
 
@@ -1058,9 +1064,11 @@ export async function getExecutiveWorkspaceDashboard({
 
   );
 
- 
+
 
   return {
+
+    source_status: sourceStatus,
 
     selected_workspace: serializeWorkspace(selectedWorkspace),
 
