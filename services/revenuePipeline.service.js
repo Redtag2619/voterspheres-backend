@@ -148,7 +148,7 @@ export async function getRevenuePipeline({ user = {}, stage = "", state = "", q 
 
   const rows = await safeQuery(
     `
-      SELECT *
+      SELECT *, EXISTS (SELECT 1 FROM opportunity_entity_links l WHERE l.deal_id=revenue_pipeline_deals.id AND l.firm_id=revenue_pipeline_deals.firm_id) AS workflow_linked
       FROM revenue_pipeline_deals
       WHERE ${filters.join(" AND ")}
       ORDER BY
@@ -291,6 +291,8 @@ export async function updateRevenueDeal({ user = {}, id, payload = {} }) {
   const firmId = getFirmId(user);
   if (!firmId) throw new Error("Missing firm context.");
   if (!id) throw new Error("Deal id is required.");
+  const linked = await pool.query("SELECT deal_id FROM opportunity_entity_links WHERE deal_id=$1 AND firm_id=$2", [id, firmId]);
+  if (linked.rows.length) throw Object.assign(new Error("Open the linked opportunity workspace to edit or close this opportunity."), {statusCode:409});
 
   const current = await safeQuery(
     `
@@ -388,6 +390,8 @@ export async function deleteRevenueDeal({ user = {}, id }) {
   const firmId = getFirmId(user);
   if (!firmId) throw new Error("Missing firm context.");
   if (!id) throw new Error("Deal id is required.");
+  const linked = await pool.query("SELECT deal_id FROM opportunity_entity_links WHERE deal_id=$1 AND firm_id=$2", [id, firmId]);
+  if (linked.rows.length) throw Object.assign(new Error("Open the linked opportunity workspace to edit or close this opportunity."), {statusCode:409});
 
   await pool.query(
     `
