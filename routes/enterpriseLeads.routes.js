@@ -1,8 +1,9 @@
+import {enterpriseLeadEmail} from "../services/enterpriseLeadEmail.service.js";
 import express from "express";
 import { pool } from "../db/pool.js";
 import { requireAuth } from "../middleware/auth.middleware.js";
 import { requirePlatformOperator } from "../middleware/authorization.middleware.js";
-import { provisionEnterpriseLeadWorkspace } from "../services/enterpriseProvisioning.service.js"; 
+import { provisionEnterpriseLeadWorkspace } from "../services/enterpriseProvisioning.service.js";
 
 const router = express.Router();
 
@@ -633,101 +634,20 @@ router.post("/admin/:id/notes", async (req, res) => {
   }
 });
 
-router.post("/admin/:id/approve", async (req, res) => {
-  try {
-    await ensureEnterpriseLeadTables();
-
-    const result = await pool.query(
-      `
-        UPDATE enterprise_leads
-        SET
-          is_beta_approved = true,
-          stage = CASE WHEN stage::text = 'new' THEN 'qualified' ELSE stage END,
-          status = CASE WHEN status::text = 'new' THEN 'qualified' ELSE status END,
-          updated_at = NOW()
-        WHERE id = $1
-        RETURNING *
-      `,
-      [Number(req.params.id)]
-    );
-
-    return res.json({
-      ok: true,
-      lead: serializeLead(result.rows[0]),
-    });
-  } catch (error) {
-    return res.status(500).json({
-      error: error.message || "Failed to approve lead",
-    });
+// These routes remain behind requireAuth + requirePlatformOperator above.
+const leadMailHandler=work=>async(req,res)=>{
+  try{return res.json(await work(req));}
+  catch(error){
+    if(!error.statusCode)console.error('[enterprise-lead-email]',error.code||'EMAIL_STORAGE_ERROR');
+    return res.status(error.statusCode||503).json({ok:false,code:error.code||'EMAIL_STORAGE_ERROR',error:error.statusCode?error.message:'Email storage is unavailable. Check the migration and refresh before sending again.'});
   }
-});
-
-router.post("/admin/:id/invite", async (req, res) => {
-  try {
-    await ensureEnterpriseLeadTables();
-
-    const inviteLink = `${process.env.FRONTEND_URL || "https://www.voterspheres.org"}/signup?invite=enterprise-${req.params.id}`;
-
-    const result = await pool.query(
-      `
-        UPDATE enterprise_leads
-        SET
-          has_pending_invite = true,
-          invite_link = $2,
-          updated_at = NOW()
-        WHERE id = $1
-        RETURNING *
-      `,
-      [Number(req.params.id), inviteLink]
-    );
-
-    return res.json({
-      ok: true,
-      email_sent: false,
-      invite_link: inviteLink,
-      lead: serializeLead(result.rows[0]),
-    });
-  } catch (error) {
-    return res.status(500).json({
-      error: error.message || "Failed to invite lead",
-    });
-  }
-});
-
-router.post("/admin/:id/approve-and-invite", async (req, res) => {
-  try {
-    await ensureEnterpriseLeadTables();
-
-    const inviteLink = `${process.env.FRONTEND_URL || "https://www.voterspheres.org"}/signup?invite=enterprise-${req.params.id}`;
-
-    const result = await pool.query(
-      `
-        UPDATE enterprise_leads
-        SET
-          is_beta_approved = true,
-          has_pending_invite = true,
-          invite_link = $2,
-          stage = CASE WHEN stage::text = 'new' THEN 'qualified' ELSE stage END,
-          status = CASE WHEN status::text = 'new' THEN 'qualified' ELSE status END,
-          updated_at = NOW()
-        WHERE id = $1
-        RETURNING *
-      `,
-      [Number(req.params.id), inviteLink]
-    );
-
-    return res.json({
-      ok: true,
-      email_sent: false,
-      invite_link: inviteLink,
-      lead: serializeLead(result.rows[0]),
-    });
-  } catch (error) {
-    return res.status(500).json({
-      error: error.message || "Failed to approve and invite lead",
-    });
-  }
-});
+};
+router.post('/admin/:id/approve',leadMailHandler(req=>enterpriseLeadEmail.approve(req.user,req.params.id)));
+router.post('/admin/:id/invite',leadMailHandler(req=>enterpriseLeadEmail.email(req.user,req.params.id,{...req.body,purpose:'invitation'})));
+router.post('/admin/:id/approve-and-invite',leadMailHandler(req=>enterpriseLeadEmail.email(req.user,req.params.id,{...req.body,purpose:'invitation'},true)));
+router.post('/admin/:id/email',leadMailHandler(req=>enterpriseLeadEmail.email(req.user,req.params.id,{...req.body,purpose:'follow_up'})));
+router.get('/admin/:id/email-events',leadMailHandler(req=>enterpriseLeadEmail.history(req.user,req.params.id)));
+router.post('/admin/:id/email-events/:eventId/review',leadMailHandler(req=>enterpriseLeadEmail.reviewUnknown(req.user,req.params.id,req.params.eventId,req.body?.note)));
 
 router.post("/admin/:id/provision-workspace", async (req, res) => {
   try {
