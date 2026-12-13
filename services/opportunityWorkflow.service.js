@@ -1,3 +1,4 @@
+import {readVendorPayeeOpportunity} from "./vendorPayeeOpportunity.js";
 import {pool} from '../db/pool.js';
 import {getDirectMailDirectory} from './directMailDirectory.service.js';
 import {getSharedConsultantEvidence} from './sharedConsultantEvidence.service.js';
@@ -7,8 +8,9 @@ const admin=user=>['admin','firm_admin','super_admin','platform_admin'].includes
 function context(user) { return {firm:id(user?.firm_id),userId:id(user?.id)}; }
 const editable=(user,row)=>admin(user)||Number(row.owner_user_id)===Number(user.id);
 const tables={candidate:'candidates',consultant:'consultants',vendor:'vendors'};
-export function createOpportunityWorkflow(db=pool,{directory=getDirectMailDirectory,evidence=getSharedConsultantEvidence}={}) {
+export function createOpportunityWorkflow(db=pool,{directory=getDirectMailDirectory,evidence=getSharedConsultantEvidence,payee=readVendorPayeeOpportunity}={}) {
   async function readSource(ref,client=db) {
+    if(ref.kind==='vendor_payee')return payee(ref);
     let row,profile;
     if(ref.kind==='directory') {
       row=directory({limit:100}).results.find(item=>item.directory_id===ref.key);

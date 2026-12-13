@@ -11,8 +11,14 @@ export function text(value,max=500) {
   if (typeof value !== 'string' || value.length>max) throw failure(400,`Text must be at most ${max} characters.`);
   return value.trim();
 }
+export function parsePayeeReference(key){
+  let pair;try{pair=JSON.parse(text(key,500));}catch{throw failure(400,'Invalid payee reference.');}
+  if(!Array.isArray(pair)||pair.length!==2||!Number.isInteger(pair[0])||pair[0]<1900||pair[0]>2200||pair[0]%2||typeof pair[1]!=='string'||!pair[1].trim()||pair[1].length>200)throw failure(400,'Invalid payee name or transaction period.');
+  return pair;
+}
 export function reference(input={}) {
   const kind = input.kind;
+  if(kind==='vendor_payee')return {kind,key:JSON.stringify(parsePayeeReference(input.key))};
   if (!['candidate','consultant','vendor','directory'].includes(kind)) throw failure(400,'Invalid source type.');
   const key = kind==='directory' ? text(input.key,200) : String(id(input.key));
   if (!key || kind==='directory' && !/^web:[a-z0-9.-]+$/.test(key)) throw failure(400,'Invalid directory reference.');
@@ -38,7 +44,10 @@ export function safeWebsite(value) {
 export function sourceLinks(ref,fields) {
   const query=new URLSearchParams();
   const links=[];
-  if(ref.kind==='candidate') {
+  if(ref.kind==='vendor_payee'){
+    const [cycle,name]=parsePayeeReference(ref.key);
+    links.push({label:'Reported payee research in Vendor Network',url:'/vendors?'+new URLSearchParams({q:name,cycle:String(cycle),opportunity_payee_key:ref.key})});
+  } else if(ref.kind==='candidate') {
     query.set('record_id',ref.key);
     if(fields.fec_candidate_id) query.set('candidate_id',fields.fec_candidate_id);
     if(fields.election_year) query.set('cycle',String(fields.election_year));
