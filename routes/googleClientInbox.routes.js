@@ -12,6 +12,8 @@ router.post('/complete',run(r=>inbox.complete(r.user,r.body)));
 router.post('/disconnect',run(r=>inbox.disconnect(r.user)));
 router.get('/threads',run(r=>inbox.list(r.user,r.query)));
 router.get('/threads/:id',run(r=>inbox.thread(r.user,r.params.id)));
+router.post('/threads/:id/read',run(r=>inbox.markRead(r.user,r.params.id,r.body)));
+router.post('/threads/:id/trash',run(r=>inbox.trash(r.user,r.params.id,r.body)));
 router.post('/threads/:id/reply',run(r=>inbox.reply(r.user,r.params.id,r.body)));
 router.post('/threads/:id/replies/:eventId/review',run(r=>inbox.review(r.user,r.params.id,r.params.eventId,r.body?.note)));
 export default router;

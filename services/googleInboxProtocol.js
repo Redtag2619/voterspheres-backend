@@ -1,7 +1,7 @@
 import {readableBody} from './emailReadableText.js';
 import {createCipheriv,createDecipheriv,createHash,randomBytes} from 'node:crypto';
 export const MAILBOX='info@voterspheres.org';
-export const SCOPES=['https://www.googleapis.com/auth/gmail.readonly','https://www.googleapis.com/auth/gmail.send'];
+export const SCOPES=['https://www.googleapis.com/auth/gmail.modify'];
 export function fail(status,code,message){return Object.assign(new Error(message),{statusCode:status,code});}
 export function operator(user){if(!['platform_admin','platform_operator','super_admin'].includes(String(user?.role).toLowerCase())||!Number.isSafeInteger(Number(user?.id))||Number(user.id)<1)throw fail(403,'PLATFORM_ACCESS_REQUIRED','Platform operator access required.');return Number(user.id);}
 export const digest=v=>createHash('sha256').update(v).digest('hex');
