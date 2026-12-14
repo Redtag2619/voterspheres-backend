@@ -1,0 +1,17 @@
+import express from 'express';
+import {requireAuth} from '../middleware/auth.middleware.js';
+import {requirePlatformOperator} from '../middleware/authorization.middleware.js';
+import {googleClientInbox as inbox} from '../services/googleClientInbox.service.js';
+const router=express.Router();
+router.use(requireAuth,requirePlatformOperator);
+router.use((_req,res,next)=>{res.set('Cache-Control','no-store');next();});
+const run=work=>async(req,res)=>{try{res.json(await work(req));}catch(e){const status=Number(e.statusCode)||503;res.status(status).json({ok:false,code:e.code&&e.statusCode?e.code:'GOOGLE_INBOX_UNAVAILABLE',error:e.statusCode?e.message:'Client inbox is temporarily unavailable. Check backend configuration and schema.'});}};
+router.get('/status',run(r=>inbox.status(r.user)));
+router.post('/connect',run(r=>inbox.start(r.user)));
+router.post('/complete',run(r=>inbox.complete(r.user,r.body)));
+router.post('/disconnect',run(r=>inbox.disconnect(r.user)));
+router.get('/threads',run(r=>inbox.list(r.user,r.query)));
+router.get('/threads/:id',run(r=>inbox.thread(r.user,r.params.id)));
+router.post('/threads/:id/reply',run(r=>inbox.reply(r.user,r.params.id,r.body)));
+router.post('/threads/:id/replies/:eventId/review',run(r=>inbox.review(r.user,r.params.id,r.params.eventId,r.body?.note)));
+export default router;

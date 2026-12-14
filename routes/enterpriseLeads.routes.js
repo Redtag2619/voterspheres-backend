@@ -1,3 +1,4 @@
+import googleClientInboxRoutes from './googleClientInbox.routes.js';
 import {enterpriseLeadEmail} from "../services/enterpriseLeadEmail.service.js";
 import express from "express";
 import { pool } from "../db/pool.js";
@@ -320,6 +321,7 @@ router.post("/", async (req, res) => {
 });
 
 router.use("/admin", requireAuth, requirePlatformOperator);
+router.use("/admin/inbox", googleClientInboxRoutes);
 
 router.get("/admin", async (req, res) => {
   try {
