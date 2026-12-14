@@ -110,7 +110,7 @@ router.get("/forecast", async (_req, res) => {
   }
 });
 
-router.get("/rankings", async (_req, res) => {
+router.get("/rankings", async (req, res) => {
   try {
     res.set("Cache-Control", "no-store");
     res.json(await getIntelligenceRankings(req.query || {}));
