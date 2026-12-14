@@ -1,3 +1,4 @@
+import {requireFirmContext} from '../middleware/authorization.middleware.js';
 import express from "express";
 import crypto from "crypto";
 import nodemailer from "nodemailer";
@@ -182,7 +183,7 @@ async function sendInviteEmail({ email, first_name, firm_name, invite_link, role
   return { sent: true };
 }
 
-router.use(requireFirmAdmin);
+router.use(requireFirmAdmin, requireFirmContext);
 
 router.get("/", async (req, res) => {
   try {

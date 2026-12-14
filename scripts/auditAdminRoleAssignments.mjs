@@ -1,0 +1,4 @@
+import 'dotenv/config';
+import pool from '../config/database.js';
+let c;
+try{c=await pool.connect();await c.query('BEGIN READ ONLY');await c.query("SET LOCAL statement_timeout='5s'");const roles=await c.query("SELECT LOWER(TRIM(role)) AS role,COUNT(*)::text AS accounts FROM users GROUP BY LOWER(TRIM(role)) ORDER BY role");const operators=await c.query("SELECT id,email,role,firm_id,is_active FROM users WHERE LOWER(TRIM(role)) IN ('platform_admin','super_admin','platform_operator') ORDER BY id");await c.query('ROLLBACK');console.log(JSON.stringify({ok:true,roles:roles.rows,platform_accounts:operators.rows,records_changed:0,note:'Review each existing platform account. This audit neither promotes nor demotes any user. Firm admin is not platform operator.'},null,2));}catch(e){if(c)await c.query('ROLLBACK').catch(()=>{});console.error('Role audit failed:',e.code||'AUDIT_FAILED');process.exitCode=1;}finally{c?.release();await pool.end();}

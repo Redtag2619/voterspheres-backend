@@ -1,3 +1,4 @@
+import {normalizeFirmSignupRole} from '../services/firmRolePolicy.js';
 import express from "express";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
@@ -416,6 +417,8 @@ router.post("/signup", async (req, res) => {
       return res.status(400).json({ error: "Missing required signup fields" });
     }
 
+    const signupRole = normalizeFirmSignupRole(role);
+
     try {
       await assertBetaSignupAccess(email, invite_code);
     } catch (betaError) {
@@ -500,7 +503,7 @@ router.post("/signup", async (req, res) => {
         values ($1, $2, $3, $4, $5, $6, now())
         returning id, first_name, last_name, email, role, firm_id
       `,
-      [first_name, last_name, email, password_hash, role, firm.id]
+      [first_name, last_name, email, password_hash, signupRole, firm.id]
     );
 
     const user = userInsert.rows[0];

@@ -1,3 +1,5 @@
+import {platformAccount} from '../services/firmRolePolicy.js';
+import {requireFirmContext} from '../middleware/authorization.middleware.js';
 import express from "express";
 import bcrypt from "bcryptjs";
 import crypto from "crypto";
@@ -179,7 +181,7 @@ async function getFirmAdminUser(userId) {
   return result.rows?.[0] || null;
 }
 
-router.use(requireFirmAdmin);
+router.use(requireFirmAdmin, requireFirmContext);
 
 router.get("/", async (req, res) => {
   try {
@@ -350,6 +352,8 @@ router.patch("/:id", async (req, res) => {
       return res.status(403).json({ error: "Cannot manage users outside your firm" });
     }
 
+    if (platformAccount(targetUser)) return res.status(403).json({error:"Platform accounts cannot be managed through firm administration"});
+
     const allowedRoles = ["admin", "strategist", "analyst", "mailops", "user"];
     const nextRole = req.body?.role
       ? String(req.body.role).toLowerCase()
@@ -374,7 +378,7 @@ router.patch("/:id", async (req, res) => {
         SET
           role = $1,
           is_active = $2
-        WHERE id = $3
+        WHERE id = $3 AND firm_id = $4
         RETURNING
           id,
           first_name,
@@ -386,7 +390,7 @@ router.patch("/:id", async (req, res) => {
           invited_by_user_id,
           created_at
       `,
-      [nextRole, nextActive, targetUserId]
+      [nextRole, nextActive, targetUserId, adminUser.firm_id]
     );
 
     return res.json({
@@ -415,7 +419,7 @@ router.post("/:id/send-password-reset", async (req, res) => {
 
     const result = await safeQuery(
       `
-        SELECT id, first_name, email, firm_id
+        SELECT id, first_name, email, firm_id, role
         FROM users
         WHERE id = $1
         LIMIT 1
@@ -431,6 +435,8 @@ router.post("/:id/send-password-reset", async (req, res) => {
     if (Number(user.firm_id) !== Number(adminUser.firm_id)) {
       return res.status(403).json({ error: "Cannot manage users outside your firm" });
     }
+
+    if (platformAccount(user)) return res.status(403).json({error:"Platform account resets are not available through firm administration"});
 
     await ensurePasswordResetTable();
 
