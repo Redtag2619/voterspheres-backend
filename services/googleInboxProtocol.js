@@ -1,3 +1,4 @@
+import {readableBody} from './emailReadableText.js';
 import {createCipheriv,createDecipheriv,createHash,randomBytes} from 'node:crypto';
 export const MAILBOX='info@voterspheres.org';
 export const SCOPES=['https://www.googleapis.com/auth/gmail.readonly','https://www.googleapis.com/auth/gmail.send'];
@@ -17,9 +18,8 @@ export function unseal(text,key){try{const b=Buffer.from(text,'base64url'),d=cre
 export function gmailId(v){if(!/^[a-zA-Z0-9_-]{1,128}$/.test(String(v)))throw fail(400,'INVALID_GMAIL_ID','Invalid conversation ID.');return String(v);}
 export function emailAddress(value){const text=String(value||'').trim();if(/[\r\n]/.test(text))return null;const match=text.match(/^(?:[^<>]*<)?([^<>\s,@;]+@[^<>\s,@;]+\.[^<>\s,@;]+)>?$/);return match&&/^[A-Z0-9._%+'-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(match[1])?match[1].toLowerCase():null;}
 export const header=(payload,name)=>String((payload?.headers||[]).find(x=>String(x.name).toLowerCase()===name.toLowerCase())?.value||'').slice(0,2000);
-function plainParts(part,depth=0){if(depth>20)return [];if(part?.filename)return [];let out=[];if(part?.mimeType==='text/plain'&&part.body?.data){out.push(Buffer.from(part.body.data,'base64url').toString('utf8').slice(0,100000));}for(const child of (part?.parts||[]).slice(0,100))out.push(...plainParts(child,depth+1));return out;}
 function attachmentNames(part,depth=0){if(depth>20)return [];return [...(part?.filename?[String(part.filename).slice(0,255)]:[]),...(part?.parts||[]).slice(0,100).flatMap(p=>attachmentNames(p,depth+1))];}
-export function messageView(m){const p=m.payload||{},text=plainParts(p).join('\n').slice(0,100000);return {id:gmailId(m.id),thread_id:gmailId(m.threadId),from:header(p,'From'),to:header(p,'To'),subject:header(p,'Subject'),date:header(p,'Date'),timestamp:Number(m.internalDate)||0,unread:(m.labelIds||[]).includes('UNREAD'),sent:(m.labelIds||[]).includes('SENT'),text,plain_text_available:!!text,snippet:String(m.snippet||'').slice(0,1000),attachments:attachmentNames(p).slice(0,100)};}
+export function messageView(m){const p=m.payload||{},body=readableBody(p),text=body.text;return {id:gmailId(m.id),thread_id:gmailId(m.threadId),from:header(p,'From'),to:header(p,'To'),subject:header(p,'Subject'),date:header(p,'Date'),timestamp:Number(m.internalDate)||0,unread:(m.labelIds||[]).includes('UNREAD'),sent:(m.labelIds||[]).includes('SENT'),text,body_format:body.format,plain_text_available:!!text,snippet:String(m.snippet||'').slice(0,1000),attachments:attachmentNames(p).slice(0,100)};}
 export function replyData(thread,body){
  if(typeof body!=='string'||!body.trim()||body.length>20000)throw fail(400,'INVALID_REPLY','Enter a reply of up to 20,000 characters.');
  const incoming=[...(thread.messages||[])].reverse().find(m=>emailAddress(header(m.payload,'From'))&&emailAddress(header(m.payload,'From'))!==MAILBOX);
