@@ -1,3 +1,4 @@
+import {requireFirmContext} from '../middleware/authorization.middleware.js';
 import express from "express";
 
 import {
@@ -12,6 +13,7 @@ import { mailopsIv } from "../controllers/mailopsIv.controller.js";
 
 import { mailopsCampaign } from "../controllers/mailopsCampaign.controller.js";
 const router = express.Router();
+router.use(requireFirmContext);
 router.get("/iv/campaigns/status", mailopsCampaign.status);
 router.get("/iv/campaigns", mailopsCampaign.list);
 router.post("/iv/campaigns", mailopsCampaign.create);

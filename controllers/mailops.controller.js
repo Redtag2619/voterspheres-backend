@@ -1,3 +1,4 @@
+import {clientFirmId} from '../services/clientFirmScope.js';
 import { pool } from "../db/pool.js";
 import { publishEvent } from "../lib/intelligence.events.js";
 import { publishRealtimeEvent } from "../lib/realtime.bus.js";
@@ -177,6 +178,7 @@ function publishMailOps(type, event) {
   try {
     publishEvent({
       type,
+      firm_id: event.firm_id,
       channel: "intelligence:mailops",
       timestamp: new Date().toISOString(),
       payload,
@@ -188,6 +190,7 @@ function publishMailOps(type, event) {
   try {
     publishRealtimeEvent({
       type,
+      firm_id: event.firm_id,
       channel: "intelligence:mailops",
       timestamp: new Date().toISOString(),
       payload,
@@ -394,9 +397,9 @@ async function seedMailOpsEventsIfEmpty() {
   `);
 }
 
-function buildWhere(query = {}) {
-  const values = [];
-  const conditions = [];
+function buildWhere(query = {}, firmId) {
+  const values = [firmId];
+  const conditions = ["firm_id = $1"];
 
   const filterMap = {
     state: "state",
@@ -531,8 +534,8 @@ function buildMetrics(rows) {
 
 export async function getMailOpsOptions(req, res) {
   try {
-    await ensureMailOpsEventsTable();
-    await seedMailOpsPostalFacilitiesIfEmpty();
+    const firmId = clientFirmId(req.user);
+
 
     const [
       assignedTo,
@@ -547,46 +550,46 @@ export async function getMailOpsOptions(req, res) {
       pool.query(`
         SELECT DISTINCT assigned_to AS value
         FROM mailops_events
-        WHERE assigned_to IS NOT NULL AND assigned_to <> ''
+        WHERE firm_id = $1 AND assigned_to IS NOT NULL AND assigned_to <> ''
         ORDER BY assigned_to
-      `),
+      `, [firmId]),
       pool.query(`
         SELECT DISTINCT print_vendor AS value
         FROM mailops_events
-        WHERE print_vendor IS NOT NULL AND print_vendor <> ''
+        WHERE firm_id = $1 AND print_vendor IS NOT NULL AND print_vendor <> ''
         ORDER BY print_vendor
-      `),
+      `, [firmId]),
       pool.query(`
         SELECT DISTINCT permit_number AS value
         FROM mailops_events
-        WHERE permit_number IS NOT NULL AND permit_number <> ''
+        WHERE firm_id = $1 AND permit_number IS NOT NULL AND permit_number <> ''
         ORDER BY permit_number
-      `),
+      `, [firmId]),
       pool.query(`
         SELECT DISTINCT crid AS value
         FROM mailops_events
-        WHERE crid IS NOT NULL AND crid <> ''
+        WHERE firm_id = $1 AND crid IS NOT NULL AND crid <> ''
         ORDER BY crid
-      `),
+      `, [firmId]),
       pool.query(`
         SELECT DISTINCT COALESCE(mid, imb_mid) AS value
         FROM mailops_events
-        WHERE COALESCE(mid, imb_mid) IS NOT NULL
+        WHERE firm_id = $1 AND COALESCE(mid, imb_mid) IS NOT NULL
           AND COALESCE(mid, imb_mid) <> ''
         ORDER BY value
-      `),
+      `, [firmId]),
       pool.query(`
         SELECT DISTINCT office AS value
         FROM mailops_events
-        WHERE office IS NOT NULL AND office <> ''
+        WHERE firm_id = $1 AND office IS NOT NULL AND office <> ''
         ORDER BY office
-      `),
+      `, [firmId]),
       pool.query(`
         SELECT DISTINCT location AS value
         FROM mailops_events
-        WHERE location IS NOT NULL AND location <> ''
+        WHERE firm_id = $1 AND location IS NOT NULL AND location <> ''
         ORDER BY location
-      `),
+      `, [firmId]),
       pool.query(`
         SELECT
           facility_type,
@@ -625,7 +628,7 @@ export async function getMailOpsOptions(req, res) {
   } catch (error) {
     console.error("getMailOpsOptions error:", error.message);
 
-    return res.status(500).json({
+    return res.status(error.statusCode || 500).json({
       error: error.message || "Failed to load MailOps options",
     });
   }
@@ -633,9 +636,9 @@ export async function getMailOpsOptions(req, res) {
 
 export async function getMailOpsDashboard(req, res) {
   try {
-    await seedMailOpsEventsIfEmpty();
+    const firmId = clientFirmId(req.user);
 
-    const { values, whereSql } = buildWhere(req.query || {});
+    const { values, whereSql } = buildWhere(req.query || {}, firmId);
 
     const result = await pool.query(
       `
@@ -680,7 +683,7 @@ export async function getMailOpsDashboard(req, res) {
     });
   } catch (error) {
     console.error("getMailOpsDashboard error:", error.message);
-    return res.status(500).json({
+    return res.status(error.statusCode || 500).json({
       error: error.message || "Failed to load MailOps dashboard",
     });
   }
@@ -688,9 +691,9 @@ export async function getMailOpsDashboard(req, res) {
 
 export async function listMailOpsEvents(req, res) {
   try {
-    await seedMailOpsEventsIfEmpty();
+    const firmId = clientFirmId(req.user);
 
-    const { values, whereSql } = buildWhere(req.query || {});
+    const { values, whereSql } = buildWhere(req.query || {}, firmId);
 
     const result = await pool.query(
       `
@@ -710,7 +713,7 @@ export async function listMailOpsEvents(req, res) {
     });
   } catch (error) {
     console.error("listMailOpsEvents error:", error.message);
-    return res.status(500).json({
+    return res.status(error.statusCode || 500).json({
       error: error.message || "Failed to load MailOps events",
     });
   }
@@ -718,7 +721,7 @@ export async function listMailOpsEvents(req, res) {
 
 export async function createMailOpsEvent(req, res) {
   try {
-    await ensureMailOpsEventsTable();
+    const firmId = clientFirmId(req.user);
 
     const payload = req.body || {};
 
@@ -728,8 +731,8 @@ export async function createMailOpsEvent(req, res) {
       });
     }
 
-    const firmId = req.auth?.firmId ?? req.user?.firm_id ?? null;
-    const userId = req.auth?.userId ?? req.user?.id ?? null;
+
+    const userId = req.user?.id ?? null;
 
     const deliveryRisk = nullable(payload.delivery_risk) || calculateRisk(payload);
 
@@ -831,7 +834,7 @@ export async function createMailOpsEvent(req, res) {
     });
   } catch (error) {
     console.error("createMailOpsEvent error:", error.message);
-    return res.status(500).json({
+    return res.status(error.statusCode || 500).json({
       error: error.message || "Failed to create MailOps event",
     });
   }
@@ -839,7 +842,7 @@ export async function createMailOpsEvent(req, res) {
 
 export async function updateMailOpsEvent(req, res) {
   try {
-    await ensureMailOpsEventsTable();
+    const firmId = clientFirmId(req.user);
 
     const { eventId } = req.params;
     const payload = req.body || {};
@@ -944,12 +947,14 @@ export async function updateMailOpsEvent(req, res) {
     });
 
     values.push(eventId);
+    const idParam = values.length;
+    values.push(firmId);
 
     const result = await pool.query(
       `
         UPDATE mailops_events
         SET ${setParts.join(", ")}, updated_at = NOW()
-        WHERE id = $${values.length}
+        WHERE id = $${idParam} AND firm_id = $${values.length}
         RETURNING *
       `,
       values
@@ -970,7 +975,7 @@ export async function updateMailOpsEvent(req, res) {
     });
   } catch (error) {
     console.error("updateMailOpsEvent error:", error.message);
-    return res.status(500).json({
+    return res.status(error.statusCode || 500).json({
       error: error.message || "Failed to update MailOps event",
     });
   }

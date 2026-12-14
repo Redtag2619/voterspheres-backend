@@ -1072,3 +1072,5 @@ export async function getInfluenceAlerts({ state = "", severity = "", limit = 50
     count: result.rows.length,
   };
 }
+
+export { addEntity as addScopedInfluenceEntity, addEdge as addScopedInfluenceEdge, scoreEntities as scoreScopedInfluence };

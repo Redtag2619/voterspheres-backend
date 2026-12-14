@@ -670,8 +670,8 @@ export async function getIntelligenceForecast() {
   };
 }
 
-export async function getIntelligenceRankings() {
-  const fundraisingPayload = await getFundraisingLeaderboard(50);
+export async function getIntelligenceRankings(filters = {}) {
+  const fundraisingPayload = await getFundraisingLeaderboard({...filters, limit:50});
 
   return {
     generated_at: new Date().toISOString(),

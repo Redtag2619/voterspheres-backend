@@ -1,0 +1,1 @@
+export function clientFirmId(user){const id=Number(user?.firm_id);if(!Number.isSafeInteger(id)||id<1)throw Object.assign(new Error('Authenticated firm context is required.'),{statusCode:403});return id;}

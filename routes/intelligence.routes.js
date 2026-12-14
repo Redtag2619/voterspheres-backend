@@ -1,5 +1,5 @@
 import express from "express";
-import { requirePlatformOperator } from "../middleware/authorization.middleware.js"; 
+import { requirePlatformOperator } from "../middleware/authorization.middleware.js";
 import {
   getBattlegroundDashboardData,
   getCandidateIntelligenceSummary,
@@ -112,7 +112,8 @@ router.get("/forecast", async (_req, res) => {
 
 router.get("/rankings", async (_req, res) => {
   try {
-    res.json(await getIntelligenceRankings());
+    res.set("Cache-Control", "no-store");
+    res.json(await getIntelligenceRankings(req.query || {}));
   } catch (error) {
     sendError(res, error, "Failed to load intelligence rankings");
   }

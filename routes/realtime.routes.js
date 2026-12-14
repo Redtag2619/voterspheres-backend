@@ -1,10 +1,13 @@
-﻿import express from "express";
+import {requireFirmContext} from '../middleware/authorization.middleware.js';
+import {tenantRealtimeWriter} from '../services/tenantRealtimeWriter.js';
+import express from "express";
 import {
   addRealtimeClient,
   getRealtimeClientCount
 } from "../lib/realtime.bus.js";
 
 const router = express.Router();
+router.use(requireFirmContext);
 
 router.get("/stream", (req, res) => {
   res.writeHead(200, {
@@ -14,7 +17,7 @@ router.get("/stream", (req, res) => {
     "X-Accel-Buffering": "no"
   });
 
-  const removeClient = addRealtimeClient(res);
+  const removeClient = addRealtimeClient(tenantRealtimeWriter(res,req.user.firm_id));
 
   const heartbeat = setInterval(() => {
     try {
