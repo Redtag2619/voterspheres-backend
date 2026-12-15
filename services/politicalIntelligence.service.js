@@ -120,7 +120,7 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
 
   const reports = await safeQuery(
     `
-      SELECT to_jsonb(src)->'id' AS id, to_jsonb(src)->'title' AS title, to_jsonb(src)->'report_type' AS report_type, to_jsonb(src)->'state' AS state, to_jsonb(src)->'status' AS status, to_jsonb(src)->'created_at' AS created_at, COALESCE(NULLIF(to_jsonb(src)->>'cycle', ''), NULLIF(to_jsonb(src)->>'election_cycle', '')) AS cycle
+      SELECT to_jsonb(src)->'id' AS id, to_jsonb(src)->'workspace_id' AS workspace_id, to_jsonb(src)->'title' AS title, to_jsonb(src)->'report_type' AS report_type, to_jsonb(src)->'state' AS state, to_jsonb(src)->'status' AS status, to_jsonb(src)->'created_at' AS created_at, COALESCE(NULLIF(to_jsonb(src)->>'cycle', ''), NULLIF(to_jsonb(src)->>'election_cycle', '')) AS cycle
       FROM intelligence_reports src
       WHERE src.firm_id = $1${cycle ? " AND COALESCE(NULLIF(to_jsonb(src)->>'cycle', ''), NULLIF(to_jsonb(src)->>'election_cycle', '')) = $2" : ''}
       ORDER BY to_jsonb(src)->>'created_at' DESC
@@ -235,6 +235,7 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
       state: report.state || "National",
       risk: report.status || "Generated",
       report_type: report.report_type,
+      workspace_id: report.workspace_id,
       created_at: report.created_at,
     }));
     edges.push(edge("firm", id, "generated report", "firm_report", 2));
