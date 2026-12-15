@@ -9,7 +9,7 @@ export function selectPoliticalGraph({nodes=[],edges=[],query='',state='',type='
  for(const n of allNodes){const code=stateCode(n.state);if(!code)continue;n.state=code;n.meta.state=code;if(!groups.has(code))groups.set(code,[]);groups.get(code).push(n);}
  for(const [code,records] of groups){
   const id='state-'+code;
-  allNodes.push({id,label:STATES[code],type:'state',state:code,meta:{state:code,record_count:records.length,recorded_cycles:[...new Set(records.map(n=>String(n.meta?.cycle||'')).filter(Boolean))].sort(),description:'Geographic grouping of loaded firm-owned records. Not a verified campaign or payment relationship.'}});
+  allNodes.push({id,label:STATES[code],type:'state',state:code,meta:{state:code,record_count:records.length,recorded_cycles:[...new Set(records.map(n=>String(n.meta?.cycle||'')).filter(Boolean))].sort(),description:'Geographic grouping of loaded records; public research is labelled separately. Not a verified campaign or payment relationship.'}});
   for(const n of records)allEdges.push({id:id+'-'+n.id+'-geography',source:id,target:n.id,type:'recorded_geography',label:'recorded in state',meta:{basis:'Stored state field; geographic grouping only'}});
  }
  const q=String(query||'').trim().toLowerCase(), geography=stateCode(state);
@@ -20,5 +20,5 @@ export function selectPoliticalGraph({nodes=[],edges=[],query='',state='',type='
  const ranked=[...ordered.filter(n=>n.type==='firm'||n.type==='state'),...ordered.filter(n=>n.type!=='firm'&&n.type!=='state')];
  const selected=ranked.slice(0,nodeLimit), ids=new Set(selected.map(n=>n.id));
  const possible=allEdges.filter(e=>ids.has(e.source)&&ids.has(e.target)), selectedEdges=possible.slice(0,edgeLimit);
- return {nodes:selected,edges:selectedEdges,coverage:{available_nodes:ordered.length,returned_nodes:selected.length,omitted_nodes:Math.max(0,ordered.length-selected.length),omitted_edges:Math.max(0,possible.length-selectedEdges.length),cycle:String(cycle||''),note:'Bounded firm-owned snapshot; cycle selection uses explicitly stored cycle fields. Undated rows are included only in the all-cycles view. Geographic groups describe recorded state fields.'}};
+ return {nodes:selected,edges:selectedEdges,coverage:{available_nodes:ordered.length,returned_nodes:selected.length,omitted_nodes:Math.max(0,ordered.length-selected.length),omitted_edges:Math.max(0,possible.length-selectedEdges.length),cycle:String(cycle||''),note:'Bounded firm records and separately labelled public research; cycle selection uses explicitly stored cycle fields. Undated rows are included only in the all-cycles view. Geographic groups describe recorded state fields.'}};
 }

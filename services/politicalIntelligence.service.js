@@ -1,3 +1,4 @@
+import {readPublicVendorGraph} from "./politicalGraphVendorResearch.service.js";
 import { pool } from "../db/pool.js";
 import { selectPoliticalGraph } from "./politicalGraphSelection.js";
 
@@ -110,7 +111,7 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
     `
       SELECT to_jsonb(src)->'id' AS id, to_jsonb(src)->'name' AS name, to_jsonb(src)->'vendor_name' AS vendor_name, to_jsonb(src)->'category' AS category, to_jsonb(src)->'state' AS state, to_jsonb(src)->'status' AS status, to_jsonb(src)->'risk' AS risk, to_jsonb(src)->'coverage_tier' AS coverage_tier, COALESCE(NULLIF(to_jsonb(src)->>'cycle', ''), NULLIF(to_jsonb(src)->>'election_cycle', '')) AS cycle
       FROM vendors src
-      WHERE src.firm_id = $1${cycle ? " AND COALESCE(NULLIF(to_jsonb(src)->>'cycle', ''), NULLIF(to_jsonb(src)->>'election_cycle', '')) = $2" : ''}
+      WHERE to_jsonb(src)->>'firm_id' = $1::text${cycle ? " AND COALESCE(NULLIF(to_jsonb(src)->>'cycle', ''), NULLIF(to_jsonb(src)->>'election_cycle', '')) = $2" : ''}
       ORDER BY to_jsonb(src)->>'updated_at' DESC NULLS LAST, to_jsonb(src)->>'created_at' DESC NULLS LAST
       LIMIT 80
     `,
@@ -268,6 +269,10 @@ export async function getPoliticalIntelligenceGraph({ user = {}, query = "", sta
     else edges.push(edge("firm", id, "tracks task", "firm_task", 1));
   }
 
+  const publicVendors=await readPublicVendorGraph(cycle);
+  nodes.push(...publicVendors.nodes);edges.push(...publicVendors.edges);sources.push(publicVendors.source);
+  const vendorSource=sources.find(item=>item.source==='vendors');
+  if(vendorSource)vendorSource.note='Private vendor rows require a stored matching firm_id. Unowned directory rows are excluded; public FEC research is separate.';
   const selection = selectPoliticalGraph({nodes, edges, query, state, type, cycle});
   const filteredNodes = selection.nodes;
   const filteredEdges = selection.edges;
