@@ -3,7 +3,7 @@ export function stateCode(value) {
  const text=String(value||'').trim().toLowerCase();
  return Object.keys(STATES).find(code=>code.toLowerCase()===text||STATES[code].toLowerCase()===text)||'';
 }
-export function selectPoliticalGraph({nodes=[],edges=[],query='',state='',type='',cycle='',nodeLimit=260,edgeLimit=420}) {
+export function selectPoliticalGraph({nodes=[],edges=[],query='',state='',type='',cycle='',nodeLimit=1000,edgeLimit=3000}) {
  const allNodes=nodes.map(n=>({...n,meta:{...n.meta}})), allEdges=edges.map(e=>({...e}));
  const groups=new Map();
  for(const n of allNodes){const code=stateCode(n.state);if(!code)continue;n.state=code;n.meta.state=code;if(!groups.has(code))groups.set(code,[]);groups.get(code).push(n);}
