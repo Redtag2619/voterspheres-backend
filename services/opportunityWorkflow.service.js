@@ -1,3 +1,4 @@
+import {savedStageNotes,mergeStageNotes} from './opportunityStageNotes.js';
 import {readVendorPayeeOpportunity} from "./vendorPayeeOpportunity.js";
 import {pool} from '../db/pool.js';
 import {getDirectMailDirectory} from './directMailDirectory.service.js';
@@ -59,13 +60,14 @@ export function createOpportunityWorkflow(db=pool,{directory=getDirectMailDirect
       FROM opportunity_entity_links l JOIN revenue_pipeline_deals d ON d.id=l.deal_id AND d.firm_id=l.firm_id
       WHERE l.deal_id=$1 AND l.firm_id=$2${lock?' FOR UPDATE OF l,d':''}`,[id(dealId),firm])).rows[0];
     if(!row)throw failure(404,'Opportunity not found.');
+    if(!Object.hasOwn(row,'stage_notes'))throw failure(503,'Stage notes schema is not installed.');
     return row;
   }
   async function options(user) {
     const {firm}=context(user);
     const owners=await db.query("SELECT id,first_name,last_name,email FROM users WHERE firm_id=$1 AND is_active IS NOT FALSE ORDER BY id",[firm]);
     const workspaces=await db.query('SELECT id,name FROM workspaces WHERE firm_id=$1 ORDER BY id',[firm]);
-    return {owners:owners.rows,workspaces:workspaces.rows,stages:STAGES};
+    return {owners:owners.rows,workspaces:workspaces.rows,stages:STAGES,stage_notes_version:1};
   }
   async function preview(user,input) {context(user);return readSource(reference(input));}
   async function create(user,input) {
@@ -79,14 +81,15 @@ export function createOpportunityWorkflow(db=pool,{directory=getDirectMailDirect
       const ownerId=await owner(client,input.owner_user_id===undefined||input.owner_user_id===''?userId:input.owner_user_id,firm);
       const workspaceId=await workspace(client,input.workspace_id,firm);
       const stage=input.stage||'lead';if(!STAGES.includes(stage))throw failure(400,'Invalid stage.');
-      const f=source.fields,title=text(input.title||source.name,300),notes=text(input.notes||'',20000),next=text(input.next_step||'',2000);
+      const f=source.fields,title=text(input.title||source.name,300);
+      const {entries,notes,next}=mergeStageNotes({stage,stage_notes:{},notes:'',next_step:''},input,stage);
       if(!title)throw failure(400,'Enter an opportunity title.');
       const deal=(await client.query(`INSERT INTO revenue_pipeline_deals
         (firm_id,title,organization,contact_name,email,phone,state,office,party,source,stage,value,probability,next_step,notes,candidate_id)
         VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,'linked_research',$10,NULL,NULL,$11,$12,$13) RETURNING id`,
         [firm,title,source.name,ref.kind==='candidate'?source.name:'',f['profile.email']||f.email||f.contact_email||'',f['profile.phone']||f.phone||'',f.state||f.state_code||'',f.office||'',f.party||'',stage,next,notes,ref.kind==='candidate'?id(ref.key):null])).rows[0];
-      await client.query(`INSERT INTO opportunity_entity_links(deal_id,firm_id,entity_kind,entity_key,owner_user_id,workspace_id,created_by_user_id,reviewed_source)
-        VALUES($1,$2,$3,$4,$5,$6,$7,$8::jsonb)`,[deal.id,firm,ref.kind,ref.key,ownerId,workspaceId,userId,JSON.stringify(source)]);
+      await client.query(`INSERT INTO opportunity_entity_links(deal_id,firm_id,entity_kind,entity_key,owner_user_id,workspace_id,created_by_user_id,reviewed_source,stage_notes)
+        VALUES($1,$2,$3,$4,$5,$6,$7,$8::jsonb,$9::jsonb)`,[deal.id,firm,ref.kind,ref.key,ownerId,workspaceId,userId,JSON.stringify(source),JSON.stringify(entries)]);
       return {deal_id:deal.id,existing:false};
     });
   }
@@ -104,7 +107,7 @@ export function createOpportunityWorkflow(db=pool,{directory=getDirectMailDirect
     try{current=await readSource({kind:row.entity_kind,key:row.entity_key});}catch(error){sourceStatus=error.statusCode===404?'removed':'unavailable';}
     const tasks=await db.query(`SELECT id,title,status,priority,workspace_id FROM public.tasks
       WHERE firm_id=$1 AND metadata->>'opportunity_id'=$2 ORDER BY updated_at DESC,id DESC LIMIT 101`,[firm,String(row.deal_id)]);
-    return {opportunity:row,can_edit:editable(user,row),source_status:sourceStatus,current_source:current,
+    return {stage_notes_version:1,opportunity:{...row,stage_notes:savedStageNotes(row)},can_edit:editable(user,row),source_status:sourceStatus,current_source:current,
       changes:current?changes({...row.reviewed_source?.fields,saved_filing_evidence:row.reviewed_source?.evidence},{...current.fields,saved_filing_evidence:current.evidence}):[],tasks:tasks.rows.slice(0,100),tasks_truncated:tasks.rows.length>100,policy:POLICY};
   }
   async function update(user,dealId,input) {
@@ -114,7 +117,8 @@ export function createOpportunityWorkflow(db=pool,{directory=getDirectMailDirect
       if(!editable(user,row))throw failure(403,'Only the opportunity owner or a firm administrator can edit.');
       if(Number(input.revision)!==Number(row.revision))throw failure(409,'Another update was saved. Reload before saving your changes.');
       const stage=input.stage??row.stage;if(!STAGES.includes(stage))throw failure(400,'Invalid stage.');
-      const title=text(input.title??row.title,300),notes=text(input.notes??row.notes??'',20000),next=text(input.next_step??row.next_step??'',2000);
+      const title=text(input.title??row.title,300);
+      const {entries,notes,next}=mergeStageNotes(row,input,stage);
       if(!title)throw failure(400,'Enter an opportunity title.');
       const ownerId=await owner(client,input.owner_user_id??row.owner_user_id,firm);
       let reviewed=row.reviewed_source;
@@ -124,7 +128,7 @@ export function createOpportunityWorkflow(db=pool,{directory=getDirectMailDirect
         reviewed=source;
       }
       await client.query('UPDATE revenue_pipeline_deals SET title=$1,stage=$2,notes=$3,next_step=$4,updated_at=NOW() WHERE id=$5 AND firm_id=$6',[title,stage,notes,next,row.deal_id,firm]);
-      await client.query('UPDATE opportunity_entity_links SET owner_user_id=$1,reviewed_source=$2::jsonb,revision=revision+1,updated_at=NOW() WHERE deal_id=$3 AND firm_id=$4',[ownerId,JSON.stringify(reviewed),row.deal_id,firm]);
+      await client.query('UPDATE opportunity_entity_links SET owner_user_id=$1,reviewed_source=$2::jsonb,stage_notes=$5::jsonb,revision=revision+1,updated_at=NOW() WHERE deal_id=$3 AND firm_id=$4',[ownerId,JSON.stringify(reviewed),row.deal_id,firm,JSON.stringify(entries)]);
       return {deal_id:row.deal_id};
     });
   }
