@@ -1,3 +1,4 @@
+import {readFirmForecastEvidence} from '../services/firmForecastEvidence.service.js';
 import {requireFirmContext} from '../middleware/authorization.middleware.js';
 import {readFirmInfluence,firmInfluenceResponse} from '../services/firmInfluenceRead.service.js';
 import express from "express";
@@ -21,6 +22,12 @@ import {
 
 const router = express.Router();
 router.use(requireFirmContext);
+// A separate read-only contract; the global forecast withholding below remains intact.
+router.get('/forecast/evidence',async(req,res)=>{
+ res.set('Cache-Control','no-store');
+ try{return res.json(await readFirmForecastEvidence(req.user));}
+ catch(error){return res.status(error.statusCode||503).json({ok:false,error:error.statusCode?error.message:'Forecast evidence is temporarily unavailable.'});}
+});
 // Client reads never touch mixed global snapshots or run schema/sync operations.
 router.use(async(req,res,next)=>{
  if(req.method!=='GET')return next();
