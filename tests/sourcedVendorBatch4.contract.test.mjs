@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createHash} from 'node:crypto';
+import {validateSourcedVendorManifest,sourcedVendorImportPlan} from '../services/sourcedVendorImport.js';
+const completeManifest=JSON.parse(fs.readFileSync(new URL('../data/sourcedVendorImport.json',import.meta.url)));
+// Keep this batch's assertions stable when future batches extend the manifest.
+const manifest={...completeManifest,profiles:completeManifest.profiles.slice(0,52)};
+test('batch four validates all sourced fields and 52 unique business profiles',()=>{validateSourcedVendorManifest(completeManifest);assert.equal(manifest.profiles.length,52);assert.equal(new Set(manifest.profiles.map(p=>p.external_id)).size,52);});
+test('the original 36 profile values remain byte-equivalent after JSON serialization',()=>{assert.equal(createHash('sha256').update(JSON.stringify(manifest.profiles.slice(0,36))).digest('hex'),'39b6b41a0fe3e6bb5204bc81efb7d7fc24321b566d24070ecc612d301f9e99e2');});
+test('sixteen additions preserve the earlier36 and never resolve a payee by name',()=>{const existing=manifest.profiles.slice(0,36).map((p,i)=>({...p,id:i+3,vendor_name:p.name,source:manifest.source}));const plan=sourcedVendorImportPlan(manifest,existing);assert.equal(plan.preserved,36);assert.equal(plan.inserts,16);assert.equal(plan.conflicts,0);assert.ok(manifest.profiles.every(p=>p.fec_identity_status==='not_linked'));});
+test('published field coverage retains form-only and protected values as missing',()=>{const added=manifest.profiles.slice(36);assert.equal(added.filter(p=>p.email).length,10);assert.equal(added.filter(p=>p.phone).length,9);for(const name of ['FlexPoint Media','Red Maverick Media']){const p=added.find(p=>p.name===name);assert.equal(p.email,null);assert.equal(p.phone,null);}for(const name of ['BrabenderCox','Mobilize the Message','The Prosper Group'])assert.equal(added.find(p=>p.name===name).email,null);});

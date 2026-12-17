@@ -540,6 +540,249 @@
       },
       "contact_status": "published_contact_unverified_delivery",
       "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:thematiccampaigns.com",
+      "name": "Thematic Campaigns",
+      "website": "https://thematiccampaigns.com/partner-with-us/",
+      "email": "info@thematiccampaigns.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://thematiccampaigns.com/partner-with-us/",
+      "field_sources": {
+        "website": "https://thematiccampaigns.com/partner-with-us/",
+        "email": "https://thematiccampaigns.com/partner-with-us/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:flexpointmedia.com",
+      "name": "FlexPoint Media",
+      "website": "https://flexpointmedia.com/contact/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://flexpointmedia.com/contact/",
+      "field_sources": {
+        "website": "https://flexpointmedia.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:canalpartnersmedia.com",
+      "name": "Canal Partners Media",
+      "website": "https://www.canalpartnersmedia.com/",
+      "email": null,
+      "phone": "770-427-0735",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.canalpartnersmedia.com/",
+      "field_sources": {
+        "website": "https://www.canalpartnersmedia.com/",
+        "phone": "https://www.canalpartnersmedia.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:brabendercox.com",
+      "name": "BrabenderCox",
+      "website": "https://www.brabendercox.com/contact",
+      "email": null,
+      "phone": "703-896-5300",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.brabendercox.com/contact",
+      "field_sources": {
+        "website": "https://www.brabendercox.com/contact",
+        "phone": "https://www.brabendercox.com/contact"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:redmaverickmedia.com",
+      "name": "Red Maverick Media",
+      "website": "https://www.redmaverickmedia.com/work-with-us/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.redmaverickmedia.com/work-with-us/",
+      "field_sources": {
+        "website": "https://www.redmaverickmedia.com/work-with-us/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:theoutreachteam.net",
+      "name": "The Outreach Team",
+      "website": "https://www.theoutreachteam.net/contact/",
+      "email": "theoutreachteam@theoutreachteam.net",
+      "phone": "607-323-7572",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.theoutreachteam.net/contact/",
+      "field_sources": {
+        "website": "https://www.theoutreachteam.net/contact/",
+        "email": "https://www.theoutreachteam.net/contact/",
+        "phone": "https://www.theoutreachteam.net/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:redmountaindirect.com",
+      "name": "Red Mountain Direct",
+      "website": "https://www.redmountaindirect.com/",
+      "email": "info@redmountaindirect.com",
+      "phone": "801-382-7046",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.redmountaindirect.com/",
+      "field_sources": {
+        "website": "https://www.redmountaindirect.com/",
+        "email": "https://www.redmountaindirect.com/",
+        "phone": "https://www.redmountaindirect.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:berniconsulting.com",
+      "name": "Berni Consulting",
+      "website": "https://berniconsulting.com/contact/",
+      "email": "info@berniconsulting.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://berniconsulting.com/contact/",
+      "field_sources": {
+        "website": "https://berniconsulting.com/contact/",
+        "email": "https://berniconsulting.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:apollomessagingandmedia.com",
+      "name": "Apollo Messaging & Media",
+      "website": "https://www.apollomessagingandmedia.com/",
+      "email": "info@apollomessagingandmedia.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.apollomessagingandmedia.com/",
+      "field_sources": {
+        "website": "https://www.apollomessagingandmedia.com/",
+        "email": "https://www.apollomessagingandmedia.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:kennedycommunications.com",
+      "name": "Kennedy Communications",
+      "website": "https://kennedycommunications.com/",
+      "email": "info@kennedycommunications.com",
+      "phone": "202-333-7889",
+      "checked_on": "2026-12-17",
+      "source_url": "https://kennedycommunications.com/",
+      "field_sources": {
+        "website": "https://kennedycommunications.com/",
+        "email": "https://kennedycommunications.com/",
+        "phone": "https://kennedycommunications.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:delcielomedia.com",
+      "name": "Del Cielo Media",
+      "website": "https://delcielomedia.com/",
+      "email": "info@delcielomedia.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://delcielomedia.com/",
+      "field_sources": {
+        "website": "https://delcielomedia.com/",
+        "email": "https://delcielomedia.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:mobilizethemessage.com",
+      "name": "Mobilize the Message",
+      "website": "https://www.mobilizethemessage.com/contact-us/",
+      "email": null,
+      "phone": "202-599-0325",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.mobilizethemessage.com/contact-us/",
+      "field_sources": {
+        "website": "https://www.mobilizethemessage.com/contact-us/",
+        "phone": "https://www.mobilizethemessage.com/contact-us/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:prospergroupcorp.com",
+      "name": "The Prosper Group",
+      "website": "https://www.prospergroupcorp.com/",
+      "email": null,
+      "phone": "317-886-4438",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.prospergroupcorp.com/",
+      "field_sources": {
+        "website": "https://www.prospergroupcorp.com/",
+        "phone": "https://www.prospergroupcorp.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:authentic.org",
+      "name": "Authentic",
+      "website": "https://authentic.org/",
+      "email": "hello@authentic.org",
+      "phone": "331-303-0671",
+      "checked_on": "2026-12-17",
+      "source_url": "https://authentic.org/",
+      "field_sources": {
+        "website": "https://authentic.org/",
+        "email": "https://authentic.org/",
+        "phone": "https://authentic.org/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:axmediateam.com",
+      "name": "AxMedia",
+      "website": "https://axmediateam.com/home/contact/",
+      "email": "competitive@axmediateam.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://axmediateam.com/home/contact/",
+      "field_sources": {
+        "website": "https://axmediateam.com/home/contact/",
+        "email": "https://axmediateam.com/home/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:lexpolitica.com",
+      "name": "Lex Politica",
+      "website": "https://lexpolitica.com/contact",
+      "email": "info@lexpolitica.com",
+      "phone": "202-417-3529",
+      "checked_on": "2026-12-17",
+      "source_url": "https://lexpolitica.com/contact",
+      "field_sources": {
+        "website": "https://lexpolitica.com/contact",
+        "email": "https://lexpolitica.com/contact",
+        "phone": "https://lexpolitica.com/contact"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
     }
   ]
 }
