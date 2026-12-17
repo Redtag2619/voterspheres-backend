@@ -434,6 +434,112 @@
       },
       "contact_status": "published_contact_unverified_delivery",
       "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:firsttuesdaystrategies.com",
+      "name": "First Tuesday Strategies",
+      "website": "https://firsttuesdaystrategies.com/",
+      "email": "info@firsttuesdaystrategies.com",
+      "phone": "803-931-0580",
+      "checked_on": "2026-12-17",
+      "source_url": "https://firsttuesdaystrategies.com/contact/",
+      "field_sources": {
+        "website": "https://firsttuesdaystrategies.com/contact/",
+        "email": "https://firsttuesdaystrategies.com/contact/",
+        "phone": "https://firsttuesdaystrategies.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:thelukenscompany.com",
+      "name": "The Lukens Company",
+      "website": "https://thelukenscompany.com/",
+      "email": null,
+      "phone": "703-845-8484",
+      "checked_on": "2026-12-17",
+      "source_url": "https://thelukenscompany.com/contact/",
+      "field_sources": {
+        "website": "https://thelukenscompany.com/contact/",
+        "phone": "https://thelukenscompany.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:nexusdirect.com",
+      "name": "Nexus Direct",
+      "website": "https://nexusdirect.com/",
+      "email": null,
+      "phone": "1-800-965-0577",
+      "checked_on": "2026-12-17",
+      "source_url": "https://nexusdirect.com/contact-2/",
+      "field_sources": {
+        "website": "https://nexusdirect.com/contact-2/",
+        "phone": "https://nexusdirect.com/contact-2/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:middleseat.co",
+      "name": "Middle Seat",
+      "website": "https://middleseat.co/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://middleseat.co/work-with-us/",
+      "field_sources": {
+        "website": "https://middleseat.co/work-with-us/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:grassrootsanalytics.com",
+      "name": "Grassroots Analytics",
+      "website": "https://www.grassrootsanalytics.com/",
+      "email": "sales@grassrootsanalytics.com",
+      "phone": "202-240-2456",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.grassrootsanalytics.com/contact",
+      "field_sources": {
+        "website": "https://www.grassrootsanalytics.com/contact",
+        "email": "https://www.grassrootsanalytics.com/contact",
+        "phone": "https://www.grassrootsanalytics.com/contact"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:lillyandcompany.com",
+      "name": "Lilly & Company",
+      "website": "https://lillyandcompany.com/",
+      "email": null,
+      "phone": "512-477-7722",
+      "checked_on": "2026-12-17",
+      "source_url": "https://lillyandcompany.com/contact/",
+      "field_sources": {
+        "website": "https://lillyandcompany.com/contact/",
+        "phone": "https://lillyandcompany.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:wilmerhale.com",
+      "name": "WilmerHale",
+      "website": "https://www.wilmerhale.com/",
+      "email": null,
+      "phone": "617-526-6000",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.wilmerhale.com/en/contact-us",
+      "field_sources": {
+        "website": "https://www.wilmerhale.com/en/contact-us",
+        "phone": "https://www.wilmerhale.com/en/contact-us"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
     }
   ]
 }
