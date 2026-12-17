@@ -1000,6 +1000,143 @@
       "identity_source_url": "https://www.fec.gov/data/committee/C00571703/",
       "category": "Political organization",
       "contact_purpose": "public_organization_inquiries"
+    },
+    {
+      "external_id": "directory:web:campaign-headquarters.com",
+      "name": "CampaignHQ",
+      "website": "https://campaign-headquarters.com/",
+      "email": "info@chq.us",
+      "phone": "888-722-4704",
+      "checked_on": "2026-12-17",
+      "source_url": "https://campaign-headquarters.com/",
+      "field_sources": {
+        "website": "https://campaign-headquarters.com/",
+        "email": "https://campaign-headquarters.com/",
+        "phone": "https://campaign-headquarters.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "discovery_url": "https://campaignsandelections.com/consultant-directory/campaignhq/"
+    },
+    {
+      "external_id": "directory:web:directedgewins.com",
+      "name": "Direct Edge Campaigns",
+      "website": "https://directedgewins.com/contact/",
+      "email": "victory@directedgewins.com",
+      "phone": "615-236-5083",
+      "checked_on": "2026-12-17",
+      "source_url": "https://directedgewins.com/contact/",
+      "field_sources": {
+        "website": "https://directedgewins.com/contact/",
+        "email": "https://directedgewins.com/contact/",
+        "phone": "https://directedgewins.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "discovery_url": "https://campaignsandelections.com/consultant-directory/direct-edge-campaigns/"
+    },
+    {
+      "external_id": "directory:web:amhcmail.com",
+      "name": "Ambrosino, Muir, Hansen & Crounse",
+      "website": "https://www.amhcmail.com/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.amhcmail.com/",
+      "field_sources": {
+        "website": "https://www.amhcmail.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "discovery_url": "https://campaignsandelections.com/consultant-directory/ambrosino-muir-hansen-crounse/"
+    },
+    {
+      "external_id": "directory:web:forthrightstrategy.com",
+      "name": "ForthRight Strategy",
+      "website": "https://www.forthrightstrategy.com/",
+      "email": "info@forthrightstrategy.com",
+      "phone": "202-457-1254",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.forthrightstrategy.com/",
+      "field_sources": {
+        "website": "https://www.forthrightstrategy.com/",
+        "email": "https://www.forthrightstrategy.com/",
+        "phone": "https://www.forthrightstrategy.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "discovery_url": "https://campaignsandelections.com/consultant-directory/forthright-strategy/"
+    },
+    {
+      "external_id": "directory:web:mediaplacepartners.com",
+      "name": "Media Place Partners",
+      "website": "https://mediaplacepartners.com/get-help-with-marketing",
+      "email": null,
+      "phone": "616-285-5429",
+      "checked_on": "2026-12-17",
+      "source_url": "https://mediaplacepartners.com/get-help-with-marketing",
+      "field_sources": {
+        "website": "https://mediaplacepartners.com/get-help-with-marketing",
+        "phone": "https://mediaplacepartners.com/get-help-with-marketing"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "discovery_url": "https://campaignsandelections.com/consultant-directory/media-place-partners/"
+    },
+    {
+      "external_id": "directory:web:5pt.com",
+      "name": "5 Point Strategy",
+      "website": "https://5pt.com/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://5pt.com/",
+      "field_sources": {
+        "website": "https://5pt.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "discovery_url": "https://campaignsandelections.com/consultant-directory/5-point-strategy/"
+    },
+    {
+      "external_id": "directory:web:alcancemg.com",
+      "name": "Alcance Media Group",
+      "website": "https://alcancemg.com/contact/",
+      "email": "adoperations@alcancemg.com",
+      "phone": "415-734-0244",
+      "checked_on": "2026-12-17",
+      "source_url": "https://alcancemg.com/contact/",
+      "field_sources": {
+        "website": "https://alcancemg.com/contact/",
+        "email": "https://alcancemg.com/contact/",
+        "phone": "https://alcancemg.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "discovery_url": "https://campaignsandelections.com/consultant-directory/alcance-media-group/"
+    },
+    {
+      "external_id": "directory:web:campaignpartner.com",
+      "name": "Campaign Partner",
+      "website": "https://www.campaignpartner.com/contact",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.campaignpartner.com/contact",
+      "field_sources": {
+        "website": "https://www.campaignpartner.com/contact"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "discovery_url": "https://campaignsandelections.com/consultant-directory/campaign-partner/"
     }
   ]
 }
