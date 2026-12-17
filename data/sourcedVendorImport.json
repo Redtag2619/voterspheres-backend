@@ -1,0 +1,334 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:majoritystrategies.com",
+      "name": "Majority Strategies",
+      "website": "https://www.majoritystrategies.com/",
+      "email": null,
+      "phone": "904-567-2008",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.majoritystrategies.com/contact/",
+      "field_sources": {
+        "website": "https://www.majoritystrategies.com/contact/",
+        "phone": "https://www.majoritystrategies.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:deliverstrategies.com",
+      "name": "Deliver Strategies",
+      "website": "https://www.deliverstrategies.com/",
+      "email": "info@deliverstrategies.com",
+      "phone": "703-341-4440",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.deliverstrategies.com/",
+      "field_sources": {
+        "website": "https://www.deliverstrategies.com/",
+        "email": "https://www.deliverstrategies.com/",
+        "phone": "https://www.deliverstrategies.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:strategygroup.com",
+      "name": "The Strategy Group",
+      "website": "https://strategygroup.com/",
+      "email": "Info@strategygroup.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://strategygroup.com/contact/",
+      "field_sources": {
+        "website": "https://strategygroup.com/contact/",
+        "email": "https://strategygroup.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:missioncontrolinc.net",
+      "name": "Mission Control",
+      "website": "https://www.missioncontrolinc.net/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.missioncontrolinc.net/contact",
+      "field_sources": {
+        "website": "https://www.missioncontrolinc.net/contact"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:fp1.com",
+      "name": "FP1 Strategies",
+      "website": "https://fp1.com/",
+      "email": "fp1@fp1strategies.com",
+      "phone": "202-677-7060",
+      "checked_on": "2026-12-17",
+      "source_url": "https://fp1.com/contact/",
+      "field_sources": {
+        "website": "https://fp1.com/contact/",
+        "email": "https://fp1.com/contact/",
+        "phone": "https://fp1.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:axiomstrategies.com",
+      "name": "Axiom Strategies",
+      "website": "https://axiomstrategies.com/",
+      "email": null,
+      "phone": "816-407-1222",
+      "checked_on": "2026-12-17",
+      "source_url": "https://axiomstrategies.com/contact/",
+      "field_sources": {
+        "website": "https://axiomstrategies.com/contact/",
+        "phone": "https://axiomstrategies.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:oursobeychok.com",
+      "name": "Ourso Beychok",
+      "website": "https://www.oursobeychok.com/",
+      "email": null,
+      "phone": "225-344-2230",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.oursobeychok.com/",
+      "field_sources": {
+        "website": "https://www.oursobeychok.com/",
+        "phone": "https://www.oursobeychok.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:marginofvictory.com",
+      "name": "Margin of Victory Partners",
+      "website": "https://www.marginofvictory.com/",
+      "email": "layne@marginofvictory.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.marginofvictory.com/",
+      "field_sources": {
+        "website": "https://www.marginofvictory.com/",
+        "email": "https://www.marginofvictory.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:thepivot.com",
+      "name": "The Pivot Group",
+      "website": "https://www.thepivot.com/",
+      "email": null,
+      "phone": "202-524-0048",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.thepivot.com/contact/",
+      "field_sources": {
+        "website": "https://www.thepivot.com/contact/",
+        "phone": "https://www.thepivot.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:arenawins.com",
+      "name": "Arena",
+      "website": "https://arenawins.com/",
+      "email": null,
+      "phone": "801-595-8339",
+      "checked_on": "2026-12-17",
+      "source_url": "https://arenawins.com/contact/",
+      "field_sources": {
+        "website": "https://arenawins.com/contact/",
+        "phone": "https://arenawins.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:creativedirect.net",
+      "name": "Creative Direct",
+      "website": "https://creativedirect.net/",
+      "email": null,
+      "phone": "804-204-1030",
+      "checked_on": "2026-12-17",
+      "source_url": "https://creativedirect.net/",
+      "field_sources": {
+        "website": "https://creativedirect.net/",
+        "phone": "https://creativedirect.net/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:resonancecampaigns.com",
+      "name": "Resonance Campaigns",
+      "website": "https://resonancecampaigns.com/",
+      "email": null,
+      "phone": "202-808-9905",
+      "checked_on": "2026-12-17",
+      "source_url": "https://resonancecampaigns.com/work-with-us/",
+      "field_sources": {
+        "website": "https://resonancecampaigns.com/work-with-us/",
+        "phone": "https://resonancecampaigns.com/work-with-us/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:bznd.com",
+      "name": "Bergmann Zwerdling Norton Direct (BZND)",
+      "website": "https://bznd.com/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://bznd.com/",
+      "field_sources": {
+        "website": "https://bznd.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:bouchardgold.com",
+      "name": "Bouchard Gold Partners",
+      "website": "https://www.bouchardgold.com/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.bouchardgold.com/",
+      "field_sources": {
+        "website": "https://www.bouchardgold.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:mdwcommunications.com",
+      "name": "MDW Communications",
+      "website": "https://www.mdwcommunications.com/",
+      "email": "info@mdwcomm.com",
+      "phone": "954-372-7630",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.mdwcommunications.com/connect.html",
+      "field_sources": {
+        "website": "https://www.mdwcommunications.com/connect.html",
+        "email": "https://www.mdwcommunications.com/connect.html",
+        "phone": "https://www.mdwcommunications.com/connect.html"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:bigdogstrategies.com",
+      "name": "Big Dog Strategies",
+      "website": "https://www.bigdogstrategies.com/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.bigdogstrategies.com/contact/",
+      "field_sources": {
+        "website": "https://www.bigdogstrategies.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:wampoldstrategies.com",
+      "name": "Wampold Strategies",
+      "website": "https://www.wampoldstrategies.com/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.wampoldstrategies.com/",
+      "field_sources": {
+        "website": "https://www.wampoldstrategies.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:offsetdirect.com",
+      "name": "Offset Direct",
+      "website": "https://www.offsetdirect.com/",
+      "email": "hello@offsetdirect.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.offsetdirect.com/",
+      "field_sources": {
+        "website": "https://www.offsetdirect.com/",
+        "email": "https://www.offsetdirect.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:democracypartners.com",
+      "name": "Democracy Partners",
+      "website": "https://democracypartners.com/",
+      "email": null,
+      "phone": "866-532-3367",
+      "checked_on": "2026-12-17",
+      "source_url": "https://democracypartners.com/",
+      "field_sources": {
+        "website": "https://democracypartners.com/",
+        "phone": "https://democracypartners.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:magnoliagovstrategies.com",
+      "name": "Magnolia Government Strategies",
+      "website": "https://www.magnoliagovstrategies.com/",
+      "email": "info@magnoliagovstrategies.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.magnoliagovstrategies.com/",
+      "field_sources": {
+        "website": "https://www.magnoliagovstrategies.com/",
+        "email": "https://www.magnoliagovstrategies.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:methodstrategies.com",
+      "name": "Method Strategies",
+      "website": "https://www.methodstrategies.com/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.methodstrategies.com/",
+      "field_sources": {
+        "website": "https://www.methodstrategies.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:missionwired.com",
+      "name": "MissionWired",
+      "website": "https://missionwired.com/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://missionwired.com/partner-with-us-4-24/",
+      "field_sources": {
+        "website": "https://missionwired.com/partner-with-us-4-24/"
+      },
+      "contact_status": "website_and_contact_form_only",
+      "fec_identity_status": "not_linked"
+    }
+  ]
+}
