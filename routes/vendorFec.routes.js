@@ -1,3 +1,4 @@
+import {readVendorLinkedEvidence} from "../services/vendorLinkedEvidence.js";
 import { vendorSpendReadSql } from "../services/vendorSpendRead.js";
 import { withVendorRead, vendorReadFailure } from "../services/vendorReadBudget.js";
 import { runResumableMoneyImports } from "../services/resumableMoneyImports.service.js";
@@ -403,6 +404,13 @@ router.post("/sync", requirePlatformOperator, async (req, res) => {
       error: error.message || "Failed to sync FEC vendor spending",
     });
   }
+});
+
+router.get("/evidence", async (req,res) => {
+  if(!req.user?.id)return res.status(401).json({ok:false,error:"Authentication required"});
+  res.set("Cache-Control","no-store");
+  try{return res.json(await readVendorLinkedEvidence(pool,req.query||{}));}
+  catch(error){if([400,409].includes(error.statusCode))return res.status(error.statusCode).json({ok:false,error:error.message});const failure=vendorReadFailure(error);return res.status(failure.status).json({ok:false,...failure.body});}
 });
 
 router.get("/spend", async (req, res) => {
