@@ -783,6 +783,67 @@
       },
       "contact_status": "published_contact_unverified_delivery",
       "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:almediastrategy.com",
+      "name": "A|L Media",
+      "website": "https://almediastrategy.com/contact/",
+      "email": "info@almediastrategy.com",
+      "phone": "312-787-3322",
+      "checked_on": "2026-12-17",
+      "source_url": "https://almediastrategy.com/contact/",
+      "field_sources": {
+        "website": "https://almediastrategy.com/contact/",
+        "email": "https://almediastrategy.com/contact/",
+        "phone": "https://almediastrategy.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:mhbmedia.com",
+      "name": "MHB Media",
+      "website": "https://www.mhbmedia.com/contact",
+      "email": "contact@mhbmedia.com",
+      "phone": "571-377-8601",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.mhbmedia.com/contact",
+      "field_sources": {
+        "website": "https://www.mhbmedia.com/contact",
+        "email": "https://www.mhbmedia.com/contact",
+        "phone": "https://www.mhbmedia.com/contact"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:fdmconnects.com",
+      "name": "FDM Connects",
+      "website": "https://www.fdmconnects.com/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.fdmconnects.com/",
+      "field_sources": {
+        "website": "https://www.fdmconnects.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:doverstrategygroup.com",
+      "name": "Dover Strategy Group",
+      "website": "https://www.doverstrategygroup.com/win/",
+      "email": "info@doverstrategygroup.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.doverstrategygroup.com/win/",
+      "field_sources": {
+        "website": "https://www.doverstrategygroup.com/win/",
+        "email": "https://www.doverstrategygroup.com/win/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
     }
   ]
 }

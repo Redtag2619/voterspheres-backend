@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createHash} from 'node:crypto';
+import {validateSourcedVendorManifest,sourcedVendorImportPlan} from '../services/sourcedVendorImport.js';
+const complete=JSON.parse(fs.readFileSync(new URL('../data/sourcedVendorImport.json',import.meta.url)));
+const manifest={...complete,profiles:complete.profiles.slice(0,56)};
+test('batch five validates 56 independent business profiles',()=>{validateSourcedVendorManifest(complete);assert.equal(manifest.profiles.length,56);});
+test('all 52 existing profile values remain unchanged',()=>{assert.equal(createHash('sha256').update(JSON.stringify(manifest.profiles.slice(0,52))).digest('hex'),'06c92f0e0c4164d4b6f01b1fa8ce3ca90e06a468b43d53f358c2181029f5eb4f');});
+test('four additions preserve previous profiles and leave unpublished fields empty',()=>{const existing=manifest.profiles.slice(0,52).map((p,i)=>({...p,id:i+3,vendor_name:p.name,source:manifest.source}));const plan=sourcedVendorImportPlan(manifest,existing);assert.equal(plan.preserved,52);assert.equal(plan.inserts,4);assert.equal(plan.conflicts,0);const added=manifest.profiles.slice(52);assert.equal(added.filter(p=>p.email).length,3);assert.equal(added.filter(p=>p.phone).length,2);assert.ok(added.every(p=>p.fec_identity_status==='not_linked'));const fdm=added.find(p=>p.name==='FDM Connects');assert.equal(fdm.email,null);assert.equal(fdm.phone,null);});
+test('repeated import proposes no duplicate profiles',()=>{const existing=manifest.profiles.map((p,i)=>({...p,id:i+3,vendor_name:p.name,source:manifest.source}));const plan=sourcedVendorImportPlan(manifest,existing);assert.equal(plan.inserts,0);assert.equal(plan.preserved,56);assert.equal(plan.conflicts,0);});
