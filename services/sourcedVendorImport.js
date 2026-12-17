@@ -5,10 +5,15 @@ function website(value){try{const u=new URL(value);if(!['https:','http:'].includ
 const host=value=>{try{return website(value).hostname.toLowerCase().replace(/^www\./,'');}catch{return '';}};
 const name=value=>String(value||'').trim().toLowerCase();
 export function validateSourcedVendorManifest(manifest){
- if(manifest.version!==1||manifest.source!=='sourced_company_directory'||manifest.profile_scope!=='canonical_business_profiles_only'||!Array.isArray(manifest.profiles)||!manifest.profiles.length||manifest.profiles.length>100)throw fail('Invalid import manifest.');
+ if(manifest.version!==1||manifest.source!=='sourced_company_directory'||!['canonical_business_profiles_only','canonical_public_entity_profiles_only'].includes(manifest.profile_scope)||!Array.isArray(manifest.profiles)||!manifest.profiles.length||manifest.profiles.length>100)throw fail('Invalid import manifest.');
  const ids=new Set(),domains=new Set();
  for(const p of manifest.profiles){
-  if(typeof p.name!=='string'||!p.name.trim()||p.name.length>300||p.external_id!=='directory:web:'+host(p.website)||ids.has(p.external_id)||domains.has(host(p.website))||p.fec_identity_status!=='not_linked')throw fail('Invalid or duplicate company profile.');
+  const entityType=p.entity_type||'business';
+  if(!['business','political_committee'].includes(entityType))throw fail('Unsupported public profile type.');
+  if(entityType==='political_committee'){
+   if(manifest.profile_scope!=='canonical_public_entity_profiles_only'||typeof p.committee_id!=='string'||!/^C\d{8}$/.test(p.committee_id)||p.identity_source_url!==`https://www.fec.gov/data/committee/${p.committee_id}/`||p.external_id!==`directory:fec:${p.committee_id}`||p.category!=='Political organization'||p.contact_purpose!=='public_organization_inquiries')throw fail('Committee identity, type and official registration must agree.');
+  }else if(p.external_id!=='directory:web:'+host(p.website)||p.committee_id||p.identity_source_url||p.category==='Political organization')throw fail('Business identity cannot carry committee references.');
+  if(typeof p.name!=='string'||!p.name.trim()||p.name.length>300||ids.has(p.external_id)||domains.has(host(p.website))||p.fec_identity_status!=='not_linked')throw fail('Invalid or duplicate contact profile.');
   website(p.website);website(p.source_url);if(host(p.website)!==host(p.source_url)||!/^2026-12-17$/.test(p.checked_on))throw fail('Source or checked date requires review.');
   if(p.email!==null&&(typeof p.email!=='string'||!/^[^\s@<>?]+@[^\s@<>?]+\.[^\s@<>?]+$/.test(p.email)))throw fail('Invalid published email.');
   if(p.phone!==null&&(typeof p.phone!=='string'||!/^\+?[0-9(). -]{7,30}$/.test(p.phone)))throw fail('Invalid published phone.');
@@ -46,13 +51,13 @@ export async function runSourcedVendorImport(pool,manifest,{apply=false,expected
    if(plan.conflicts)throw fail('Unresolved company conflicts block the whole import.');
    for(const action of plan.actions.filter(a=>a.action==='insert')){
     const p=manifest.profiles.find(p=>p.external_id===action.external_id);
-    const provenance=JSON.stringify({directory_profile:p.external_id,source_url:p.source_url,field_sources:p.field_sources,checked_on:p.checked_on,contact_delivery_verified:false,fec_identity_status:'not_linked'});
+    const provenance=JSON.stringify({directory_profile:p.external_id,source_url:p.source_url,field_sources:p.field_sources,checked_on:p.checked_on,contact_delivery_verified:false,fec_identity_status:'not_linked',...(p.entity_type==='political_committee'?{entity_type:p.entity_type,committee_id:p.committee_id,identity_source_url:p.identity_source_url,contact_purpose:p.contact_purpose}:{})});
     const result=await client.query(`INSERT INTO public.vendors(external_id,vendor_name,name,source,website,email,phone,status,category,contract_value,notes,source_updated_at,last_imported_at,created_at,updated_at)
-     VALUES($1,$2,$2,'sourced_company_directory',$3,$4,$5,'research','Political services',NULL,$6,$7::date,NOW(),NOW(),NOW()) RETURNING id`,[p.external_id,p.name,p.website,p.email,p.phone,provenance,p.checked_on]);
+     VALUES($1,$2,$2,'sourced_company_directory',$3,$4,$5,'research',$8,NULL,$6,$7::date,NOW(),NOW(),NOW()) RETURNING id`,[p.external_id,p.name,p.website,p.email,p.phone,provenance,p.checked_on,p.entity_type==='political_committee'?'Political organization':'Political services']);
     if(result.rows.length!==1)throw fail('Insert was not confirmed.');action.inserted_id=result.rows[0].id;
    }
   }
   await client.query(apply?'COMMIT':'ROLLBACK');done=true;
-  return {ok:true,mode:apply?'inserted_sourced_company_profiles':'preview',...plan,records_inserted:apply?plan.inserts:0,existing_records_changed:0,opportunities_changed:0,fec_records_changed:0};
+  return {ok:true,mode:apply?(manifest.profile_scope==='canonical_public_entity_profiles_only'?'inserted_sourced_contact_profiles':'inserted_sourced_company_profiles'):'preview',...plan,records_inserted:apply?plan.inserts:0,existing_records_changed:0,opportunities_changed:0,fec_records_changed:0};
  }catch(error){if(!done)await client.query('ROLLBACK').catch(()=>{});throw error;}finally{client.release();}
 }

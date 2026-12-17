@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "sourced_company_directory",
-  "profile_scope": "canonical_business_profiles_only",
+  "profile_scope": "canonical_public_entity_profiles_only",
   "fec_identity_status": "not_linked",
   "profiles": [
     {
@@ -844,6 +844,162 @@
       },
       "contact_status": "published_contact_unverified_delivery",
       "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:fec:C00010603",
+      "name": "DNC Services Corp / Democratic National Committee",
+      "website": "https://democrats.org/contact-us/",
+      "email": null,
+      "phone": "202-863-8000",
+      "checked_on": "2026-12-17",
+      "source_url": "https://democrats.org/contact-us/",
+      "field_sources": {
+        "website": "https://democrats.org/contact-us/",
+        "phone": "https://democrats.org/contact-us/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "committee_id": "C00010603",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00010603/",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries"
+    },
+    {
+      "external_id": "directory:fec:C00000935",
+      "name": "DCCC",
+      "website": "https://dccc.org/contact/",
+      "email": null,
+      "phone": "202-863-1500",
+      "checked_on": "2026-12-17",
+      "source_url": "https://dccc.org/contact/",
+      "field_sources": {
+        "website": "https://dccc.org/contact/",
+        "phone": "https://dccc.org/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "committee_id": "C00000935",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00000935/",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries"
+    },
+    {
+      "external_id": "directory:fec:C00042366",
+      "name": "DSCC",
+      "website": "https://www.dscc.org/contact/",
+      "email": null,
+      "phone": "202-224-2447",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.dscc.org/contact/",
+      "field_sources": {
+        "website": "https://www.dscc.org/contact/",
+        "phone": "https://www.dscc.org/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "committee_id": "C00042366",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00042366/",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries"
+    },
+    {
+      "external_id": "directory:fec:C00075820",
+      "name": "NRCC",
+      "website": "https://act.nrcc.org/contact-us/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://act.nrcc.org/contact-us/",
+      "field_sources": {
+        "website": "https://act.nrcc.org/contact-us/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "committee_id": "C00075820",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00075820/",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries"
+    },
+    {
+      "external_id": "directory:fec:C00027466",
+      "name": "NRSC",
+      "website": "https://www.nrsc.org/contact-us/",
+      "email": null,
+      "phone": "202-675-6000",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.nrsc.org/contact-us/",
+      "field_sources": {
+        "website": "https://www.nrsc.org/contact-us/",
+        "phone": "https://www.nrsc.org/contact-us/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "committee_id": "C00027466",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00027466/",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries"
+    },
+    {
+      "external_id": "directory:fec:C00495028",
+      "name": "House Majority PAC (HMP)",
+      "website": "https://www.thehousemajoritypac.com/contact-us",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.thehousemajoritypac.com/contact-us",
+      "field_sources": {
+        "website": "https://www.thehousemajoritypac.com/contact-us"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "committee_id": "C00495028",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00495028/",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries"
+    },
+    {
+      "external_id": "directory:fec:C00484642",
+      "name": "Senate Majority PAC (SMP)",
+      "website": "https://senatemajority.com/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://senatemajority.com/",
+      "field_sources": {
+        "website": "https://senatemajority.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "committee_id": "C00484642",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00484642/",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries"
+    },
+    {
+      "external_id": "directory:fec:C00571703",
+      "name": "Senate Leadership Fund (SLF PAC)",
+      "website": "https://senateleadershipfund.org/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://senateleadershipfund.org/",
+      "field_sources": {
+        "website": "https://senateleadershipfund.org/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "committee_id": "C00571703",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00571703/",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries"
     }
   ]
 }
