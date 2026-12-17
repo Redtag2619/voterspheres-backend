@@ -1,0 +1,508 @@
+{
+  "version": 1,
+  "generated_on": "2026-12-17",
+  "catalog_sha256": "78ec77bc08818f5de4f6c13fd3b2ba8e15a0ed10d0867814eb6f33831278b538",
+  "policy": "Existing sourced directory records only. Name comparisons generate research candidates, not identity confirmation. No automatic overwrites or FEC-name merges. Website/email/phone not independently reverified for all entries. All imports remain preview-only.",
+  "items": [
+    {
+      "directory_id": "web:majoritystrategies.com",
+      "company_name": "Majority Strategies",
+      "website": "https://www.majoritystrategies.com/",
+      "email": null,
+      "phone": null,
+      "state": null,
+      "contact_status": "Website only",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.majoritystrategies.com/services/print/"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://www.majoritystrategies.com/"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://www.majoritystrategies.com/contact/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [
+        {
+          "vendor_name": "MAJORITY STRATEGIES",
+          "cycle": 2026,
+          "saved_rows": "38",
+          "committee_count": 9
+        }
+      ],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:deliverstrategies.com",
+      "company_name": "Deliver Strategies",
+      "website": "https://www.deliverstrategies.com/",
+      "email": "info@deliverstrategies.com",
+      "phone": "703-341-4440",
+      "state": null,
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.deliverstrategies.com/about"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://www.deliverstrategies.com/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [
+        {
+          "vendor_name": "DELIVER STRATEGIES",
+          "cycle": 2026,
+          "saved_rows": "26",
+          "committee_count": 8
+        }
+      ],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:strategygroup.com",
+      "company_name": "The Strategy Group",
+      "website": "https://strategygroup.com/",
+      "email": "Info@strategygroup.com",
+      "phone": null,
+      "state": null,
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://strategygroup.com/"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://strategygroup.com/contact/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [
+        {
+          "vendor_name": "THE STRATEGY GROUP",
+          "cycle": 2026,
+          "saved_rows": "10",
+          "committee_count": 3
+        }
+      ],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:missioncontrolinc.net",
+      "company_name": "Mission Control",
+      "website": "https://www.missioncontrolinc.net/",
+      "email": null,
+      "phone": null,
+      "state": null,
+      "contact_status": "Website only",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.missioncontrolinc.net/why-our-clients-win"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://www.missioncontrolinc.net/contact"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:fp1.com",
+      "company_name": "FP1 Strategies",
+      "website": "https://fp1.com/",
+      "email": "fp1@fp1strategies.com",
+      "phone": "202-677-7060",
+      "state": null,
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://fp1.com/services/direct-mail/"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://fp1.com/about/"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://fp1.com/contact/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:axiomstrategies.com",
+      "company_name": "Axiom Strategies",
+      "website": "https://axiomstrategies.com/",
+      "email": null,
+      "phone": null,
+      "state": null,
+      "contact_status": "Website only",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://axiomstrategies.com/axiom-experience/"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://axiomstrategies.com/"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://axiomstrategies.com/contact/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:oursobeychok.com",
+      "company_name": "Ourso Beychok",
+      "website": "https://www.oursobeychok.com/",
+      "email": null,
+      "phone": null,
+      "state": null,
+      "contact_status": "Website only",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.oursobeychok.com/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:marginofvictory.com",
+      "company_name": "Margin of Victory Partners",
+      "website": "https://www.marginofvictory.com/",
+      "email": null,
+      "phone": null,
+      "state": null,
+      "contact_status": "Website only",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.marginofvictory.com/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:thepivot.com",
+      "company_name": "The Pivot Group",
+      "website": "https://www.thepivot.com/",
+      "email": null,
+      "phone": "202-524-0048",
+      "state": "DC",
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.thepivot.com/"
+        },
+        {
+          "label": "Firm description / reach",
+          "url": "https://www.thepivot.com/services/"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://www.thepivot.com/contact/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [
+        {
+          "vendor_name": "THE PIVOT GROUP",
+          "cycle": 2026,
+          "saved_rows": "79",
+          "committee_count": 15
+        }
+      ],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:arenawins.com",
+      "company_name": "Arena",
+      "website": "https://arenawins.com/",
+      "email": null,
+      "phone": "801-595-8339",
+      "state": "UT",
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://arenawins.com/mail/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:creativedirect.net",
+      "company_name": "Creative Direct",
+      "website": "https://creativedirect.net/",
+      "email": null,
+      "phone": "804-204-1030",
+      "state": "VA",
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://creativedirect.net/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:resonancecampaigns.com",
+      "company_name": "Resonance Campaigns",
+      "website": "https://resonancecampaigns.com/",
+      "email": null,
+      "phone": "202-808-9905",
+      "state": null,
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://resonancecampaigns.com/our-mission/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:bznd.com",
+      "company_name": "Bergmann Zwerdling Norton Direct (BZND)",
+      "website": "https://bznd.com/",
+      "email": null,
+      "phone": null,
+      "state": null,
+      "contact_status": "Website only",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://bznd.com/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:bouchardgold.com",
+      "company_name": "Bouchard Gold Partners",
+      "website": "https://www.bouchardgold.com/",
+      "email": null,
+      "phone": "512-330-9599",
+      "state": null,
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.bouchardgold.com/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:mdwcommunications.com",
+      "company_name": "MDW Communications",
+      "website": "https://www.mdwcommunications.com/",
+      "email": "info@mdwcomm.com",
+      "phone": "954-372-7630",
+      "state": null,
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.mdwcommunications.com/services.html"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:bigdogstrategies.com",
+      "company_name": "Big Dog Strategies",
+      "website": "https://www.bigdogstrategies.com/",
+      "email": null,
+      "phone": null,
+      "state": null,
+      "contact_status": "Website only",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.bigdogstrategies.com/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:wampoldstrategies.com",
+      "company_name": "Wampold Strategies",
+      "website": "https://www.wampoldstrategies.com/",
+      "email": null,
+      "phone": null,
+      "state": null,
+      "contact_status": "Website only",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.wampoldstrategies.com/direct-mail/"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://www.wampoldstrategies.com/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:offsetdirect.com",
+      "company_name": "Offset Direct",
+      "website": "https://www.offsetdirect.com/",
+      "email": "hello@offsetdirect.com",
+      "phone": null,
+      "state": "DC",
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.offsetdirect.com/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:democracypartners.com",
+      "company_name": "Democracy Partners",
+      "website": "https://democracypartners.com/",
+      "email": null,
+      "phone": "866-532-3367",
+      "state": null,
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://democracypartners.com/services/direct-mail"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:magnoliagovstrategies.com",
+      "company_name": "Magnolia Government Strategies",
+      "website": "https://www.magnoliagovstrategies.com/",
+      "email": "info@magnoliagovstrategies.com",
+      "phone": null,
+      "state": "LA",
+      "contact_status": "Published (unverified)",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.magnoliagovstrategies.com/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    },
+    {
+      "directory_id": "web:methodstrategies.com",
+      "company_name": "Method Strategies",
+      "website": "https://www.methodstrategies.com/",
+      "email": null,
+      "phone": null,
+      "state": null,
+      "contact_status": "Website only",
+      "sources": [
+        {
+          "label": "Services",
+          "url": "https://www.methodstrategies.com/work"
+        },
+        {
+          "label": "Public business contact",
+          "url": "https://www.methodstrategies.com/"
+        }
+      ],
+      "source_researched_at": "2026-12-08",
+      "matched_name_candidates": [],
+      "identity_status": "not_confirmed_by_name_match",
+      "import_status": "preview_only",
+      "approved_for_import": false
+    }
+  ]
+}
