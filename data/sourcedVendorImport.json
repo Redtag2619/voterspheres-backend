@@ -329,6 +329,111 @@
       },
       "contact_status": "website_and_contact_form_only",
       "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:anedot.com",
+      "name": "Anedot",
+      "website": "https://www.anedot.com/",
+      "email": "help@anedot.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.anedot.com/contact",
+      "field_sources": {
+        "website": "https://www.anedot.com/contact",
+        "email": "https://www.anedot.com/contact"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:cmdi.com",
+      "name": "CMDI",
+      "website": "https://www.cmdi.com/",
+      "email": "crimsonsupport@cmdi.com",
+      "phone": "1-800-662-7400",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.cmdi.com/contact",
+      "field_sources": {
+        "website": "https://www.cmdi.com/contact",
+        "email": "https://www.cmdi.com/contact",
+        "phone": "https://www.cmdi.com/contact"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:democracyengine.com",
+      "name": "Democracy Engine",
+      "website": "https://democracyengine.com/",
+      "email": "info@democracyengine.com",
+      "phone": "202-630-6597",
+      "checked_on": "2026-12-17",
+      "source_url": "https://democracyengine.com/contact/",
+      "field_sources": {
+        "website": "https://democracyengine.com/contact/",
+        "email": "https://democracyengine.com/contact/",
+        "phone": "https://democracyengine.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:targetedvictory.com",
+      "name": "Targeted Victory",
+      "website": "https://targetedvictory.com/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://targetedvictory.com/contact-us/",
+      "field_sources": {
+        "website": "https://targetedvictory.com/contact-us/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:bluestate.co",
+      "name": "Blue State",
+      "website": "https://www.bluestate.co/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.bluestate.co/contact/",
+      "field_sources": {
+        "website": "https://www.bluestate.co/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:efundraisingconnections.com",
+      "name": "eFundraising Connections",
+      "website": "https://www.efundraisingconnections.com/",
+      "email": null,
+      "phone": "916-790-6150",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.efundraisingconnections.com/contact/",
+      "field_sources": {
+        "website": "https://www.efundraisingconnections.com/contact/",
+        "phone": "https://www.efundraisingconnections.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
+    },
+    {
+      "external_id": "directory:web:numero.ai",
+      "name": "Numero",
+      "website": "https://www.numero.ai/",
+      "email": null,
+      "phone": "415-223-2923",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.numero.ai/contact/",
+      "field_sources": {
+        "website": "https://www.numero.ai/contact/",
+        "phone": "https://www.numero.ai/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked"
     }
   ]
 }
