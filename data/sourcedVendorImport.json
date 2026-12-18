@@ -1462,6 +1462,118 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://www.housemajorityforward.org/contact-us"
+    },
+    {
+      "external_id": "directory:fec:C00504530",
+      "name": "Congressional Leadership Fund (CLF)",
+      "website": "https://congressionalleadershipfund.org/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://congressionalleadershipfund.org/contact/",
+      "field_sources": {
+        "website": "https://congressionalleadershipfund.org/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00504530/",
+      "committee_id": "C00504530"
+    },
+    {
+      "external_id": "directory:fec:C00418897",
+      "name": "VoteVets Political Action Committee",
+      "website": "https://votevets.org/about/contact-us",
+      "email": null,
+      "phone": null,
+      "source_url": "https://votevets.org/about/contact-us",
+      "field_sources": {
+        "website": "https://votevets.org/about/contact-us"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00418897/",
+      "committee_id": "C00418897"
+    },
+    {
+      "external_id": "directory:fec:C00193433",
+      "name": "EMILY’s List",
+      "website": "https://store.emilyslist.org/pages/contact-us",
+      "email": "info@emilyslist.org",
+      "phone": null,
+      "source_url": "https://store.emilyslist.org/pages/contact-us",
+      "field_sources": {
+        "website": "https://store.emilyslist.org/pages/contact-us",
+        "email": "https://store.emilyslist.org/pages/contact-us"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00193433/",
+      "committee_id": "C00193433"
+    },
+    {
+      "external_id": "directory:fec:C00573261",
+      "name": "End Citizens United",
+      "website": "https://www.endcitizensunited.org/",
+      "email": "inbox@endcitizensunited.org",
+      "phone": null,
+      "source_url": "https://www.endcitizensunited.org/",
+      "field_sources": {
+        "website": "https://www.endcitizensunited.org/",
+        "email": "https://www.endcitizensunited.org/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00573261/",
+      "committee_id": "C00573261"
+    },
+    {
+      "external_id": "directory:organization:nextgenamerica.org",
+      "name": "NextGen America",
+      "website": "https://nextgenamerica.org/join/",
+      "email": "contact@nextgenamerica.org",
+      "phone": null,
+      "source_url": "https://nextgenamerica.org/join/",
+      "field_sources": {
+        "website": "https://nextgenamerica.org/join/",
+        "email": "https://nextgenamerica.org/join/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_source_url": "https://nextgenamerica.org/join/",
+      "identity_basis": "official_organization_website"
+    },
+    {
+      "external_id": "directory:organization:americavotes.org",
+      "name": "America Votes",
+      "website": "https://americavotes.org/leadership/",
+      "email": "info@americavotes.org",
+      "phone": null,
+      "source_url": "https://americavotes.org/leadership/",
+      "field_sources": {
+        "website": "https://americavotes.org/leadership/",
+        "email": "https://americavotes.org/leadership/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_source_url": "https://americavotes.org/leadership/",
+      "identity_basis": "official_organization_website"
     }
   ]
 }
