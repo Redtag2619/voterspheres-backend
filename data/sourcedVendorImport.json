@@ -1875,6 +1875,162 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://www.nc.gop/contact"
+    },
+    {
+      "external_id": "directory:organization:louisianadems.org",
+      "name": "Louisiana Democratic Party",
+      "website": "https://louisianadems.org/contact/",
+      "email": "info@lademo.org",
+      "phone": "225-336-4155",
+      "source_url": "https://louisianadems.org/contact/",
+      "field_sources": {
+        "website": "https://louisianadems.org/contact/",
+        "email": "https://louisianadems.org/contact/",
+        "phone": "https://louisianadems.org/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://louisianadems.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:lagop.com",
+      "name": "Republican Party of Louisiana",
+      "website": "https://lagop.com/",
+      "email": null,
+      "phone": "225-928-2998",
+      "source_url": "https://lagop.com/",
+      "field_sources": {
+        "website": "https://lagop.com/",
+        "phone": "https://lagop.com/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://lagop.com/"
+    },
+    {
+      "external_id": "directory:organization:mississippidemocrats.org",
+      "name": "Mississippi Democratic Party",
+      "website": "https://www.mississippidemocrats.org/",
+      "email": "info@mississippidemocrats.org",
+      "phone": "601-969-2913",
+      "source_url": "https://www.mississippidemocrats.org/",
+      "field_sources": {
+        "website": "https://www.mississippidemocrats.org/",
+        "email": "https://www.mississippidemocrats.org/",
+        "phone": "https://www.mississippidemocrats.org/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.mississippidemocrats.org/"
+    },
+    {
+      "external_id": "directory:organization:msgop.org",
+      "name": "Mississippi Republican Party",
+      "website": "https://www.msgop.org/?page_id=45",
+      "email": null,
+      "phone": "601-948-5191",
+      "source_url": "https://www.msgop.org/?page_id=45",
+      "field_sources": {
+        "website": "https://www.msgop.org/?page_id=45",
+        "phone": "https://www.msgop.org/?page_id=45"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.msgop.org/?page_id=45"
+    },
+    {
+      "external_id": "directory:organization:aldemocrats.org",
+      "name": "Alabama Democratic Party",
+      "website": "https://aldemocrats.org/contact",
+      "email": null,
+      "phone": "334-262-2221",
+      "source_url": "https://aldemocrats.org/contact",
+      "field_sources": {
+        "website": "https://aldemocrats.org/contact",
+        "phone": "https://aldemocrats.org/contact"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://aldemocrats.org/contact"
+    },
+    {
+      "external_id": "directory:organization:algop.org",
+      "name": "Alabama Republican Party",
+      "website": "https://algop.org/contact/",
+      "email": "algop@algop.org",
+      "phone": "205-212-5900",
+      "source_url": "https://algop.org/contact/",
+      "field_sources": {
+        "website": "https://algop.org/contact/",
+        "email": "https://algop.org/contact/",
+        "phone": "https://algop.org/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://algop.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:tndp.org",
+      "name": "Tennessee Democratic Party",
+      "website": "https://tndp.org/contact-us/",
+      "email": "hello@tndp.org",
+      "phone": "615-327-9779",
+      "source_url": "https://tndp.org/contact-us/",
+      "field_sources": {
+        "website": "https://tndp.org/contact-us/",
+        "email": "https://tndp.org/contact-us/",
+        "phone": "https://tndp.org/contact-us/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://tndp.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:tngop.org",
+      "name": "Tennessee Republican Party",
+      "website": "https://tngop.org/",
+      "email": null,
+      "phone": "615-269-4260",
+      "source_url": "https://tngop.org/",
+      "field_sources": {
+        "website": "https://tngop.org/",
+        "phone": "https://tngop.org/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://tngop.org/"
     }
   ]
 }
