@@ -5,7 +5,7 @@ function website(value){try{const u=new URL(value);if(!['https:','http:'].includ
 const host=value=>{try{return website(value).hostname.toLowerCase().replace(/^www\./,'');}catch{return '';}};
 const name=value=>String(value||'').trim().toLowerCase();
 export function validateSourcedVendorManifest(manifest){
- if(manifest.version!==1||manifest.source!=='sourced_company_directory'||!['canonical_business_profiles_only','canonical_public_entity_profiles_only'].includes(manifest.profile_scope)||!Array.isArray(manifest.profiles)||!manifest.profiles.length||manifest.profiles.length>100)throw fail('Invalid import manifest.');
+ if(manifest.version!==1||manifest.source!=='sourced_company_directory'||!['canonical_business_profiles_only','canonical_public_entity_profiles_only'].includes(manifest.profile_scope)||!Array.isArray(manifest.profiles)||!manifest.profiles.length||manifest.profiles.length>250)throw fail('Invalid import manifest.');
  const ids=new Set(),domains=new Set();
  for(const p of manifest.profiles){
   const entityType=p.entity_type||'business';

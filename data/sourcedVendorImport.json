@@ -1574,6 +1574,155 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_source_url": "https://americavotes.org/leadership/",
       "identity_basis": "official_organization_website"
+    },
+    {
+      "external_id": "directory:organization:dlcc.org",
+      "name": "Democratic Legislative Campaign Committee (DLCC)",
+      "website": "https://www.dlcc.org/contact/",
+      "email": null,
+      "phone": "202-449-6740",
+      "source_url": "https://www.dlcc.org/contact/",
+      "field_sources": {
+        "website": "https://www.dlcc.org/contact/",
+        "phone": "https://www.dlcc.org/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.dlcc.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:rslc.gop",
+      "name": "Republican State Leadership Committee (RSLC)",
+      "website": "https://rslc.gop/about/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://rslc.gop/about/",
+      "field_sources": {
+        "website": "https://rslc.gop/about/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://rslc.gop/about/"
+    },
+    {
+      "external_id": "directory:organization:democraticgovernors.org",
+      "name": "Democratic Governors Association (DGA)",
+      "website": "https://democraticgovernors.org/contact/",
+      "email": null,
+      "phone": "202-772-5600",
+      "source_url": "https://democraticgovernors.org/contact/",
+      "field_sources": {
+        "website": "https://democraticgovernors.org/contact/",
+        "phone": "https://democraticgovernors.org/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://democraticgovernors.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:rga.org",
+      "name": "Republican Governors Association (RGA)",
+      "website": "https://www.rga.org/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.rga.org/",
+      "field_sources": {
+        "website": "https://www.rga.org/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.rga.org/"
+    },
+    {
+      "external_id": "directory:organization:giffords.org",
+      "name": "GIFFORDS",
+      "website": "https://giffords.org/about/contact-us/",
+      "email": "info@giffords.org",
+      "phone": null,
+      "source_url": "https://giffords.org/about/contact-us/",
+      "field_sources": {
+        "website": "https://giffords.org/about/contact-us/",
+        "email": "https://giffords.org/about/contact-us/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://giffords.org/about/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:bradyunited.org",
+      "name": "Brady",
+      "website": "https://www.bradyunited.org/contact",
+      "email": null,
+      "phone": "202-370-8100",
+      "source_url": "https://www.bradyunited.org/contact",
+      "field_sources": {
+        "website": "https://www.bradyunited.org/contact",
+        "phone": "https://www.bradyunited.org/contact"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.bradyunited.org/contact"
+    },
+    {
+      "external_id": "directory:organization:lcv.org",
+      "name": "League of Conservation Voters (LCV)",
+      "website": "https://www.lcv.org/contact/",
+      "email": null,
+      "phone": "202-785-8683",
+      "source_url": "https://www.lcv.org/contact/",
+      "field_sources": {
+        "website": "https://www.lcv.org/contact/",
+        "phone": "https://www.lcv.org/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.lcv.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:reproductivefreedomforall.org",
+      "name": "Reproductive Freedom for All",
+      "website": "https://reproductivefreedomforall.org/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://reproductivefreedomforall.org/contact-us/",
+      "field_sources": {
+        "website": "https://reproductivefreedomforall.org/contact-us/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://reproductivefreedomforall.org/contact-us/"
     }
   ]
 }
