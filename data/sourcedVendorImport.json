@@ -5083,6 +5083,157 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://campaignforaccountability.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:demos.org",
+      "name": "Dēmos",
+      "website": "https://www.demos.org/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.demos.org/contact",
+      "field_sources": {
+        "website": "https://www.demos.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.demos.org/contact"
+    },
+    {
+      "external_id": "directory:organization:democracyforward.org",
+      "name": "Democracy Forward",
+      "website": "https://democracyforward.org/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://democracyforward.org/contact/",
+      "field_sources": {
+        "website": "https://democracyforward.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://democracyforward.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:ntu.org",
+      "name": "National Taxpayers Union",
+      "website": "https://www.ntu.org/about/page/contact-us",
+      "email": "ntu@ntu.org",
+      "phone": "703-683-5700",
+      "source_url": "https://www.ntu.org/about/page/contact-us",
+      "field_sources": {
+        "website": "https://www.ntu.org/about/page/contact-us",
+        "email": "https://www.ntu.org/about/page/contact-us",
+        "phone": "https://www.ntu.org/about/page/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.ntu.org/about/page/contact-us"
+    },
+    {
+      "external_id": "directory:organization:protectingtaxpayers.org",
+      "name": "Taxpayers Protection Alliance",
+      "website": "https://www.protectingtaxpayers.org/",
+      "email": null,
+      "phone": "202-930-1716",
+      "source_url": "https://www.protectingtaxpayers.org/wp-content/uploads/2026/05/Streaming-Report-3.pdf",
+      "field_sources": {
+        "website": "https://www.protectingtaxpayers.org/wp-content/uploads/2026/05/Streaming-Report-3.pdf",
+        "phone": "https://www.protectingtaxpayers.org/wp-content/uploads/2026/05/Streaming-Report-3.pdf"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.protectingtaxpayers.org/wp-content/uploads/2026/05/Streaming-Report-3.pdf"
+    },
+    {
+      "external_id": "directory:organization:cagw.org",
+      "name": "Citizens Against Government Waste",
+      "website": "https://www.cagw.org/contact-us/",
+      "email": null,
+      "phone": "202-467-5300",
+      "source_url": "https://www.cagw.org/contact-us/",
+      "field_sources": {
+        "website": "https://www.cagw.org/contact-us/",
+        "phone": "https://www.cagw.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.cagw.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:atr.org",
+      "name": "Americans for Tax Reform",
+      "website": "https://atr.org/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://atr.org/",
+      "field_sources": {
+        "website": "https://atr.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://atr.org/"
+    },
+    {
+      "external_id": "directory:organization:businessroundtable.org",
+      "name": "Business Roundtable",
+      "website": "https://www.businessroundtable.org/contact",
+      "email": "info@brt.org",
+      "phone": "202-872-1260",
+      "source_url": "https://www.businessroundtable.org/contact",
+      "field_sources": {
+        "website": "https://www.businessroundtable.org/contact",
+        "email": "https://www.businessroundtable.org/contact",
+        "phone": "https://www.businessroundtable.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.businessroundtable.org/contact"
+    },
+    {
+      "external_id": "directory:organization:freedomhouse.org",
+      "name": "Freedom House",
+      "website": "https://freedomhouse.org/about-us/contact-us",
+      "email": null,
+      "phone": "202-296-5101",
+      "source_url": "https://freedomhouse.org/about-us/contact-us",
+      "field_sources": {
+        "website": "https://freedomhouse.org/about-us/contact-us",
+        "phone": "https://freedomhouse.org/about-us/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://freedomhouse.org/about-us/contact-us"
     }
   ]
 }
