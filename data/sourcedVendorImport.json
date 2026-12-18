@@ -4630,6 +4630,157 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://teamster.org/about/contact-teamsters/"
+    },
+    {
+      "external_id": "directory:organization:naacp.org",
+      "name": "NAACP",
+      "website": "https://naacp.org/contact",
+      "email": null,
+      "phone": "410-580-5777",
+      "source_url": "https://naacp.org/contact",
+      "field_sources": {
+        "website": "https://naacp.org/contact",
+        "phone": "https://naacp.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://naacp.org/contact"
+    },
+    {
+      "external_id": "directory:organization:nul.org",
+      "name": "National Urban League",
+      "website": "https://nul.org/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://nul.org/",
+      "field_sources": {
+        "website": "https://nul.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://nul.org/"
+    },
+    {
+      "external_id": "directory:organization:unidosus.org",
+      "name": "UnidosUS",
+      "website": "https://unidosus.org/contact-us/",
+      "email": null,
+      "phone": "202-785-1670",
+      "source_url": "https://unidosus.org/contact-us/",
+      "field_sources": {
+        "website": "https://unidosus.org/contact-us/",
+        "phone": "https://unidosus.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://unidosus.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:aclu.org",
+      "name": "American Civil Liberties Union (ACLU)",
+      "website": "https://www.aclu.org/about/contact-us",
+      "email": null,
+      "phone": "212-549-2500",
+      "source_url": "https://www.aclu.org/about/contact-us",
+      "field_sources": {
+        "website": "https://www.aclu.org/about/contact-us",
+        "phone": "https://www.aclu.org/about/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.aclu.org/about/contact-us"
+    },
+    {
+      "external_id": "directory:organization:nrdc.org",
+      "name": "Natural Resources Defense Council (NRDC)",
+      "website": "https://www.nrdc.org/contact-us",
+      "email": "nrdcinfo@nrdc.org",
+      "phone": "212-727-2700",
+      "source_url": "https://www.nrdc.org/contact-us",
+      "field_sources": {
+        "website": "https://www.nrdc.org/contact-us",
+        "email": "https://www.nrdc.org/contact-us",
+        "phone": "https://www.nrdc.org/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.nrdc.org/contact-us"
+    },
+    {
+      "external_id": "directory:organization:edf.org",
+      "name": "Environmental Defense Fund",
+      "website": "https://www.edf.org/contact",
+      "email": null,
+      "phone": "800-684-3322",
+      "source_url": "https://www.edf.org/contact",
+      "field_sources": {
+        "website": "https://www.edf.org/contact",
+        "phone": "https://www.edf.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.edf.org/contact"
+    },
+    {
+      "external_id": "directory:organization:nra.org",
+      "name": "National Rifle Association of America",
+      "website": "https://www.nra.org/about/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.nra.org/about/contact",
+      "field_sources": {
+        "website": "https://www.nra.org/about/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.nra.org/about/contact"
+    },
+    {
+      "external_id": "directory:organization:nssf.org",
+      "name": "National Shooting Sports Foundation (NSSF)",
+      "website": "https://www.nssf.org/contact/",
+      "email": null,
+      "phone": "203-426-1320",
+      "source_url": "https://www.nssf.org/contact/",
+      "field_sources": {
+        "website": "https://www.nssf.org/contact/",
+        "phone": "https://www.nssf.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.nssf.org/contact/"
     }
   ]
 }
