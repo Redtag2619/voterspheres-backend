@@ -3111,6 +3111,160 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://mdgop.org/take-action/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:nydems.org",
+      "name": "New York State Democratic Party",
+      "website": "https://www.nydems.org/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.nydems.org/",
+      "field_sources": {
+        "website": "https://www.nydems.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.nydems.org/"
+    },
+    {
+      "external_id": "directory:organization:nygop.org",
+      "name": "New York Republican State Committee",
+      "website": "https://nygop.org/get-involved/",
+      "email": "FRONTDESK@NYGOP.ORG",
+      "phone": "518-462-2601",
+      "source_url": "https://nygop.org/get-involved/",
+      "field_sources": {
+        "website": "https://nygop.org/get-involved/",
+        "email": "https://nygop.org/get-involved/",
+        "phone": "https://nygop.org/get-involved/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://nygop.org/get-involved/"
+    },
+    {
+      "external_id": "directory:organization:njdems.org",
+      "name": "New Jersey Democratic Party",
+      "website": "https://www.njdems.org/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.njdems.org/",
+      "field_sources": {
+        "website": "https://www.njdems.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.njdems.org/"
+    },
+    {
+      "external_id": "directory:organization:njgop.org",
+      "name": "New Jersey Republican Party",
+      "website": "https://www.njgop.org/contact/",
+      "email": null,
+      "phone": "609-228-2925",
+      "source_url": "https://www.njgop.org/contact/",
+      "field_sources": {
+        "website": "https://www.njgop.org/contact/",
+        "phone": "https://www.njgop.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.njgop.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:deldems.org",
+      "name": "Delaware Democratic Party",
+      "website": "https://deldems.org/",
+      "email": "delaware@deldems.org",
+      "phone": "302-328-9036",
+      "source_url": "https://deldems.org/",
+      "field_sources": {
+        "website": "https://deldems.org/",
+        "email": "https://deldems.org/",
+        "phone": "https://deldems.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://deldems.org/"
+    },
+    {
+      "external_id": "directory:organization:degop.gop",
+      "name": "Delaware Republican Party",
+      "website": "https://degop.gop/contact/",
+      "email": null,
+      "phone": "302-668-1954",
+      "source_url": "https://degop.gop/contact/",
+      "field_sources": {
+        "website": "https://degop.gop/contact/",
+        "phone": "https://degop.gop/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://degop.gop/contact/"
+    },
+    {
+      "external_id": "directory:organization:ctdems.org",
+      "name": "Connecticut Democratic Party",
+      "website": "https://www.ctdems.org/",
+      "email": "info@ctdems.org",
+      "phone": "860-560-1775",
+      "source_url": "https://www.ctdems.org/2026-ctdems-convention-vacancy.pdf",
+      "field_sources": {
+        "website": "https://www.ctdems.org/2026-ctdems-convention-vacancy.pdf",
+        "email": "https://www.ctdems.org/2026-ctdems-convention-vacancy.pdf",
+        "phone": "https://www.ctdems.org/2026-ctdems-convention-vacancy.pdf"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.ctdems.org/2026-ctdems-convention-vacancy.pdf"
+    },
+    {
+      "external_id": "directory:organization:ct.gop",
+      "name": "Connecticut Republican Party",
+      "website": "https://ct.gop/",
+      "email": "info@ct.gop",
+      "phone": "860-426-1920",
+      "source_url": "https://ct.gop/",
+      "field_sources": {
+        "website": "https://ct.gop/",
+        "email": "https://ct.gop/",
+        "phone": "https://ct.gop/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://ct.gop/"
     }
   ]
 }
