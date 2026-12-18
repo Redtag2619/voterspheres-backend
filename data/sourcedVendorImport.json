@@ -5773,6 +5773,133 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bluelabs.com",
+      "name": "BlueLabs",
+      "website": "https://bluelabs.com/who-we-are/contact/",
+      "email": "info@bluelabs.com",
+      "phone": null,
+      "source_url": "https://bluelabs.com/who-we-are/contact/",
+      "field_sources": {
+        "website": "https://bluelabs.com/who-we-are/contact/",
+        "email": "https://bluelabs.com/who-we-are/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:targetsmart.com",
+      "name": "TargetSmart",
+      "website": "https://targetsmart.com/contact/",
+      "email": "sales@targetsmart.com",
+      "phone": "202-470-5100",
+      "source_url": "https://targetsmart.com/contact/",
+      "field_sources": {
+        "website": "https://targetsmart.com/contact/",
+        "email": "https://targetsmart.com/contact/",
+        "phone": "https://targetsmart.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:l2-data.com",
+      "name": "L2",
+      "website": "https://l2-data.com/contact-us/",
+      "email": "INFO@L2-DATA.COM",
+      "phone": "1-800-842-5478",
+      "source_url": "https://l2-data.com/contact-us/",
+      "field_sources": {
+        "website": "https://l2-data.com/contact-us/",
+        "email": "https://l2-data.com/contact-us/",
+        "phone": "https://l2-data.com/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:aristotle.com",
+      "name": "Aristotle",
+      "website": "https://www.aristotle.com/contact/",
+      "email": null,
+      "phone": "202-543-8345",
+      "source_url": "https://www.aristotle.com/contact/",
+      "field_sources": {
+        "website": "https://www.aristotle.com/contact/",
+        "phone": "https://www.aristotle.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rumbleup.com",
+      "name": "RumbleUp",
+      "website": "https://rumbleup.com/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://rumbleup.com/contact",
+      "field_sources": {
+        "website": "https://rumbleup.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:momogood.com",
+      "name": "momoGood",
+      "website": "https://www.momogood.com/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.momogood.com/contact",
+      "field_sources": {
+        "website": "https://www.momogood.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:scaletowin.com",
+      "name": "Scale to Win",
+      "website": "https://www.scaletowin.com/demo",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.scaletowin.com/demo",
+      "field_sources": {
+        "website": "https://www.scaletowin.com/demo"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:getthru.io",
+      "name": "GetThru",
+      "website": "https://www.getthru.io/contact-us",
+      "email": "info@getthru.io",
+      "phone": null,
+      "source_url": "https://www.getthru.io/contact-us",
+      "field_sources": {
+        "website": "https://www.getthru.io/contact-us",
+        "email": "https://www.getthru.io/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
