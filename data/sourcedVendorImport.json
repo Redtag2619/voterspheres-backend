@@ -2186,6 +2186,162 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://sc.gop/"
+    },
+    {
+      "external_id": "directory:organization:azdems.org",
+      "name": "Arizona Democratic Party",
+      "website": "https://azdems.org/",
+      "email": "info@azdem.org",
+      "phone": "602-298-4200",
+      "source_url": "https://azdems.org/",
+      "field_sources": {
+        "website": "https://azdems.org/",
+        "email": "https://azdems.org/",
+        "phone": "https://azdems.org/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://azdems.org/"
+    },
+    {
+      "external_id": "directory:organization:azgop.com",
+      "name": "Republican Party of Arizona",
+      "website": "https://azgop.com/contact/",
+      "email": "comms@azgop.com",
+      "phone": "602-957-7770",
+      "source_url": "https://azgop.com/contact/",
+      "field_sources": {
+        "website": "https://azgop.com/contact/",
+        "email": "https://azgop.com/contact/",
+        "phone": "https://azgop.com/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://azgop.com/contact/"
+    },
+    {
+      "external_id": "directory:organization:coloradodems.org",
+      "name": "Colorado Democratic Party",
+      "website": "https://www.coloradodems.org/contact",
+      "email": "info@coloradodems.org",
+      "phone": "303-623-4762",
+      "source_url": "https://www.coloradodems.org/contact",
+      "field_sources": {
+        "website": "https://www.coloradodems.org/contact",
+        "email": "https://www.coloradodems.org/contact",
+        "phone": "https://www.coloradodems.org/contact"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.coloradodems.org/contact"
+    },
+    {
+      "external_id": "directory:organization:colorado.gop",
+      "name": "Colorado Republican Party",
+      "website": "https://colorado.gop/contact/",
+      "email": null,
+      "phone": "303-867-7916",
+      "source_url": "https://colorado.gop/contact/",
+      "field_sources": {
+        "website": "https://colorado.gop/contact/",
+        "phone": "https://colorado.gop/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://colorado.gop/contact/"
+    },
+    {
+      "external_id": "directory:organization:nmdemocrats.org",
+      "name": "Democratic Party of New Mexico",
+      "website": "https://www.nmdemocrats.org/new-page",
+      "email": null,
+      "phone": "505-236-4996",
+      "source_url": "https://www.nmdemocrats.org/new-page",
+      "field_sources": {
+        "website": "https://www.nmdemocrats.org/new-page",
+        "phone": "https://www.nmdemocrats.org/new-page"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.nmdemocrats.org/new-page"
+    },
+    {
+      "external_id": "directory:organization:newmexico.gop",
+      "name": "Republican Party of New Mexico",
+      "website": "https://newmexico.gop/",
+      "email": "contact@gopnm.org",
+      "phone": "505-298-3662",
+      "source_url": "https://newmexico.gop/",
+      "field_sources": {
+        "website": "https://newmexico.gop/",
+        "email": "https://newmexico.gop/",
+        "phone": "https://newmexico.gop/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://newmexico.gop/"
+    },
+    {
+      "external_id": "directory:organization:nvdems.com",
+      "name": "Nevada State Democratic Party",
+      "website": "https://nvdems.com/",
+      "email": null,
+      "phone": "702-737-8683",
+      "source_url": "https://nvdems.com/",
+      "field_sources": {
+        "website": "https://nvdems.com/",
+        "phone": "https://nvdems.com/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://nvdems.com/"
+    },
+    {
+      "external_id": "directory:organization:nevadagop.org",
+      "name": "Nevada Republican Party",
+      "website": "https://nevadagop.org/contact/",
+      "email": null,
+      "phone": "702-586-2000",
+      "source_url": "https://nevadagop.org/contact/",
+      "field_sources": {
+        "website": "https://nevadagop.org/contact/",
+        "phone": "https://nevadagop.org/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://nevadagop.org/contact/"
     }
   ]
 }
