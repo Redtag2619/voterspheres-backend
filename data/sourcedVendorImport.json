@@ -3727,6 +3727,157 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://www.forwardparty.com/"
+    },
+    {
+      "external_id": "directory:organization:americansforprosperity.org",
+      "name": "Americans for Prosperity",
+      "website": "https://americansforprosperity.org/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://americansforprosperity.org/contact-us/",
+      "field_sources": {
+        "website": "https://americansforprosperity.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://americansforprosperity.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:heritageaction.com",
+      "name": "Heritage Action",
+      "website": "https://heritageaction.com/contact",
+      "email": null,
+      "phone": "202-548-5280",
+      "source_url": "https://heritageaction.com/contact",
+      "field_sources": {
+        "website": "https://heritageaction.com/contact",
+        "phone": "https://heritageaction.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://heritageaction.com/contact"
+    },
+    {
+      "external_id": "directory:organization:indivisible.org",
+      "name": "Indivisible",
+      "website": "https://indivisible.org/about/contact-us/",
+      "email": "contact@indivisible.org",
+      "phone": null,
+      "source_url": "https://indivisible.org/about/contact-us/",
+      "field_sources": {
+        "website": "https://indivisible.org/about/contact-us/",
+        "email": "https://indivisible.org/about/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://indivisible.org/about/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:commoncause.org",
+      "name": "Common Cause",
+      "website": "https://www.commoncause.org/about-us/contact/",
+      "email": null,
+      "phone": "202-833-1200",
+      "source_url": "https://www.commoncause.org/about-us/contact/",
+      "field_sources": {
+        "website": "https://www.commoncause.org/about-us/contact/",
+        "phone": "https://www.commoncause.org/about-us/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.commoncause.org/about-us/contact/"
+    },
+    {
+      "external_id": "directory:organization:fairvote.org",
+      "name": "FairVote",
+      "website": "https://fairvote.org/get-involved/contact-us/",
+      "email": "hello@fairvote.org",
+      "phone": "301-270-4616",
+      "source_url": "https://fairvote.org/get-involved/contact-us/",
+      "field_sources": {
+        "website": "https://fairvote.org/get-involved/contact-us/",
+        "email": "https://fairvote.org/get-involved/contact-us/",
+        "phone": "https://fairvote.org/get-involved/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://fairvote.org/get-involved/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:americanbridgepac.org",
+      "name": "American Bridge 21st Century",
+      "website": "https://americanbridgepac.org/about-us/",
+      "email": null,
+      "phone": "202-747-2060",
+      "source_url": "https://americanbridgepac.org/about-us/",
+      "field_sources": {
+        "website": "https://americanbridgepac.org/about-us/",
+        "phone": "https://americanbridgepac.org/about-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://americanbridgepac.org/about-us/"
+    },
+    {
+      "external_id": "directory:organization:priorities.org",
+      "name": "Priorities USA",
+      "website": "https://priorities.org/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://priorities.org/",
+      "field_sources": {
+        "website": "https://priorities.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://priorities.org/"
+    },
+    {
+      "external_id": "directory:organization:sbaprolife.org",
+      "name": "SBA Pro-Life America",
+      "website": "https://sbaprolife.org/get-in-touch",
+      "email": null,
+      "phone": "202-223-8073",
+      "source_url": "https://sbaprolife.org/get-in-touch",
+      "field_sources": {
+        "website": "https://sbaprolife.org/get-in-touch",
+        "phone": "https://sbaprolife.org/get-in-touch"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://sbaprolife.org/get-in-touch"
     }
   ]
 }
