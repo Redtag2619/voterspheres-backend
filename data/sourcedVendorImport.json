@@ -4332,6 +4332,155 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://latinovictory.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:yda.org",
+      "name": "Young Democrats of America",
+      "website": "https://yda.org/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://yda.org/",
+      "field_sources": {
+        "website": "https://yda.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://yda.org/"
+    },
+    {
+      "external_id": "directory:organization:yrnf.com",
+      "name": "Young Republican National Federation",
+      "website": "https://yrnf.com/about/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://yrnf.com/about/",
+      "field_sources": {
+        "website": "https://yrnf.com/about/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://yrnf.com/about/"
+    },
+    {
+      "external_id": "directory:organization:crnc.org",
+      "name": "College Republican National Committee",
+      "website": "https://www.crnc.org/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.crnc.org/contact",
+      "field_sources": {
+        "website": "https://www.crnc.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.crnc.org/contact"
+    },
+    {
+      "external_id": "directory:organization:voterunleadaction.org",
+      "name": "Vote Run Lead Action",
+      "website": "https://voterunleadaction.org/get-involved/",
+      "email": "info@voterunleadaction.org",
+      "phone": null,
+      "source_url": "https://voterunleadaction.org/get-involved/",
+      "field_sources": {
+        "website": "https://voterunleadaction.org/get-involved/",
+        "email": "https://voterunleadaction.org/get-involved/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://voterunleadaction.org/get-involved/"
+    },
+    {
+      "external_id": "directory:organization:represent.us",
+      "name": "RepresentUs",
+      "website": "https://represent.us/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://represent.us/contact/",
+      "field_sources": {
+        "website": "https://represent.us/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://represent.us/contact/"
+    },
+    {
+      "external_id": "directory:organization:issueone.org",
+      "name": "Issue One",
+      "website": "https://issueone.org/contact/",
+      "email": null,
+      "phone": "202-299-0265",
+      "source_url": "https://issueone.org/contact/",
+      "field_sources": {
+        "website": "https://issueone.org/contact/",
+        "phone": "https://issueone.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://issueone.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:uniteamerica.org",
+      "name": "Unite America",
+      "website": "https://www.uniteamerica.org/contact",
+      "email": "hello@uniteamerica.org",
+      "phone": "720-592-0843",
+      "source_url": "https://www.uniteamerica.org/contact",
+      "field_sources": {
+        "website": "https://www.uniteamerica.org/contact",
+        "email": "https://www.uniteamerica.org/contact",
+        "phone": "https://www.uniteamerica.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.uniteamerica.org/contact"
+    },
+    {
+      "external_id": "directory:organization:americanpromise.net",
+      "name": "American Promise",
+      "website": "https://americanpromise.net/contact-us/",
+      "email": null,
+      "phone": "978-254-6275",
+      "source_url": "https://americanpromise.net/contact-us/",
+      "field_sources": {
+        "website": "https://americanpromise.net/contact-us/",
+        "phone": "https://americanpromise.net/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://americanpromise.net/contact-us/"
     }
   ]
 }
