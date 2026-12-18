@@ -3878,6 +3878,156 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://sbaprolife.org/get-in-touch"
+    },
+    {
+      "external_id": "directory:organization:runforsomething.net",
+      "name": "Run for Something",
+      "website": "https://runforsomething.net/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://runforsomething.net/",
+      "field_sources": {
+        "website": "https://runforsomething.net/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://runforsomething.net/"
+    },
+    {
+      "external_id": "directory:organization:emergeamerica.org",
+      "name": "Emerge",
+      "website": "https://emergeamerica.org/get-involved/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://emergeamerica.org/get-involved/contact-us/",
+      "field_sources": {
+        "website": "https://emergeamerica.org/get-involved/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://emergeamerica.org/get-involved/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:sheshouldrun.org",
+      "name": "She Should Run",
+      "website": "https://www.sheshouldrun.org/contact-us/",
+      "email": null,
+      "phone": "202-796-8396",
+      "source_url": "https://www.sheshouldrun.org/contact-us/",
+      "field_sources": {
+        "website": "https://www.sheshouldrun.org/contact-us/",
+        "phone": "https://www.sheshouldrun.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.sheshouldrun.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:higherheightsforamericapac.org",
+      "name": "Higher Heights for America PAC",
+      "website": "https://higherheightsforamericapac.org/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://higherheightsforamericapac.org/contact-us/",
+      "field_sources": {
+        "website": "https://higherheightsforamericapac.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://higherheightsforamericapac.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:traindems.org",
+      "name": "National Democratic Training Committee",
+      "website": "https://traindems.org/contact-us",
+      "email": null,
+      "phone": "301-541-3710",
+      "source_url": "https://traindems.org/contact-us",
+      "field_sources": {
+        "website": "https://traindems.org/contact-us",
+        "phone": "https://traindems.org/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://traindems.org/contact-us"
+    },
+    {
+      "external_id": "directory:organization:leadershipinstitute.org",
+      "name": "Leadership Institute",
+      "website": "https://leadershipinstitute.org/contact",
+      "email": null,
+      "phone": "703-247-2000",
+      "source_url": "https://leadershipinstitute.org/contact",
+      "field_sources": {
+        "website": "https://leadershipinstitute.org/contact",
+        "phone": "https://leadershipinstitute.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://leadershipinstitute.org/contact"
+    },
+    {
+      "external_id": "directory:organization:nationaldmo.org",
+      "name": "Democratic Municipal Officials",
+      "website": "https://nationaldmo.org/",
+      "email": "dmo@NationalDMO.org",
+      "phone": "312-550-3078",
+      "source_url": "https://nationaldmo.org/",
+      "field_sources": {
+        "website": "https://nationaldmo.org/",
+        "email": "https://nationaldmo.org/",
+        "phone": "https://nationaldmo.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://nationaldmo.org/"
+    },
+    {
+      "external_id": "directory:organization:gopmayors.org",
+      "name": "Republican Mayors Association",
+      "website": "https://gopmayors.org/contact-us/",
+      "email": "info@GOPMayors.org",
+      "phone": null,
+      "source_url": "https://gopmayors.org/contact-us/",
+      "field_sources": {
+        "website": "https://gopmayors.org/contact-us/",
+        "email": "https://gopmayors.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://gopmayors.org/contact-us/"
     }
   ]
 }
