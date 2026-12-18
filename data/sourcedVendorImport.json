@@ -2496,6 +2496,159 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://wyoming.gop/contact"
+    },
+    {
+      "external_id": "directory:organization:wadems.org",
+      "name": "Washington State Democratic Party",
+      "website": "https://wadems.org/contact/",
+      "email": null,
+      "phone": "206-583-0664",
+      "source_url": "https://wadems.org/contact/",
+      "field_sources": {
+        "website": "https://wadems.org/contact/",
+        "phone": "https://wadems.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://wadems.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:wagop.org",
+      "name": "Washington State Republican Party",
+      "website": "https://wagop.org/",
+      "email": "info@wagop.org",
+      "phone": "425-900-3379",
+      "source_url": "https://wagop.org/",
+      "field_sources": {
+        "website": "https://wagop.org/",
+        "email": "https://wagop.org/",
+        "phone": "https://wagop.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://wagop.org/"
+    },
+    {
+      "external_id": "directory:organization:dpo.org",
+      "name": "Democratic Party of Oregon",
+      "website": "https://dpo.org/contact-staff/",
+      "email": null,
+      "phone": "503-224-8200",
+      "source_url": "https://dpo.org/contact-staff/",
+      "field_sources": {
+        "website": "https://dpo.org/contact-staff/",
+        "phone": "https://dpo.org/contact-staff/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://dpo.org/contact-staff/"
+    },
+    {
+      "external_id": "directory:organization:oregon.gop",
+      "name": "Oregon Republican Party",
+      "website": "https://oregon.gop/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://oregon.gop/contact/",
+      "field_sources": {
+        "website": "https://oregon.gop/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://oregon.gop/contact/"
+    },
+    {
+      "external_id": "directory:organization:demnpl.com",
+      "name": "North Dakota Democratic-NPL Party",
+      "website": "https://demnpl.com/our-party/contact-us/",
+      "email": "people@demnpl.com",
+      "phone": "701-255-0460",
+      "source_url": "https://demnpl.com/our-party/contact-us/",
+      "field_sources": {
+        "website": "https://demnpl.com/our-party/contact-us/",
+        "email": "https://demnpl.com/our-party/contact-us/",
+        "phone": "https://demnpl.com/our-party/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://demnpl.com/our-party/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:ndgop.org",
+      "name": "North Dakota Republican Party",
+      "website": "https://ndgop.org/nd-gop-staff/",
+      "email": null,
+      "phone": "701-255-0030",
+      "source_url": "https://ndgop.org/nd-gop-staff/",
+      "field_sources": {
+        "website": "https://ndgop.org/nd-gop-staff/",
+        "phone": "https://ndgop.org/nd-gop-staff/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://ndgop.org/nd-gop-staff/"
+    },
+    {
+      "external_id": "directory:organization:sddp.org",
+      "name": "South Dakota Democratic Party",
+      "website": "https://www.sddp.org/contacus",
+      "email": "info@sddp.org",
+      "phone": "605-271-5405",
+      "source_url": "https://www.sddp.org/contacus",
+      "field_sources": {
+        "website": "https://www.sddp.org/contacus",
+        "email": "https://www.sddp.org/contacus",
+        "phone": "https://www.sddp.org/contacus"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.sddp.org/contacus"
+    },
+    {
+      "external_id": "directory:organization:sdgop.com",
+      "name": "South Dakota Republican Party",
+      "website": "https://www.sdgop.com/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.sdgop.com/contact/",
+      "field_sources": {
+        "website": "https://www.sdgop.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.sdgop.com/contact/"
     }
   ]
 }
