@@ -3421,6 +3421,161 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://nh.gop/contact/"
+    },
+    {
+      "external_id": "directory:organization:mainedems.org",
+      "name": "Maine Democratic Party",
+      "website": "https://mainedems.org/contact-us/",
+      "email": "info@mainedems.org",
+      "phone": "207-622-6233",
+      "source_url": "https://mainedems.org/contact-us/",
+      "field_sources": {
+        "website": "https://mainedems.org/contact-us/",
+        "email": "https://mainedems.org/contact-us/",
+        "phone": "https://mainedems.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://mainedems.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:mainegop.com",
+      "name": "Maine Republican Party",
+      "website": "https://mainegop.com/",
+      "email": null,
+      "phone": "207-622-6247",
+      "source_url": "https://mainegop.com/",
+      "field_sources": {
+        "website": "https://mainegop.com/",
+        "phone": "https://mainegop.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://mainegop.com/"
+    },
+    {
+      "external_id": "directory:organization:alaskademocrats.org",
+      "name": "Alaska Democratic Party",
+      "website": "https://alaskademocrats.org/contact/",
+      "email": "INFO@ALASKADEMOCRATS.ORG",
+      "phone": "907-258-3050",
+      "source_url": "https://alaskademocrats.org/contact/",
+      "field_sources": {
+        "website": "https://alaskademocrats.org/contact/",
+        "email": "https://alaskademocrats.org/contact/",
+        "phone": "https://alaskademocrats.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://alaskademocrats.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:alaskagop.net",
+      "name": "Alaska Republican Party",
+      "website": "https://alaskagop.net/",
+      "email": "admin@alaskagop.net",
+      "phone": "907-868-1093",
+      "source_url": "https://alaskagop.net/",
+      "field_sources": {
+        "website": "https://alaskagop.net/",
+        "email": "https://alaskagop.net/",
+        "phone": "https://alaskagop.net/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://alaskagop.net/"
+    },
+    {
+      "external_id": "directory:organization:hawaiidemocrats.org",
+      "name": "Democratic Party of Hawaii",
+      "website": "https://www.hawaiidemocrats.org/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.hawaiidemocrats.org/contact",
+      "field_sources": {
+        "website": "https://www.hawaiidemocrats.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.hawaiidemocrats.org/contact"
+    },
+    {
+      "external_id": "directory:organization:thehawaiirepublicanparty.com",
+      "name": "Hawaii Republican Party",
+      "website": "https://www.thehawaiirepublicanparty.com/",
+      "email": null,
+      "phone": "808-543-6469",
+      "source_url": "https://www.thehawaiirepublicanparty.com/",
+      "field_sources": {
+        "website": "https://www.thehawaiirepublicanparty.com/",
+        "phone": "https://www.thehawaiirepublicanparty.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.thehawaiirepublicanparty.com/"
+    },
+    {
+      "external_id": "directory:organization:virginia.gop",
+      "name": "Republican Party of Virginia",
+      "website": "https://virginia.gop/",
+      "email": "info@virginia.gop",
+      "phone": "804-780-0111",
+      "source_url": "https://virginia.gop/",
+      "field_sources": {
+        "website": "https://virginia.gop/",
+        "email": "https://virginia.gop/",
+        "phone": "https://virginia.gop/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://virginia.gop/"
+    },
+    {
+      "external_id": "directory:organization:pagop.org",
+      "name": "Republican Party of Pennsylvania",
+      "website": "https://pagop.org/",
+      "email": null,
+      "phone": "717-234-4901",
+      "source_url": "https://pagop.org/",
+      "field_sources": {
+        "website": "https://pagop.org/",
+        "phone": "https://pagop.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://pagop.org/"
     }
   ]
 }
