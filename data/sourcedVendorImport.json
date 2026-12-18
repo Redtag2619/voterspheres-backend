@@ -5520,6 +5520,132 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ssrs.com",
+      "name": "SSRS",
+      "website": "https://ssrs.com/contact/",
+      "email": "info@ssrs.com",
+      "phone": "484-840-4300",
+      "source_url": "https://ssrs.com/contact/",
+      "field_sources": {
+        "website": "https://ssrs.com/contact/",
+        "email": "https://ssrs.com/contact/",
+        "phone": "https://ssrs.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:cygn.al",
+      "name": "Cygnal",
+      "website": "https://www.cygn.al/contact/",
+      "email": null,
+      "phone": "202-505-5314",
+      "source_url": "https://www.cygn.al/contact/",
+      "field_sources": {
+        "website": "https://www.cygn.al/contact/",
+        "phone": "https://www.cygn.al/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:changeresearch.com",
+      "name": "Change Research",
+      "website": "https://changeresearch.com/contact",
+      "email": "info@changeresearch.com",
+      "phone": null,
+      "source_url": "https://changeresearch.com/contact",
+      "field_sources": {
+        "website": "https://changeresearch.com/contact",
+        "email": "https://changeresearch.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:fabrizioward.com",
+      "name": "Fabrizio Ward, LLC",
+      "website": "https://fabrizioward.com/contact/",
+      "email": null,
+      "phone": "703-510-1788",
+      "source_url": "https://fabrizioward.com/contact/",
+      "field_sources": {
+        "website": "https://fabrizioward.com/contact/",
+        "phone": "https://fabrizioward.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:coefficient.org",
+      "name": "co/efficient",
+      "website": "https://coefficient.org/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://coefficient.org/",
+      "field_sources": {
+        "website": "https://coefficient.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:noblepredictiveinsights.com",
+      "name": "Noble Predictive Insights",
+      "website": "https://www.noblepredictiveinsights.com/contact",
+      "email": null,
+      "phone": "602-641-6565",
+      "source_url": "https://www.noblepredictiveinsights.com/contact",
+      "field_sources": {
+        "website": "https://www.noblepredictiveinsights.com/contact",
+        "phone": "https://www.noblepredictiveinsights.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ragnarresearch.com",
+      "name": "Ragnar Research",
+      "website": "https://ragnarresearch.com/political",
+      "email": null,
+      "phone": null,
+      "source_url": "https://ragnarresearch.com/political",
+      "field_sources": {
+        "website": "https://ragnarresearch.com/political"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:remingtonresearchgroup.com",
+      "name": "Remington Research Group",
+      "website": "https://remingtonresearchgroup.com/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://remingtonresearchgroup.com/contact/",
+      "field_sources": {
+        "website": "https://remingtonresearchgroup.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
