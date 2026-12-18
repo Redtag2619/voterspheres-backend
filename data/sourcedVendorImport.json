@@ -5389,6 +5389,137 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://www.progressivepolicy.org/about/"
+    },
+    {
+      "external_id": "directory:web:tarrance.com",
+      "name": "The Tarrance Group",
+      "website": "https://tarrance.com/contact-us/",
+      "email": "tarrance@tarrance.com",
+      "phone": "703-684-6688",
+      "source_url": "https://tarrance.com/contact-us/",
+      "field_sources": {
+        "website": "https://tarrance.com/contact-us/",
+        "email": "https://tarrance.com/contact-us/",
+        "phone": "https://tarrance.com/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gqrr.com",
+      "name": "GQR",
+      "website": "https://www.gqrr.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.gqrr.com/",
+      "field_sources": {
+        "website": "https://www.gqrr.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:impactresearch.com",
+      "name": "Impact Research",
+      "website": "https://impactresearch.com/contact/",
+      "email": null,
+      "phone": "334-387-3121",
+      "source_url": "https://impactresearch.com/contact/",
+      "field_sources": {
+        "website": "https://impactresearch.com/contact/",
+        "phone": "https://impactresearch.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:globalstrategygroup.com",
+      "name": "Global Strategy Group",
+      "website": "https://globalstrategygroup.com/get-in-touch/",
+      "email": null,
+      "phone": "212-260-8813",
+      "source_url": "https://globalstrategygroup.com/get-in-touch/",
+      "field_sources": {
+        "website": "https://globalstrategygroup.com/get-in-touch/",
+        "phone": "https://globalstrategygroup.com/get-in-touch/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mclaughlinonline.com",
+      "name": "McLaughlin & Associates",
+      "website": "https://mclaughlinonline.com/contact-us/",
+      "email": "info@mclaughlinonline.com",
+      "phone": "845-365-2000",
+      "source_url": "https://mclaughlinonline.com/contact-us/",
+      "field_sources": {
+        "website": "https://mclaughlinonline.com/contact-us/",
+        "email": "https://mclaughlinonline.com/contact-us/",
+        "phone": "https://mclaughlinonline.com/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pos.org",
+      "name": "Public Opinion Strategies",
+      "website": "https://pos.org/contact/",
+      "email": "info@pos.org",
+      "phone": "703-836-7655",
+      "source_url": "https://pos.org/contact/",
+      "field_sources": {
+        "website": "https://pos.org/contact/",
+        "email": "https://pos.org/contact/",
+        "phone": "https://pos.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:lakeresearch.com",
+      "name": "Lake Research Partners",
+      "website": "https://www.lakeresearch.com/contact",
+      "email": "info@lakeresearch.com",
+      "phone": "202-776-9066",
+      "source_url": "https://www.lakeresearch.com/contact",
+      "field_sources": {
+        "website": "https://www.lakeresearch.com/contact",
+        "email": "https://www.lakeresearch.com/contact",
+        "phone": "https://www.lakeresearch.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:precisionstrategies.com",
+      "name": "Precision Strategies",
+      "website": "https://www.precisionstrategies.com/contact/",
+      "email": null,
+      "phone": "202-888-0014",
+      "source_url": "https://www.precisionstrategies.com/contact/",
+      "field_sources": {
+        "website": "https://www.precisionstrategies.com/contact/",
+        "phone": "https://www.precisionstrategies.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
