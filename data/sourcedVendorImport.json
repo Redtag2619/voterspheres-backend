@@ -5234,6 +5234,161 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://freedomhouse.org/about-us/contact-us"
+    },
+    {
+      "external_id": "directory:organization:epi.org",
+      "name": "Economic Policy Institute",
+      "website": "https://www.epi.org/about/contact/",
+      "email": "epi@epi.org",
+      "phone": "202-775-8810",
+      "source_url": "https://www.epi.org/about/contact/",
+      "field_sources": {
+        "website": "https://www.epi.org/about/contact/",
+        "email": "https://www.epi.org/about/contact/",
+        "phone": "https://www.epi.org/about/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.epi.org/about/contact/"
+    },
+    {
+      "external_id": "directory:organization:cbpp.org",
+      "name": "Center on Budget and Policy Priorities",
+      "website": "https://www.cbpp.org/about/contact",
+      "email": null,
+      "phone": "202-408-1080",
+      "source_url": "https://www.cbpp.org/about/contact",
+      "field_sources": {
+        "website": "https://www.cbpp.org/about/contact",
+        "phone": "https://www.cbpp.org/about/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.cbpp.org/about/contact"
+    },
+    {
+      "external_id": "directory:organization:urban.org",
+      "name": "Urban Institute",
+      "website": "https://www.urban.org/about/contact-us",
+      "email": null,
+      "phone": "202-833-7200",
+      "source_url": "https://www.urban.org/about/contact-us",
+      "field_sources": {
+        "website": "https://www.urban.org/about/contact-us",
+        "phone": "https://www.urban.org/about/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.urban.org/about/contact-us"
+    },
+    {
+      "external_id": "directory:organization:mercatus.org",
+      "name": "Mercatus Center",
+      "website": "https://www.mercatus.org/contact",
+      "email": null,
+      "phone": "703-993-4930",
+      "source_url": "https://www.mercatus.org/contact",
+      "field_sources": {
+        "website": "https://www.mercatus.org/contact",
+        "phone": "https://www.mercatus.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.mercatus.org/contact"
+    },
+    {
+      "external_id": "directory:organization:cei.org",
+      "name": "Competitive Enterprise Institute",
+      "website": "https://cei.org/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://cei.org/contact-us/",
+      "field_sources": {
+        "website": "https://cei.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://cei.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:manhattan.institute",
+      "name": "Manhattan Institute",
+      "website": "https://manhattan.institute/contact",
+      "email": "info@manhattan.institute",
+      "phone": "212-599-7000",
+      "source_url": "https://manhattan.institute/contact",
+      "field_sources": {
+        "website": "https://manhattan.institute/contact",
+        "email": "https://manhattan.institute/contact",
+        "phone": "https://manhattan.institute/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://manhattan.institute/contact"
+    },
+    {
+      "external_id": "directory:organization:rstreet.org",
+      "name": "R Street Institute",
+      "website": "https://www.rstreet.org/connect/",
+      "email": "feedback@rstreet.org",
+      "phone": "202-525-5717",
+      "source_url": "https://www.rstreet.org/connect/",
+      "field_sources": {
+        "website": "https://www.rstreet.org/connect/",
+        "email": "https://www.rstreet.org/connect/",
+        "phone": "https://www.rstreet.org/connect/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.rstreet.org/connect/"
+    },
+    {
+      "external_id": "directory:organization:progressivepolicy.org",
+      "name": "Progressive Policy Institute",
+      "website": "https://www.progressivepolicy.org/about/",
+      "email": "info@ppionline.org",
+      "phone": "202-525-3926",
+      "source_url": "https://www.progressivepolicy.org/about/",
+      "field_sources": {
+        "website": "https://www.progressivepolicy.org/about/",
+        "email": "https://www.progressivepolicy.org/about/",
+        "phone": "https://www.progressivepolicy.org/about/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.progressivepolicy.org/about/"
     }
   ]
 }
