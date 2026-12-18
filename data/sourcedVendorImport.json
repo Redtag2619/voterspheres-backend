@@ -3265,6 +3265,162 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://ct.gop/"
+    },
+    {
+      "external_id": "directory:organization:massdems.org",
+      "name": "Massachusetts Democratic Party",
+      "website": "https://www.massdems.org/contact",
+      "email": "contact@massdems.org",
+      "phone": "617-939-0800",
+      "source_url": "https://www.massdems.org/contact",
+      "field_sources": {
+        "website": "https://www.massdems.org/contact",
+        "email": "https://www.massdems.org/contact",
+        "phone": "https://www.massdems.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.massdems.org/contact"
+    },
+    {
+      "external_id": "directory:organization:massgop.com",
+      "name": "Massachusetts Republican Party",
+      "website": "https://massgop.com/our-party/",
+      "email": "info@massgop.com",
+      "phone": "617-858-8180",
+      "source_url": "https://massgop.com/our-party/",
+      "field_sources": {
+        "website": "https://massgop.com/our-party/",
+        "email": "https://massgop.com/our-party/",
+        "phone": "https://massgop.com/our-party/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://massgop.com/our-party/"
+    },
+    {
+      "external_id": "directory:organization:ridemocrats.org",
+      "name": "Rhode Island Democratic Party",
+      "website": "https://www.ridemocrats.org/",
+      "email": "info@ridemocrats.org",
+      "phone": "401-563-7145",
+      "source_url": "https://www.ridemocrats.org/",
+      "field_sources": {
+        "website": "https://www.ridemocrats.org/",
+        "email": "https://www.ridemocrats.org/",
+        "phone": "https://www.ridemocrats.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.ridemocrats.org/"
+    },
+    {
+      "external_id": "directory:organization:ri.gop",
+      "name": "Rhode Island Republican Party",
+      "website": "https://ri.gop/contact/",
+      "email": null,
+      "phone": "401-732-8282",
+      "source_url": "https://ri.gop/contact/",
+      "field_sources": {
+        "website": "https://ri.gop/contact/",
+        "phone": "https://ri.gop/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://ri.gop/contact/"
+    },
+    {
+      "external_id": "directory:organization:vtdemocrats.org",
+      "name": "Vermont Democratic Party",
+      "website": "https://www.vtdemocrats.org/contact",
+      "email": "info@vtdemocrats.org",
+      "phone": "802-229-1783",
+      "source_url": "https://www.vtdemocrats.org/contact",
+      "field_sources": {
+        "website": "https://www.vtdemocrats.org/contact",
+        "email": "https://www.vtdemocrats.org/contact",
+        "phone": "https://www.vtdemocrats.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.vtdemocrats.org/contact"
+    },
+    {
+      "external_id": "directory:organization:vtgop.org",
+      "name": "Vermont Republican Party",
+      "website": "https://vtgop.org/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://vtgop.org/contact/",
+      "field_sources": {
+        "website": "https://vtgop.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://vtgop.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:nhdp.org",
+      "name": "New Hampshire Democratic Party",
+      "website": "https://nhdp.org/contact/",
+      "email": "office@nhdp.org",
+      "phone": "603-225-6899",
+      "source_url": "https://nhdp.org/contact/",
+      "field_sources": {
+        "website": "https://nhdp.org/contact/",
+        "email": "https://nhdp.org/contact/",
+        "phone": "https://nhdp.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://nhdp.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:nh.gop",
+      "name": "New Hampshire Republican Party",
+      "website": "https://nh.gop/contact/",
+      "email": null,
+      "phone": "603-225-9341",
+      "source_url": "https://nh.gop/contact/",
+      "field_sources": {
+        "website": "https://nh.gop/contact/",
+        "phone": "https://nh.gop/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://nh.gop/contact/"
     }
   ]
 }
