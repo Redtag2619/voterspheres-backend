@@ -1313,6 +1313,155 @@
       "contact_status": "published_contact_unverified_delivery",
       "fec_identity_status": "not_linked",
       "entity_type": "business"
+    },
+    {
+      "external_id": "directory:fec:C00003418",
+      "name": "Republican National Committee",
+      "website": "https://gop.com/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://gop.com/contact-us/",
+      "field_sources": {
+        "website": "https://gop.com/contact-us/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "committee_id": "C00003418",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00003418/"
+    },
+    {
+      "external_id": "directory:fec:C00140590",
+      "name": "California Republican Party · Federal Account",
+      "website": "https://cagop.org/contact-us/",
+      "email": "info@cagop.org",
+      "phone": "916-448-9496",
+      "source_url": "https://cagop.org/contact-us/",
+      "field_sources": {
+        "website": "https://cagop.org/contact-us/",
+        "email": "https://cagop.org/contact-us/",
+        "phone": "https://cagop.org/contact-us/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "committee_id": "C00140590",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00140590/"
+    },
+    {
+      "external_id": "directory:fec:C00155952",
+      "name": "Democratic Party of Virginia",
+      "website": "https://vademocrats.org/contact-us/",
+      "email": null,
+      "phone": "804-644-1966",
+      "source_url": "https://vademocrats.org/contact-us/",
+      "field_sources": {
+        "website": "https://vademocrats.org/contact-us/",
+        "phone": "https://vademocrats.org/contact-us/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "committee_id": "C00155952",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00155952/"
+    },
+    {
+      "external_id": "directory:fec:C00167130",
+      "name": "Pennsylvania Democratic Party",
+      "website": "https://go.padems.org/a/contact",
+      "email": null,
+      "phone": "717-920-8470",
+      "source_url": "https://go.padems.org/a/contact",
+      "field_sources": {
+        "website": "https://go.padems.org/a/contact",
+        "phone": "https://go.padems.org/a/contact"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "committee_id": "C00167130",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00167130/"
+    },
+    {
+      "external_id": "directory:fec:C00487470",
+      "name": "Club for Growth Action",
+      "website": "https://www.clubforgrowth.org/about/club-for-growth-action/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.clubforgrowth.org/about/club-for-growth-action/",
+      "field_sources": {
+        "website": "https://www.clubforgrowth.org/about/club-for-growth-action/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "committee_id": "C00487470",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00487470/"
+    },
+    {
+      "external_id": "directory:fec:C00004036",
+      "name": "SEIU COPE",
+      "website": "https://www.seiu.org/about/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.seiu.org/about/",
+      "field_sources": {
+        "website": "https://www.seiu.org/about/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "political_committee",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "committee_id": "C00004036",
+      "identity_source_url": "https://www.fec.gov/data/committee/C00004036/"
+    },
+    {
+      "external_id": "directory:organization:texasmajoritypac.com",
+      "name": "Texas Majority PAC",
+      "website": "https://texasmajoritypac.com/report/",
+      "email": "info@texasmajoritypac.com",
+      "phone": null,
+      "source_url": "https://texasmajoritypac.com/report/",
+      "field_sources": {
+        "website": "https://texasmajoritypac.com/report/",
+        "email": "https://texasmajoritypac.com/report/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://texasmajoritypac.com/report/"
+    },
+    {
+      "external_id": "directory:organization:housemajorityforward.org",
+      "name": "House Majority Forward",
+      "website": "https://www.housemajorityforward.org/contact-us",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.housemajorityforward.org/contact-us",
+      "field_sources": {
+        "website": "https://www.housemajorityforward.org/contact-us"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.housemajorityforward.org/contact-us"
     }
   ]
 }

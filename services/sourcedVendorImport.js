@@ -9,9 +9,11 @@ export function validateSourcedVendorManifest(manifest){
  const ids=new Set(),domains=new Set();
  for(const p of manifest.profiles){
   const entityType=p.entity_type||'business';
-  if(!['business','political_committee'].includes(entityType))throw fail('Unsupported public profile type.');
+  if(!['business','political_committee','website_identified_organization'].includes(entityType))throw fail('Unsupported public profile type.');
   if(entityType==='political_committee'){
    if(manifest.profile_scope!=='canonical_public_entity_profiles_only'||typeof p.committee_id!=='string'||!/^C\d{8}$/.test(p.committee_id)||p.identity_source_url!==`https://www.fec.gov/data/committee/${p.committee_id}/`||p.external_id!==`directory:fec:${p.committee_id}`||p.category!=='Political organization'||p.contact_purpose!=='public_organization_inquiries')throw fail('Committee identity, type and official registration must agree.');
+  }else if(entityType==='website_identified_organization'){
+   if(manifest.profile_scope!=='canonical_public_entity_profiles_only'||p.external_id!=='directory:organization:'+host(p.website)||p.committee_id||p.identity_basis!=='official_organization_website'||p.identity_source_url!==p.source_url||p.category!=='Political organization'||p.contact_purpose!=='public_organization_inquiries')throw fail('Website organization identity and source must agree.');
   }else if(p.external_id!=='directory:web:'+host(p.website)||p.committee_id||p.identity_source_url||p.category==='Political organization')throw fail('Business identity cannot carry committee references.');
   if(typeof p.name!=='string'||!p.name.trim()||p.name.length>300||ids.has(p.external_id)||domains.has(host(p.website))||p.fec_identity_status!=='not_linked')throw fail('Invalid or duplicate contact profile.');
   website(p.website);website(p.source_url);if(host(p.website)!==host(p.source_url)||!/^2026-12-17$/.test(p.checked_on))throw fail('Source or checked date requires review.');
@@ -51,9 +53,9 @@ export async function runSourcedVendorImport(pool,manifest,{apply=false,expected
    if(plan.conflicts)throw fail('Unresolved company conflicts block the whole import.');
    for(const action of plan.actions.filter(a=>a.action==='insert')){
     const p=manifest.profiles.find(p=>p.external_id===action.external_id);
-    const provenance=JSON.stringify({directory_profile:p.external_id,source_url:p.source_url,field_sources:p.field_sources,checked_on:p.checked_on,contact_delivery_verified:false,fec_identity_status:'not_linked',...(p.entity_type==='political_committee'?{entity_type:p.entity_type,committee_id:p.committee_id,identity_source_url:p.identity_source_url,contact_purpose:p.contact_purpose}:{})});
+    const provenance=JSON.stringify({directory_profile:p.external_id,source_url:p.source_url,field_sources:p.field_sources,checked_on:p.checked_on,contact_delivery_verified:false,fec_identity_status:'not_linked',...(p.entity_type==='website_identified_organization'?{entity_type:p.entity_type,identity_basis:p.identity_basis,identity_source_url:p.identity_source_url,contact_purpose:p.contact_purpose}:{}),...(p.entity_type==='political_committee'?{entity_type:p.entity_type,committee_id:p.committee_id,identity_source_url:p.identity_source_url,contact_purpose:p.contact_purpose}:{})});
     const result=await client.query(`INSERT INTO public.vendors(external_id,vendor_name,name,source,website,email,phone,status,category,contract_value,notes,source_updated_at,last_imported_at,created_at,updated_at)
-     VALUES($1,$2,$2,'sourced_company_directory',$3,$4,$5,'research',$8,NULL,$6,$7::date,NOW(),NOW(),NOW()) RETURNING id`,[p.external_id,p.name,p.website,p.email,p.phone,provenance,p.checked_on,p.entity_type==='political_committee'?'Political organization':'Political services']);
+     VALUES($1,$2,$2,'sourced_company_directory',$3,$4,$5,'research',$8,NULL,$6,$7::date,NOW(),NOW(),NOW()) RETURNING id`,[p.external_id,p.name,p.website,p.email,p.phone,provenance,p.checked_on,['political_committee','website_identified_organization'].includes(p.entity_type)?'Political organization':'Political services']);
     if(result.rows.length!==1)throw fail('Insert was not confirmed.');action.inserted_id=result.rows[0].id;
    }
   }
