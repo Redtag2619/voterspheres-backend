@@ -4481,6 +4481,155 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://americanpromise.net/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:aflcio.org",
+      "name": "AFL-CIO",
+      "website": "https://aflcio.org/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://aflcio.org/contact",
+      "field_sources": {
+        "website": "https://aflcio.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://aflcio.org/contact"
+    },
+    {
+      "external_id": "directory:organization:aft.org",
+      "name": "American Federation of Teachers",
+      "website": "https://www.aft.org/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.aft.org/contact",
+      "field_sources": {
+        "website": "https://www.aft.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.aft.org/contact"
+    },
+    {
+      "external_id": "directory:organization:nea.org",
+      "name": "National Education Association",
+      "website": "https://www.nea.org/about-nea/contact-us",
+      "email": null,
+      "phone": "202-833-4000",
+      "source_url": "https://www.nea.org/about-nea/contact-us",
+      "field_sources": {
+        "website": "https://www.nea.org/about-nea/contact-us",
+        "phone": "https://www.nea.org/about-nea/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.nea.org/about-nea/contact-us"
+    },
+    {
+      "external_id": "directory:organization:uschamber.com",
+      "name": "U.S. Chamber of Commerce",
+      "website": "https://www.uschamber.com/about/contact-us",
+      "email": null,
+      "phone": "202-659-6000",
+      "source_url": "https://www.uschamber.com/about/contact-us",
+      "field_sources": {
+        "website": "https://www.uschamber.com/about/contact-us",
+        "phone": "https://www.uschamber.com/about/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.uschamber.com/about/contact-us"
+    },
+    {
+      "external_id": "directory:organization:nam.org",
+      "name": "National Association of Manufacturers",
+      "website": "https://nam.org/about/contact-us/",
+      "email": null,
+      "phone": "202-637-3000",
+      "source_url": "https://nam.org/about/contact-us/",
+      "field_sources": {
+        "website": "https://nam.org/about/contact-us/",
+        "phone": "https://nam.org/about/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://nam.org/about/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:nfib.com",
+      "name": "National Federation of Independent Business",
+      "website": "https://www.nfib.com/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.nfib.com/contact-us/",
+      "field_sources": {
+        "website": "https://www.nfib.com/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.nfib.com/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:afscme.org",
+      "name": "American Federation of State, County and Municipal Employees (AFSCME)",
+      "website": "https://afscme.org/contact/",
+      "email": null,
+      "phone": "202-429-1000",
+      "source_url": "https://afscme.org/contact/",
+      "field_sources": {
+        "website": "https://afscme.org/contact/",
+        "phone": "https://afscme.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://afscme.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:teamster.org",
+      "name": "International Brotherhood of Teamsters",
+      "website": "https://teamster.org/about/contact-teamsters/",
+      "email": null,
+      "phone": "202-624-6800",
+      "source_url": "https://teamster.org/about/contact-teamsters/",
+      "field_sources": {
+        "website": "https://teamster.org/about/contact-teamsters/",
+        "phone": "https://teamster.org/about/contact-teamsters/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://teamster.org/about/contact-teamsters/"
     }
   ]
 }
