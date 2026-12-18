@@ -2342,6 +2342,160 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://nevadagop.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:utahdemocrats.org",
+      "name": "Utah Democratic Party",
+      "website": "https://www.utahdemocrats.org/contact",
+      "email": "mail@utdem.org",
+      "phone": "801-328-1212",
+      "source_url": "https://www.utahdemocrats.org/contact",
+      "field_sources": {
+        "website": "https://www.utahdemocrats.org/contact",
+        "email": "https://www.utahdemocrats.org/contact",
+        "phone": "https://www.utahdemocrats.org/contact"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.utahdemocrats.org/contact"
+    },
+    {
+      "external_id": "directory:organization:utgop.org",
+      "name": "Utah Republican Party",
+      "website": "https://www.utgop.org/contact",
+      "email": null,
+      "phone": "385-786-6714",
+      "source_url": "https://www.utgop.org/contact",
+      "field_sources": {
+        "website": "https://www.utgop.org/contact",
+        "phone": "https://www.utgop.org/contact"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.utgop.org/contact"
+    },
+    {
+      "external_id": "directory:organization:idahodems.org",
+      "name": "Idaho Democratic Party",
+      "website": "https://idahodems.org/contact-the-idaho-democratic-party/",
+      "email": "info@idahodems.org",
+      "phone": "208-336-1815",
+      "source_url": "https://idahodems.org/contact-the-idaho-democratic-party/",
+      "field_sources": {
+        "website": "https://idahodems.org/contact-the-idaho-democratic-party/",
+        "email": "https://idahodems.org/contact-the-idaho-democratic-party/",
+        "phone": "https://idahodems.org/contact-the-idaho-democratic-party/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://idahodems.org/contact-the-idaho-democratic-party/"
+    },
+    {
+      "external_id": "directory:organization:idgop.org",
+      "name": "Idaho Republican Party",
+      "website": "https://idgop.org/contact/",
+      "email": null,
+      "phone": "208-343-6405",
+      "source_url": "https://idgop.org/contact/",
+      "field_sources": {
+        "website": "https://idgop.org/contact/",
+        "phone": "https://idgop.org/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://idgop.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:montanademocrats.org",
+      "name": "Montana Democratic Party",
+      "website": "https://www.montanademocrats.org/contact-us",
+      "email": "info@montanademocrats.org",
+      "phone": "406-442-9520",
+      "source_url": "https://www.montanademocrats.org/contact-us",
+      "field_sources": {
+        "website": "https://www.montanademocrats.org/contact-us",
+        "email": "https://www.montanademocrats.org/contact-us",
+        "phone": "https://www.montanademocrats.org/contact-us"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.montanademocrats.org/contact-us"
+    },
+    {
+      "external_id": "directory:organization:mtgop.org",
+      "name": "Montana Republican Party",
+      "website": "https://mtgop.org/contact/",
+      "email": null,
+      "phone": "406-442-6469",
+      "source_url": "https://mtgop.org/contact/",
+      "field_sources": {
+        "website": "https://mtgop.org/contact/",
+        "phone": "https://mtgop.org/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://mtgop.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:wyodems.org",
+      "name": "Wyoming Democratic Party",
+      "website": "https://wyodems.org/contact-page/",
+      "email": null,
+      "phone": "307-514-3551",
+      "source_url": "https://wyodems.org/contact-page/",
+      "field_sources": {
+        "website": "https://wyodems.org/contact-page/",
+        "phone": "https://wyodems.org/contact-page/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://wyodems.org/contact-page/"
+    },
+    {
+      "external_id": "directory:organization:wyoming.gop",
+      "name": "Wyoming Republican Party",
+      "website": "https://wyoming.gop/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://wyoming.gop/contact",
+      "field_sources": {
+        "website": "https://wyoming.gop/contact"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://wyoming.gop/contact"
     }
   ]
 }
