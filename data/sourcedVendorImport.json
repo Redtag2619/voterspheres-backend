@@ -4931,6 +4931,158 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://www.niskanencenter.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:campaignlegal.org",
+      "name": "Campaign Legal Center",
+      "website": "https://campaignlegal.org/contact-us",
+      "email": null,
+      "phone": "202-736-2200",
+      "source_url": "https://campaignlegal.org/contact-us",
+      "field_sources": {
+        "website": "https://campaignlegal.org/contact-us",
+        "phone": "https://campaignlegal.org/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://campaignlegal.org/contact-us"
+    },
+    {
+      "external_id": "directory:organization:brennancenter.org",
+      "name": "Brennan Center for Justice",
+      "website": "https://www.brennancenter.org/about/contact-us",
+      "email": null,
+      "phone": "646-292-8310",
+      "source_url": "https://www.brennancenter.org/about/contact-us",
+      "field_sources": {
+        "website": "https://www.brennancenter.org/about/contact-us",
+        "phone": "https://www.brennancenter.org/about/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.brennancenter.org/about/contact-us"
+    },
+    {
+      "external_id": "directory:organization:citizen.org",
+      "name": "Public Citizen",
+      "website": "https://www.citizen.org/about/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.citizen.org/about/contact/",
+      "field_sources": {
+        "website": "https://www.citizen.org/about/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.citizen.org/about/contact/"
+    },
+    {
+      "external_id": "directory:organization:protectdemocracy.org",
+      "name": "Protect Democracy",
+      "website": "https://protectdemocracy.org/about/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://protectdemocracy.org/about/contact/",
+      "field_sources": {
+        "website": "https://protectdemocracy.org/about/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://protectdemocracy.org/about/contact/"
+    },
+    {
+      "external_id": "directory:organization:democracy21.org",
+      "name": "Democracy 21",
+      "website": "https://democracy21.org/about-us/contact",
+      "email": "info@democracy21.org",
+      "phone": "202-355-9600",
+      "source_url": "https://democracy21.org/about-us/contact",
+      "field_sources": {
+        "website": "https://democracy21.org/about-us/contact",
+        "email": "https://democracy21.org/about-us/contact",
+        "phone": "https://democracy21.org/about-us/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://democracy21.org/about-us/contact"
+    },
+    {
+      "external_id": "directory:organization:citizensforethics.org",
+      "name": "Citizens for Responsibility and Ethics in Washington (CREW)",
+      "website": "https://www.citizensforethics.org/about/contact/",
+      "email": null,
+      "phone": "202-408-5565",
+      "source_url": "https://www.citizensforethics.org/about/contact/",
+      "field_sources": {
+        "website": "https://www.citizensforethics.org/about/contact/",
+        "phone": "https://www.citizensforethics.org/about/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.citizensforethics.org/about/contact/"
+    },
+    {
+      "external_id": "directory:organization:pogo.org",
+      "name": "Project On Government Oversight (POGO)",
+      "website": "https://www.pogo.org/contact-us",
+      "email": null,
+      "phone": "202-347-1122",
+      "source_url": "https://www.pogo.org/contact-us",
+      "field_sources": {
+        "website": "https://www.pogo.org/contact-us",
+        "phone": "https://www.pogo.org/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.pogo.org/contact-us"
+    },
+    {
+      "external_id": "directory:organization:campaignforaccountability.org",
+      "name": "Campaign for Accountability",
+      "website": "https://campaignforaccountability.org/contact/",
+      "email": "info@campaignforaccountability.org",
+      "phone": "202-780-5750",
+      "source_url": "https://campaignforaccountability.org/contact/",
+      "field_sources": {
+        "website": "https://campaignforaccountability.org/contact/",
+        "email": "https://campaignforaccountability.org/contact/",
+        "phone": "https://campaignforaccountability.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://campaignforaccountability.org/contact/"
     }
   ]
 }
