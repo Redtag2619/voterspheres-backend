@@ -1723,6 +1723,158 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://reproductivefreedomforall.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:texasdemocrats.org",
+      "name": "Texas Democratic Party",
+      "website": "https://www.texasdemocrats.org/contact",
+      "email": "yellowdog@txdemocrats.org",
+      "phone": "216-384-8944",
+      "source_url": "https://www.texasdemocrats.org/contact",
+      "field_sources": {
+        "website": "https://www.texasdemocrats.org/contact",
+        "email": "https://www.texasdemocrats.org/contact",
+        "phone": "https://www.texasdemocrats.org/contact"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.texasdemocrats.org/contact"
+    },
+    {
+      "external_id": "directory:organization:texasgop.org",
+      "name": "Republican Party of Texas",
+      "website": "https://texasgop.org/contact-us/",
+      "email": null,
+      "phone": "512-477-9821",
+      "source_url": "https://texasgop.org/contact-us/",
+      "field_sources": {
+        "website": "https://texasgop.org/contact-us/",
+        "phone": "https://texasgop.org/contact-us/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://texasgop.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:floridadems.org",
+      "name": "Florida Democratic Party",
+      "website": "https://floridadems.org/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://floridadems.org/contact/",
+      "field_sources": {
+        "website": "https://floridadems.org/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://floridadems.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:florida.gop",
+      "name": "Republican Party of Florida",
+      "website": "https://florida.gop/contact/",
+      "email": null,
+      "phone": "850-222-7920",
+      "source_url": "https://florida.gop/contact/",
+      "field_sources": {
+        "website": "https://florida.gop/contact/",
+        "phone": "https://florida.gop/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://florida.gop/contact/"
+    },
+    {
+      "external_id": "directory:organization:georgiademocrat.org",
+      "name": "Democratic Party of Georgia",
+      "website": "https://georgiademocrat.org/",
+      "email": null,
+      "phone": "404-889-6528",
+      "source_url": "https://georgiademocrat.org/",
+      "field_sources": {
+        "website": "https://georgiademocrat.org/",
+        "phone": "https://georgiademocrat.org/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://georgiademocrat.org/"
+    },
+    {
+      "external_id": "directory:organization:gagop.org",
+      "name": "Georgia Republican Party",
+      "website": "https://www.gagop.org/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.gagop.org/",
+      "field_sources": {
+        "website": "https://www.gagop.org/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.gagop.org/"
+    },
+    {
+      "external_id": "directory:organization:ncdp.org",
+      "name": "North Carolina Democratic Party",
+      "website": "https://www.ncdp.org/contact/",
+      "email": "team@ncdp.org",
+      "phone": "919-821-2777",
+      "source_url": "https://www.ncdp.org/contact/",
+      "field_sources": {
+        "website": "https://www.ncdp.org/contact/",
+        "email": "https://www.ncdp.org/contact/",
+        "phone": "https://www.ncdp.org/contact/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.ncdp.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:nc.gop",
+      "name": "North Carolina Republican Party",
+      "website": "https://www.nc.gop/contact",
+      "email": null,
+      "phone": "919-828-6423",
+      "source_url": "https://www.nc.gop/contact",
+      "field_sources": {
+        "website": "https://www.nc.gop/contact",
+        "phone": "https://www.nc.gop/contact"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.nc.gop/contact"
     }
   ]
 }
