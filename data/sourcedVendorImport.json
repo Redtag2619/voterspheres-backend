@@ -5646,6 +5646,133 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gmmb.com",
+      "name": "GMMB",
+      "website": "https://www.gmmb.com/get-in-touch/",
+      "email": null,
+      "phone": "202-338-8700",
+      "source_url": "https://www.gmmb.com/get-in-touch/",
+      "field_sources": {
+        "website": "https://www.gmmb.com/get-in-touch/",
+        "phone": "https://www.gmmb.com/get-in-touch/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:putnampartners.net",
+      "name": "Putnam Partners",
+      "website": "https://putnampartners.net/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://putnampartners.net/contact",
+      "field_sources": {
+        "website": "https://putnampartners.net/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rlgmediagroup.com",
+      "name": "Ralston Lapp Guinn Media",
+      "website": "https://www.rlgmediagroup.com/contact",
+      "email": null,
+      "phone": "202-349-1384",
+      "source_url": "https://www.rlgmediagroup.com/contact",
+      "field_sources": {
+        "website": "https://www.rlgmediagroup.com/contact",
+        "phone": "https://www.rlgmediagroup.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:screenstrategiesmedia.com",
+      "name": "Screen Strategies Media",
+      "website": "https://www.screenstrategiesmedia.com/",
+      "email": null,
+      "phone": "703-272-7300",
+      "source_url": "https://www.screenstrategiesmedia.com/",
+      "field_sources": {
+        "website": "https://www.screenstrategiesmedia.com/",
+        "phone": "https://www.screenstrategiesmedia.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dspolitical.com",
+      "name": "DSPolitical",
+      "website": "https://www.dspolitical.com/about-us/contact/",
+      "email": null,
+      "phone": "202-888-7780",
+      "source_url": "https://www.dspolitical.com/about-us/contact/",
+      "field_sources": {
+        "website": "https://www.dspolitical.com/about-us/contact/",
+        "phone": "https://www.dspolitical.com/about-us/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:strategicmediaservices.com",
+      "name": "Strategic Media Services",
+      "website": "https://strategicmediaservices.com/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://strategicmediaservices.com/contact/",
+      "field_sources": {
+        "website": "https://strategicmediaservices.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:hgcreative.com",
+      "name": "HGCreative",
+      "website": "https://www.hgcreative.com/contact/",
+      "email": "info@hgcreative.com",
+      "phone": "202-798-2990",
+      "source_url": "https://www.hgcreative.com/contact/",
+      "field_sources": {
+        "website": "https://www.hgcreative.com/contact/",
+        "email": "https://www.hgcreative.com/contact/",
+        "phone": "https://www.hgcreative.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:berlinrosen.com",
+      "name": "BerlinRosen",
+      "website": "https://berlinrosen.com/contact/",
+      "email": "growth@berlinrosen.com",
+      "phone": null,
+      "source_url": "https://berlinrosen.com/contact/",
+      "field_sources": {
+        "website": "https://berlinrosen.com/contact/",
+        "email": "https://berlinrosen.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
