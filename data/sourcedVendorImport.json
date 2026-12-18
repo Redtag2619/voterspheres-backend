@@ -2804,6 +2804,160 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://missouri.gop/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:dfl.org",
+      "name": "Minnesota Democratic-Farmer-Labor Party",
+      "website": "https://dfl.org/contact/",
+      "email": "info@dfl.org",
+      "phone": "651-293-1200",
+      "source_url": "https://dfl.org/contact/",
+      "field_sources": {
+        "website": "https://dfl.org/contact/",
+        "email": "https://dfl.org/contact/",
+        "phone": "https://dfl.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://dfl.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:mngop.com",
+      "name": "Republican Party of Minnesota",
+      "website": "https://mngop.com/contact-information/",
+      "email": "INFO@MNGOP.COM",
+      "phone": "651-222-0022",
+      "source_url": "https://mngop.com/contact-information/",
+      "field_sources": {
+        "website": "https://mngop.com/contact-information/",
+        "email": "https://mngop.com/contact-information/",
+        "phone": "https://mngop.com/contact-information/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://mngop.com/contact-information/"
+    },
+    {
+      "external_id": "directory:organization:wisdems.org",
+      "name": "Democratic Party of Wisconsin",
+      "website": "https://wisdems.org/",
+      "email": null,
+      "phone": "608-336-3217",
+      "source_url": "https://wisdems.org/",
+      "field_sources": {
+        "website": "https://wisdems.org/",
+        "phone": "https://wisdems.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://wisdems.org/"
+    },
+    {
+      "external_id": "directory:organization:wisgop.org",
+      "name": "Republican Party of Wisconsin",
+      "website": "https://wisgop.org/",
+      "email": "info@wisgop.org",
+      "phone": null,
+      "source_url": "https://wisgop.org/",
+      "field_sources": {
+        "website": "https://wisgop.org/",
+        "email": "https://wisgop.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://wisgop.org/"
+    },
+    {
+      "external_id": "directory:organization:ildems.com",
+      "name": "Democratic Party of Illinois",
+      "website": "https://ildems.com/contact/",
+      "email": null,
+      "phone": "312-210-0485",
+      "source_url": "https://ildems.com/contact/",
+      "field_sources": {
+        "website": "https://ildems.com/contact/",
+        "phone": "https://ildems.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://ildems.com/contact/"
+    },
+    {
+      "external_id": "directory:organization:illinois.gop",
+      "name": "Illinois Republican Party",
+      "website": "https://illinois.gop/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://illinois.gop/contact-us/",
+      "field_sources": {
+        "website": "https://illinois.gop/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://illinois.gop/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:indems.org",
+      "name": "Indiana Democratic Party",
+      "website": "https://indems.org/",
+      "email": null,
+      "phone": "317-348-1297",
+      "source_url": "https://indems.org/",
+      "field_sources": {
+        "website": "https://indems.org/",
+        "phone": "https://indems.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://indems.org/"
+    },
+    {
+      "external_id": "directory:organization:indiana.gop",
+      "name": "Indiana Republican Party",
+      "website": "https://indiana.gop/contact-us/",
+      "email": "info@indiana.gop",
+      "phone": "317-635-7561",
+      "source_url": "https://indiana.gop/contact-us/",
+      "field_sources": {
+        "website": "https://indiana.gop/contact-us/",
+        "email": "https://indiana.gop/contact-us/",
+        "phone": "https://indiana.gop/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://indiana.gop/contact-us/"
     }
   ]
 }
