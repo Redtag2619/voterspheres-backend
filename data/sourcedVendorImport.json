@@ -3576,6 +3576,157 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://pagop.org/"
+    },
+    {
+      "external_id": "directory:organization:cadem.org",
+      "name": "California Democratic Party",
+      "website": "https://cadem.org/contact/",
+      "email": null,
+      "phone": "916-442-5707",
+      "source_url": "https://cadem.org/contact/",
+      "field_sources": {
+        "website": "https://cadem.org/contact/",
+        "phone": "https://cadem.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://cadem.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:dcdemocraticparty.org",
+      "name": "DC Democratic Party",
+      "website": "https://www.dcdemocraticparty.org/",
+      "email": null,
+      "phone": "202-642-5255",
+      "source_url": "https://www.dcdemocraticparty.org/",
+      "field_sources": {
+        "website": "https://www.dcdemocraticparty.org/",
+        "phone": "https://www.dcdemocraticparty.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.dcdemocraticparty.org/"
+    },
+    {
+      "external_id": "directory:organization:dcgop.com",
+      "name": "Republican Party of the District of Columbia",
+      "website": "https://dcgop.com/",
+      "email": "INFO@dcgop.com",
+      "phone": null,
+      "source_url": "https://dcgop.com/",
+      "field_sources": {
+        "website": "https://dcgop.com/",
+        "email": "https://dcgop.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://dcgop.com/"
+    },
+    {
+      "external_id": "directory:organization:lp.org",
+      "name": "Libertarian Party",
+      "website": "https://lp.org/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://lp.org/",
+      "field_sources": {
+        "website": "https://lp.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://lp.org/"
+    },
+    {
+      "external_id": "directory:organization:gp.org",
+      "name": "Green Party of the United States",
+      "website": "https://www.gp.org/contact",
+      "email": null,
+      "phone": "202-319-7191",
+      "source_url": "https://www.gp.org/contact",
+      "field_sources": {
+        "website": "https://www.gp.org/contact",
+        "phone": "https://www.gp.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.gp.org/contact"
+    },
+    {
+      "external_id": "directory:organization:constitutionparty.com",
+      "name": "Constitution Party",
+      "website": "https://constitutionparty.com/press_room/",
+      "email": "contactcp@constitutionparty.com",
+      "phone": "717-390-1993",
+      "source_url": "https://constitutionparty.com/press_room/",
+      "field_sources": {
+        "website": "https://constitutionparty.com/press_room/",
+        "email": "https://constitutionparty.com/press_room/",
+        "phone": "https://constitutionparty.com/press_room/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://constitutionparty.com/press_room/"
+    },
+    {
+      "external_id": "directory:organization:workingfamilies.org",
+      "name": "Working Families Party",
+      "website": "https://workingfamilies.org/contact/",
+      "email": null,
+      "phone": "718-222-3796",
+      "source_url": "https://workingfamilies.org/contact/",
+      "field_sources": {
+        "website": "https://workingfamilies.org/contact/",
+        "phone": "https://workingfamilies.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://workingfamilies.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:forwardparty.com",
+      "name": "Forward Party",
+      "website": "https://www.forwardparty.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.forwardparty.com/",
+      "field_sources": {
+        "website": "https://www.forwardparty.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.forwardparty.com/"
     }
   ]
 }
