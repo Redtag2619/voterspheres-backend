@@ -4028,6 +4028,158 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://gopmayors.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:lwv.org",
+      "name": "League of Women Voters",
+      "website": "https://www.lwv.org/contact-us",
+      "email": null,
+      "phone": "202-429-1965",
+      "source_url": "https://www.lwv.org/contact-us",
+      "field_sources": {
+        "website": "https://www.lwv.org/contact-us",
+        "phone": "https://www.lwv.org/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.lwv.org/contact-us"
+    },
+    {
+      "external_id": "directory:organization:voteriders.org",
+      "name": "VoteRiders",
+      "website": "https://voteriders.org/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://voteriders.org/contact-us/",
+      "field_sources": {
+        "website": "https://voteriders.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://voteriders.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:rockthevote.org",
+      "name": "Rock the Vote",
+      "website": "https://www.rockthevote.org/about-rock-the-vote/contact/",
+      "email": "info@rockthevote.org",
+      "phone": "202-719-9910",
+      "source_url": "https://www.rockthevote.org/about-rock-the-vote/contact/",
+      "field_sources": {
+        "website": "https://www.rockthevote.org/about-rock-the-vote/contact/",
+        "email": "https://www.rockthevote.org/about-rock-the-vote/contact/",
+        "phone": "https://www.rockthevote.org/about-rock-the-vote/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.rockthevote.org/about-rock-the-vote/contact/"
+    },
+    {
+      "external_id": "directory:organization:vote.org",
+      "name": "Vote.org",
+      "website": "https://www.vote.org/contact",
+      "email": "info@vote.org",
+      "phone": null,
+      "source_url": "https://www.vote.org/contact",
+      "field_sources": {
+        "website": "https://www.vote.org/contact",
+        "email": "https://www.vote.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.vote.org/contact"
+    },
+    {
+      "external_id": "directory:organization:nonprofitvote.org",
+      "name": "Nonprofit VOTE",
+      "website": "https://www.nonprofitvote.org/about-us/",
+      "email": "info@nonprofitvote.org",
+      "phone": "617-357-8683",
+      "source_url": "https://www.nonprofitvote.org/about-us/",
+      "field_sources": {
+        "website": "https://www.nonprofitvote.org/about-us/",
+        "email": "https://www.nonprofitvote.org/about-us/",
+        "phone": "https://www.nonprofitvote.org/about-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.nonprofitvote.org/about-us/"
+    },
+    {
+      "external_id": "directory:organization:democracy.works",
+      "name": "Democracy Works",
+      "website": "https://www.democracy.works/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.democracy.works/contact",
+      "field_sources": {
+        "website": "https://www.democracy.works/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.democracy.works/contact"
+    },
+    {
+      "external_id": "directory:organization:civicnation.org",
+      "name": "Civic Nation",
+      "website": "https://civicnation.org/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://civicnation.org/contact/",
+      "field_sources": {
+        "website": "https://civicnation.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://civicnation.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:fairelectionscenter.org",
+      "name": "Fair Elections Center",
+      "website": "https://fairelectionscenter.org/contact-us/",
+      "email": "info@fairelectionscenter.org",
+      "phone": "202-331-0114",
+      "source_url": "https://fairelectionscenter.org/contact-us/",
+      "field_sources": {
+        "website": "https://fairelectionscenter.org/contact-us/",
+        "email": "https://fairelectionscenter.org/contact-us/",
+        "phone": "https://fairelectionscenter.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://fairelectionscenter.org/contact-us/"
     }
   ]
 }
