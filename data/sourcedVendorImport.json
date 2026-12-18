@@ -4180,6 +4180,158 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://fairelectionscenter.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:hrc.org",
+      "name": "Human Rights Campaign",
+      "website": "https://www.hrc.org/who-we-are/contact-us",
+      "email": "feedback@hrc.org",
+      "phone": "202-628-4160",
+      "source_url": "https://www.hrc.org/who-we-are/contact-us",
+      "field_sources": {
+        "website": "https://www.hrc.org/who-we-are/contact-us",
+        "email": "https://www.hrc.org/who-we-are/contact-us",
+        "phone": "https://www.hrc.org/who-we-are/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.hrc.org/who-we-are/contact-us"
+    },
+    {
+      "external_id": "directory:organization:victoryfund.org",
+      "name": "LGBTQ+ Victory Fund",
+      "website": "https://victoryfund.org/contact/",
+      "email": null,
+      "phone": "202-842-8679",
+      "source_url": "https://victoryfund.org/contact/",
+      "field_sources": {
+        "website": "https://victoryfund.org/contact/",
+        "phone": "https://victoryfund.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://victoryfund.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:boldpac.com",
+      "name": "BOLD Democrats",
+      "website": "https://www.boldpac.com/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.boldpac.com/contact",
+      "field_sources": {
+        "website": "https://www.boldpac.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.boldpac.com/contact"
+    },
+    {
+      "external_id": "directory:organization:ffcoalition.com",
+      "name": "Faith & Freedom Coalition",
+      "website": "https://www.ffcoalition.com/contact/",
+      "email": null,
+      "phone": "770-622-1501",
+      "source_url": "https://www.ffcoalition.com/contact/",
+      "field_sources": {
+        "website": "https://www.ffcoalition.com/contact/",
+        "phone": "https://www.ffcoalition.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.ffcoalition.com/contact/"
+    },
+    {
+      "external_id": "directory:organization:frc.org",
+      "name": "Family Research Council",
+      "website": "https://www.frc.org/directions-to-frc",
+      "email": null,
+      "phone": "202-393-2100",
+      "source_url": "https://www.frc.org/directions-to-frc",
+      "field_sources": {
+        "website": "https://www.frc.org/directions-to-frc",
+        "phone": "https://www.frc.org/directions-to-frc"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.frc.org/directions-to-frc"
+    },
+    {
+      "external_id": "directory:organization:nrlc.org",
+      "name": "National Right to Life",
+      "website": "https://nrlc.org/",
+      "email": "nrlc@nrlc.org",
+      "phone": "202-626-8800",
+      "source_url": "https://nrlc.org/wp-content/uploads/2025/09/pastorspackinstructions.pdf",
+      "field_sources": {
+        "website": "https://nrlc.org/wp-content/uploads/2025/09/pastorspackinstructions.pdf",
+        "email": "https://nrlc.org/wp-content/uploads/2025/09/pastorspackinstructions.pdf",
+        "phone": "https://nrlc.org/wp-content/uploads/2025/09/pastorspackinstructions.pdf"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://nrlc.org/wp-content/uploads/2025/09/pastorspackinstructions.pdf"
+    },
+    {
+      "external_id": "directory:organization:headcount.org",
+      "name": "HeadCount",
+      "website": "https://www.headcount.org/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.headcount.org/contact",
+      "field_sources": {
+        "website": "https://www.headcount.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.headcount.org/contact"
+    },
+    {
+      "external_id": "directory:organization:latinovictory.org",
+      "name": "Latino Victory",
+      "website": "https://latinovictory.org/contact/",
+      "email": null,
+      "phone": "202-594-9728",
+      "source_url": "https://latinovictory.org/contact/",
+      "field_sources": {
+        "website": "https://latinovictory.org/contact/",
+        "phone": "https://latinovictory.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://latinovictory.org/contact/"
     }
   ]
 }
