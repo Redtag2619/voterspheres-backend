@@ -2958,6 +2958,159 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://indiana.gop/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:michigandems.com",
+      "name": "Michigan Democratic Party",
+      "website": "https://michigandems.com/contact/",
+      "email": "partyaffairs@michigandems.com",
+      "phone": "517-371-5410",
+      "source_url": "https://michigandems.com/contact/",
+      "field_sources": {
+        "website": "https://michigandems.com/contact/",
+        "email": "https://michigandems.com/contact/",
+        "phone": "https://michigandems.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://michigandems.com/contact/"
+    },
+    {
+      "external_id": "directory:organization:mi.gop",
+      "name": "Michigan Republican Party",
+      "website": "https://mi.gop/",
+      "email": "admin@mi.gop",
+      "phone": null,
+      "source_url": "https://mi.gop/",
+      "field_sources": {
+        "website": "https://mi.gop/",
+        "email": "https://mi.gop/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://mi.gop/"
+    },
+    {
+      "external_id": "directory:organization:ohiodems.org",
+      "name": "Ohio Democratic Party",
+      "website": "https://ohiodems.org/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://ohiodems.org/",
+      "field_sources": {
+        "website": "https://ohiodems.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://ohiodems.org/"
+    },
+    {
+      "external_id": "directory:organization:ohiogop.org",
+      "name": "Ohio Republican Party",
+      "website": "https://ohiogop.org/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://ohiogop.org/contact-us/",
+      "field_sources": {
+        "website": "https://ohiogop.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://ohiogop.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:wvdemocrats.com",
+      "name": "West Virginia Democratic Party",
+      "website": "https://www.wvdemocrats.com/contact",
+      "email": "info@wvdemocrats.com",
+      "phone": "304-342-8121",
+      "source_url": "https://www.wvdemocrats.com/contact",
+      "field_sources": {
+        "website": "https://www.wvdemocrats.com/contact",
+        "email": "https://www.wvdemocrats.com/contact",
+        "phone": "https://www.wvdemocrats.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.wvdemocrats.com/contact"
+    },
+    {
+      "external_id": "directory:organization:wvgop.org",
+      "name": "West Virginia Republican Party",
+      "website": "https://wvgop.org/about-us/",
+      "email": null,
+      "phone": "304-768-0493",
+      "source_url": "https://wvgop.org/about-us/",
+      "field_sources": {
+        "website": "https://wvgop.org/about-us/",
+        "phone": "https://wvgop.org/about-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://wvgop.org/about-us/"
+    },
+    {
+      "external_id": "directory:organization:mddems.org",
+      "name": "Maryland Democratic Party",
+      "website": "https://mddems.org/",
+      "email": null,
+      "phone": "410-269-8818",
+      "source_url": "https://mddems.org/",
+      "field_sources": {
+        "website": "https://mddems.org/",
+        "phone": "https://mddems.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://mddems.org/"
+    },
+    {
+      "external_id": "directory:organization:mdgop.org",
+      "name": "Maryland Republican Party",
+      "website": "https://mdgop.org/take-action/contact-us/",
+      "email": "info@mdgop.org",
+      "phone": "443-906-3534",
+      "source_url": "https://mdgop.org/take-action/contact-us/",
+      "field_sources": {
+        "website": "https://mdgop.org/take-action/contact-us/",
+        "email": "https://mdgop.org/take-action/contact-us/",
+        "phone": "https://mdgop.org/take-action/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://mdgop.org/take-action/contact-us/"
     }
   ]
 }
