@@ -1137,6 +1137,182 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "discovery_url": "https://campaignsandelections.com/consultant-directory/campaign-partner/"
+    },
+    {
+      "external_id": "directory:web:gpsimpact.com",
+      "name": "GPS Impact",
+      "website": "https://gpsimpact.com/start-a-project/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://gpsimpact.com/start-a-project/",
+      "field_sources": {
+        "website": "https://gpsimpact.com/start-a-project/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business"
+    },
+    {
+      "external_id": "directory:web:skdknick.com",
+      "name": "SKDK",
+      "website": "https://skdknick.com/contact/",
+      "email": null,
+      "phone": "202-464-6900",
+      "checked_on": "2026-12-17",
+      "source_url": "https://skdknick.com/contact/",
+      "field_sources": {
+        "website": "https://skdknick.com/contact/",
+        "phone": "https://skdknick.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business"
+    },
+    {
+      "external_id": "directory:web:redbeaconstrategies.com",
+      "name": "Red Beacon Strategies",
+      "website": "https://www.redbeaconstrategies.com/contact-us/",
+      "email": null,
+      "phone": "407-258-3557",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.redbeaconstrategies.com/contact-us/",
+      "field_sources": {
+        "website": "https://www.redbeaconstrategies.com/contact-us/",
+        "phone": "https://www.redbeaconstrategies.com/contact-us/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business"
+    },
+    {
+      "external_id": "directory:web:ngpvan.com",
+      "name": "NGP VAN",
+      "website": "https://www.ngpvan.com/get-a-demo/",
+      "email": null,
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.ngpvan.com/get-a-demo/",
+      "field_sources": {
+        "website": "https://www.ngpvan.com/get-a-demo/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business"
+    },
+    {
+      "external_id": "directory:web:wiley.law",
+      "name": "Wiley Rein LLP",
+      "website": "https://www.wiley.law/about-contact",
+      "email": null,
+      "phone": "202-719-7000",
+      "checked_on": "2026-12-17",
+      "source_url": "https://www.wiley.law/about-contact",
+      "field_sources": {
+        "website": "https://www.wiley.law/about-contact",
+        "phone": "https://www.wiley.law/about-contact"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business"
+    },
+    {
+      "external_id": "directory:web:acespecial.com",
+      "name": "ACE Specialties",
+      "website": "https://acespecial.com/contact/",
+      "email": "info@acespecial.com",
+      "phone": "337-232-8796",
+      "checked_on": "2026-12-17",
+      "source_url": "https://acespecial.com/contact/",
+      "field_sources": {
+        "website": "https://acespecial.com/contact/",
+        "email": "https://acespecial.com/contact/",
+        "phone": "https://acespecial.com/contact/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business"
+    },
+    {
+      "external_id": "directory:web:pushdigital.com",
+      "name": "Push Digital",
+      "website": "https://pushdigital.com/",
+      "email": null,
+      "phone": "843-225-6528",
+      "checked_on": "2026-12-17",
+      "source_url": "https://pushdigital.com/",
+      "field_sources": {
+        "website": "https://pushdigital.com/",
+        "phone": "https://pushdigital.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business"
+    },
+    {
+      "external_id": "directory:web:imge.com",
+      "name": "IMGE",
+      "website": "https://imge.com/about",
+      "email": null,
+      "phone": "571-483-8001",
+      "checked_on": "2026-12-17",
+      "source_url": "https://imge.com/about",
+      "field_sources": {
+        "website": "https://imge.com/about",
+        "phone": "https://imge.com/about"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business"
+    },
+    {
+      "external_id": "directory:web:grassrootsmediallc.com",
+      "name": "Grassroots Media LLC",
+      "website": "https://grassrootsmediallc.com/",
+      "email": null,
+      "phone": "610-220-7188",
+      "checked_on": "2026-12-17",
+      "source_url": "https://grassrootsmediallc.com/",
+      "field_sources": {
+        "website": "https://grassrootsmediallc.com/",
+        "phone": "https://grassrootsmediallc.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business"
+    },
+    {
+      "external_id": "directory:web:swaydc.com",
+      "name": "SWAY",
+      "website": "https://swaydc.com/",
+      "email": "hello@swaydc.com",
+      "phone": "301-760-7718",
+      "checked_on": "2026-12-17",
+      "source_url": "https://swaydc.com/",
+      "field_sources": {
+        "website": "https://swaydc.com/",
+        "email": "https://swaydc.com/",
+        "phone": "https://swaydc.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business"
+    },
+    {
+      "external_id": "directory:web:eliostrategies.com",
+      "name": "Elio Strategies",
+      "website": "https://eliostrategies.com/",
+      "email": "contact@eliostrategies.com",
+      "phone": null,
+      "checked_on": "2026-12-17",
+      "source_url": "https://eliostrategies.com/",
+      "field_sources": {
+        "website": "https://eliostrategies.com/",
+        "email": "https://eliostrategies.com/"
+      },
+      "contact_status": "published_contact_unverified_delivery",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business"
     }
   ]
 }
