@@ -2031,6 +2031,161 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://tngop.org/"
+    },
+    {
+      "external_id": "directory:organization:arkdems.org",
+      "name": "Democratic Party of Arkansas",
+      "website": "https://www.arkdems.org/",
+      "email": "info@arkdems.org",
+      "phone": "501-374-2361",
+      "source_url": "https://www.arkdems.org/",
+      "field_sources": {
+        "website": "https://www.arkdems.org/",
+        "email": "https://www.arkdems.org/",
+        "phone": "https://www.arkdems.org/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.arkdems.org/"
+    },
+    {
+      "external_id": "directory:organization:arkansasgop.org",
+      "name": "Republican Party of Arkansas",
+      "website": "https://www.arkansasgop.org/contactus.html",
+      "email": null,
+      "phone": "501-372-7301",
+      "source_url": "https://www.arkansasgop.org/contactus.html",
+      "field_sources": {
+        "website": "https://www.arkansasgop.org/contactus.html",
+        "phone": "https://www.arkansasgop.org/contactus.html"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.arkansasgop.org/contactus.html"
+    },
+    {
+      "external_id": "directory:organization:okdemocrats.org",
+      "name": "Oklahoma Democratic Party",
+      "website": "https://www.okdemocrats.org/contact",
+      "email": null,
+      "phone": "405-427-3366",
+      "source_url": "https://www.okdemocrats.org/contact",
+      "field_sources": {
+        "website": "https://www.okdemocrats.org/contact",
+        "phone": "https://www.okdemocrats.org/contact"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.okdemocrats.org/contact"
+    },
+    {
+      "external_id": "directory:organization:okgop.com",
+      "name": "Oklahoma Republican Party",
+      "website": "https://okgop.com/",
+      "email": null,
+      "phone": "405-528-3501",
+      "source_url": "https://okgop.com/",
+      "field_sources": {
+        "website": "https://okgop.com/",
+        "phone": "https://okgop.com/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://okgop.com/"
+    },
+    {
+      "external_id": "directory:organization:kydemocrats.org",
+      "name": "Kentucky Democratic Party",
+      "website": "https://www.kydemocrats.org/contact",
+      "email": "info@kydemocrats.org",
+      "phone": "502-695-4828",
+      "source_url": "https://www.kydemocrats.org/contact",
+      "field_sources": {
+        "website": "https://www.kydemocrats.org/contact",
+        "email": "https://www.kydemocrats.org/contact",
+        "phone": "https://www.kydemocrats.org/contact"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.kydemocrats.org/contact"
+    },
+    {
+      "external_id": "directory:organization:rpk.org",
+      "name": "Republican Party of Kentucky",
+      "website": "https://rpk.org/",
+      "email": null,
+      "phone": "502-875-5130",
+      "source_url": "https://rpk.org/",
+      "field_sources": {
+        "website": "https://rpk.org/",
+        "phone": "https://rpk.org/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://rpk.org/"
+    },
+    {
+      "external_id": "directory:organization:scdp.org",
+      "name": "South Carolina Democratic Party",
+      "website": "https://scdp.org/",
+      "email": "info@scdp.org",
+      "phone": "803-799-7798",
+      "source_url": "https://scdp.org/",
+      "field_sources": {
+        "website": "https://scdp.org/",
+        "email": "https://scdp.org/",
+        "phone": "https://scdp.org/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://scdp.org/"
+    },
+    {
+      "external_id": "directory:organization:sc.gop",
+      "name": "South Carolina Republican Party",
+      "website": "https://sc.gop/",
+      "email": null,
+      "phone": "803-988-8440",
+      "source_url": "https://sc.gop/",
+      "field_sources": {
+        "website": "https://sc.gop/",
+        "phone": "https://sc.gop/"
+      },
+      "checked_on": "2026-12-17",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://sc.gop/"
     }
   ]
 }
