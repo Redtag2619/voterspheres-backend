@@ -4781,6 +4781,156 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://www.nssf.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:brookings.edu",
+      "name": "Brookings Institution",
+      "website": "https://www.brookings.edu/contact-brookings/",
+      "email": null,
+      "phone": "202-797-6000",
+      "source_url": "https://www.brookings.edu/contact-brookings/",
+      "field_sources": {
+        "website": "https://www.brookings.edu/contact-brookings/",
+        "phone": "https://www.brookings.edu/contact-brookings/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.brookings.edu/contact-brookings/"
+    },
+    {
+      "external_id": "directory:organization:heritage.org",
+      "name": "The Heritage Foundation",
+      "website": "https://www.heritage.org/contact",
+      "email": null,
+      "phone": "202-546-4400",
+      "source_url": "https://www.heritage.org/contact",
+      "field_sources": {
+        "website": "https://www.heritage.org/contact",
+        "phone": "https://www.heritage.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.heritage.org/contact"
+    },
+    {
+      "external_id": "directory:organization:hoover.org",
+      "name": "Hoover Institution",
+      "website": "https://www.hoover.org/about/contact-us",
+      "email": null,
+      "phone": "650-723-1754",
+      "source_url": "https://www.hoover.org/about/contact-us",
+      "field_sources": {
+        "website": "https://www.hoover.org/about/contact-us",
+        "phone": "https://www.hoover.org/about/contact-us"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.hoover.org/about/contact-us"
+    },
+    {
+      "external_id": "directory:organization:cato.org",
+      "name": "Cato Institute",
+      "website": "https://www.cato.org/about",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.cato.org/about",
+      "field_sources": {
+        "website": "https://www.cato.org/about"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.cato.org/about"
+    },
+    {
+      "external_id": "directory:organization:americanprogress.org",
+      "name": "Center for American Progress",
+      "website": "https://www.americanprogress.org/contact-us/",
+      "email": null,
+      "phone": "202-682-1611",
+      "source_url": "https://www.americanprogress.org/contact-us/",
+      "field_sources": {
+        "website": "https://www.americanprogress.org/contact-us/",
+        "phone": "https://www.americanprogress.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.americanprogress.org/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:thirdway.org",
+      "name": "Third Way",
+      "website": "https://www.thirdway.org/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.thirdway.org/contact",
+      "field_sources": {
+        "website": "https://www.thirdway.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.thirdway.org/contact"
+    },
+    {
+      "external_id": "directory:organization:bipartisanpolicy.org",
+      "name": "Bipartisan Policy Center",
+      "website": "https://bipartisanpolicy.org/contact/",
+      "email": null,
+      "phone": "202-204-2400",
+      "source_url": "https://bipartisanpolicy.org/contact/",
+      "field_sources": {
+        "website": "https://bipartisanpolicy.org/contact/",
+        "phone": "https://bipartisanpolicy.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://bipartisanpolicy.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:niskanencenter.org",
+      "name": "Niskanen Center",
+      "website": "https://www.niskanencenter.org/contact-us/",
+      "email": "contact@niskanencenter.org",
+      "phone": null,
+      "source_url": "https://www.niskanencenter.org/contact-us/",
+      "field_sources": {
+        "website": "https://www.niskanencenter.org/contact-us/",
+        "email": "https://www.niskanencenter.org/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.niskanencenter.org/contact-us/"
     }
   ]
 }
