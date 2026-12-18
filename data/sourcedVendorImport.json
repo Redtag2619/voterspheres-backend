@@ -2649,6 +2649,161 @@
       "contact_purpose": "public_organization_inquiries",
       "identity_basis": "official_organization_website",
       "identity_source_url": "https://www.sdgop.com/contact/"
+    },
+    {
+      "external_id": "directory:organization:nebraskademocrats.org",
+      "name": "Nebraska Democratic Party",
+      "website": "https://nebraskademocrats.org/contact/",
+      "email": "info@nebraskademocrats.org",
+      "phone": "402-434-2180",
+      "source_url": "https://nebraskademocrats.org/contact/",
+      "field_sources": {
+        "website": "https://nebraskademocrats.org/contact/",
+        "email": "https://nebraskademocrats.org/contact/",
+        "phone": "https://nebraskademocrats.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://nebraskademocrats.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:ne.gop",
+      "name": "Nebraska Republican Party",
+      "website": "https://ne.gop/about-your-party/contact-us/",
+      "email": "admin@ne.gop",
+      "phone": "402-475-2122",
+      "source_url": "https://ne.gop/about-your-party/contact-us/",
+      "field_sources": {
+        "website": "https://ne.gop/about-your-party/contact-us/",
+        "email": "https://ne.gop/about-your-party/contact-us/",
+        "phone": "https://ne.gop/about-your-party/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://ne.gop/about-your-party/contact-us/"
+    },
+    {
+      "external_id": "directory:organization:kansasdems.org",
+      "name": "Kansas Democratic Party",
+      "website": "https://kansasdems.org/contact",
+      "email": null,
+      "phone": "785-234-0425",
+      "source_url": "https://kansasdems.org/contact",
+      "field_sources": {
+        "website": "https://kansasdems.org/contact",
+        "phone": "https://kansasdems.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://kansasdems.org/contact"
+    },
+    {
+      "external_id": "directory:organization:kansas.gop",
+      "name": "Kansas Republican Party",
+      "website": "https://kansas.gop/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://kansas.gop/",
+      "field_sources": {
+        "website": "https://kansas.gop/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://kansas.gop/"
+    },
+    {
+      "external_id": "directory:organization:iowademocrats.org",
+      "name": "Iowa Democratic Party",
+      "website": "https://iowademocrats.org/",
+      "email": "info@iowademocrats.org",
+      "phone": "515-244-7292",
+      "source_url": "https://iowademocrats.org/",
+      "field_sources": {
+        "website": "https://iowademocrats.org/",
+        "email": "https://iowademocrats.org/",
+        "phone": "https://iowademocrats.org/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://iowademocrats.org/"
+    },
+    {
+      "external_id": "directory:organization:iowagop.org",
+      "name": "Republican Party of Iowa",
+      "website": "https://iowagop.org/contact/",
+      "email": "contact@iowagop.org",
+      "phone": "515-282-8105",
+      "source_url": "https://iowagop.org/contact/",
+      "field_sources": {
+        "website": "https://iowagop.org/contact/",
+        "email": "https://iowagop.org/contact/",
+        "phone": "https://iowagop.org/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://iowagop.org/contact/"
+    },
+    {
+      "external_id": "directory:organization:missouridemocrats.org",
+      "name": "Missouri Democratic Party",
+      "website": "https://www.missouridemocrats.org/contact",
+      "email": "info@missouridems.org",
+      "phone": "573-415-3090",
+      "source_url": "https://www.missouridemocrats.org/contact",
+      "field_sources": {
+        "website": "https://www.missouridemocrats.org/contact",
+        "email": "https://www.missouridemocrats.org/contact",
+        "phone": "https://www.missouridemocrats.org/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://www.missouridemocrats.org/contact"
+    },
+    {
+      "external_id": "directory:organization:missouri.gop",
+      "name": "Missouri Republican Party",
+      "website": "https://missouri.gop/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://missouri.gop/contact-us/",
+      "field_sources": {
+        "website": "https://missouri.gop/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "website_identified_organization",
+      "category": "Political organization",
+      "contact_purpose": "public_organization_inquiries",
+      "identity_basis": "official_organization_website",
+      "identity_source_url": "https://missouri.gop/contact-us/"
     }
   ]
 }
