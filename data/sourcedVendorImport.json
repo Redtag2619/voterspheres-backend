@@ -6028,6 +6028,139 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:redcurve.com",
+      "name": "Red Curve Solutions, LLC",
+      "website": "https://www.redcurve.com/contact",
+      "email": null,
+      "phone": "617-303-6800",
+      "source_url": "https://www.redcurve.com/contact",
+      "field_sources": {
+        "website": "https://www.redcurve.com/contact",
+        "phone": "https://www.redcurve.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:hdlfec.com",
+      "name": "Huckaby Davis Lisker",
+      "website": "https://hdlfec.com/contact-us/",
+      "email": "info@hdafec.com",
+      "phone": null,
+      "source_url": "https://hdlfec.com/contact-us/",
+      "field_sources": {
+        "website": "https://hdlfec.com/contact-us/",
+        "email": "https://hdlfec.com/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:capitolcompliance.com",
+      "name": "Capitol Compliance Associates, Inc.",
+      "website": "https://capitolcompliance.com/contact-us/",
+      "email": "info@capcompliance.com",
+      "phone": "202-544-6960",
+      "source_url": "https://capitolcompliance.com/contact-us/",
+      "field_sources": {
+        "website": "https://capitolcompliance.com/contact-us/",
+        "email": "https://capitolcompliance.com/contact-us/",
+        "phone": "https://capitolcompliance.com/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:campaignfinancesolutions.com",
+      "name": "Campaign Finance Solutions",
+      "website": "https://campaignfinancesolutions.com/",
+      "email": "info@campaignfinancesolutions.com",
+      "phone": "202-271-3872",
+      "source_url": "https://campaignfinancesolutions.com/",
+      "field_sources": {
+        "website": "https://campaignfinancesolutions.com/",
+        "email": "https://campaignfinancesolutions.com/",
+        "phone": "https://campaignfinancesolutions.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pdscompliance.com",
+      "name": "PDS Compliance",
+      "website": "https://pdscompliance.com/contact-pds/",
+      "email": "info@pdscompliance.com",
+      "phone": "706-534-7780",
+      "source_url": "https://pdscompliance.com/contact-pds/",
+      "field_sources": {
+        "website": "https://pdscompliance.com/contact-pds/",
+        "email": "https://pdscompliance.com/contact-pds/",
+        "phone": "https://pdscompliance.com/contact-pds/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicalcfos.com",
+      "name": "Political CFOs",
+      "website": "https://www.politicalcfos.com/contact.html",
+      "email": "info@politicalcfos.com",
+      "phone": "703-549-7236",
+      "source_url": "https://www.politicalcfos.com/contact.html",
+      "field_sources": {
+        "website": "https://www.politicalcfos.com/contact.html",
+        "email": "https://www.politicalcfos.com/contact.html",
+        "phone": "https://www.politicalcfos.com/contact.html"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:acuitypolitics.com",
+      "name": "Acuity Politics",
+      "website": "https://www.acuitypolitics.com/",
+      "email": "contact@acuitypolitics.com",
+      "phone": "202-240-7451",
+      "source_url": "https://www.acuitypolitics.com/",
+      "field_sources": {
+        "website": "https://www.acuitypolitics.com/",
+        "email": "https://www.acuitypolitics.com/",
+        "phone": "https://www.acuitypolitics.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:continentalcompliance.com",
+      "name": "Continental Compliance, LLC",
+      "website": "https://www.continentalcompliance.com/",
+      "email": "continentalcompliance@gmail.com",
+      "phone": null,
+      "source_url": "https://www.continentalcompliance.com/",
+      "field_sources": {
+        "website": "https://www.continentalcompliance.com/",
+        "email": "https://www.continentalcompliance.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
