@@ -5900,6 +5900,134 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:trilogyinteractive.com",
+      "name": "Trilogy Interactive",
+      "website": "https://www.trilogyinteractive.com/contact",
+      "email": null,
+      "phone": "510-224-3212",
+      "source_url": "https://www.trilogyinteractive.com/contact",
+      "field_sources": {
+        "website": "https://www.trilogyinteractive.com/contact",
+        "phone": "https://www.trilogyinteractive.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:risingtideinteractive.com",
+      "name": "Rising Tide Interactive",
+      "website": "https://www.risingtideinteractive.com/contact/",
+      "email": null,
+      "phone": "202-888-7783",
+      "source_url": "https://www.risingtideinteractive.com/contact/",
+      "field_sources": {
+        "website": "https://www.risingtideinteractive.com/contact/",
+        "phone": "https://www.risingtideinteractive.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mothershipstrategies.com",
+      "name": "Mothership Strategies",
+      "website": "https://mothershipstrategies.com/contact/",
+      "email": null,
+      "phone": "202-730-0132",
+      "source_url": "https://mothershipstrategies.com/contact/",
+      "field_sources": {
+        "website": "https://mothershipstrategies.com/contact/",
+        "phone": "https://mothershipstrategies.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:blueprintinteractive.com",
+      "name": "Blueprint Interactive",
+      "website": "https://blueprintinteractive.com/contact-us/",
+      "email": "info@blueprintinteractive.com",
+      "phone": "202-681-0215",
+      "source_url": "https://blueprintinteractive.com/contact-us/",
+      "field_sources": {
+        "website": "https://blueprintinteractive.com/contact-us/",
+        "email": "https://blueprintinteractive.com/contact-us/",
+        "phone": "https://blueprintinteractive.com/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:newblueinteractive.com",
+      "name": "New Blue Interactive",
+      "website": "https://www.newblueinteractive.com/contact/",
+      "email": null,
+      "phone": "202-244-1494",
+      "source_url": "https://www.newblueinteractive.com/contact/",
+      "field_sources": {
+        "website": "https://www.newblueinteractive.com/contact/",
+        "phone": "https://www.newblueinteractive.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:convergencemedia.us",
+      "name": "Convergence Media",
+      "website": "https://www.convergencemedia.us/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.convergencemedia.us/contact-us/",
+      "field_sources": {
+        "website": "https://www.convergencemedia.us/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gobigmediainc.com",
+      "name": "Go BIG Media, Inc.",
+      "website": "https://www.gobigmediainc.com/contact",
+      "email": "Info@gobigmediainc.com",
+      "phone": null,
+      "source_url": "https://www.gobigmediainc.com/contact",
+      "field_sources": {
+        "website": "https://www.gobigmediainc.com/contact",
+        "email": "https://www.gobigmediainc.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bpigroup.com",
+      "name": "Bully Pulpit International",
+      "website": "https://bpigroup.com/",
+      "email": "hello@bpigroup.com",
+      "phone": null,
+      "source_url": "https://bpigroup.com/",
+      "field_sources": {
+        "website": "https://bpigroup.com/",
+        "email": "https://bpigroup.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
