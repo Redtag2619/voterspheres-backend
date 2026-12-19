@@ -6161,6 +6161,132 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:victoryenterprises.com",
+      "name": "Victory Enterprises, Inc.",
+      "website": "https://www.victoryenterprises.com/contact/",
+      "email": null,
+      "phone": "563-362-2255",
+      "source_url": "https://www.victoryenterprises.com/contact/",
+      "field_sources": {
+        "website": "https://www.victoryenterprises.com/contact/",
+        "phone": "https://www.victoryenterprises.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:intellz.com",
+      "name": "Intellz",
+      "website": "https://www.intellz.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.intellz.com/",
+      "field_sources": {
+        "website": "https://www.intellz.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:poolhouse.com",
+      "name": "POOLHOUSE",
+      "website": "https://poolhouse.com/contact/",
+      "email": "info@poolhouse.com",
+      "phone": "202-484-0230",
+      "source_url": "https://poolhouse.com/contact/",
+      "field_sources": {
+        "website": "https://poolhouse.com/contact/",
+        "email": "https://poolhouse.com/contact/",
+        "phone": "https://poolhouse.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rmcstrategy.com",
+      "name": "Revolutionizing Microtargeted Campaigns",
+      "website": "https://rmcstrategy.com/contact/",
+      "email": "info@rmcstrategy.com",
+      "phone": "202-770-4433",
+      "source_url": "https://rmcstrategy.com/contact/",
+      "field_sources": {
+        "website": "https://rmcstrategy.com/contact/",
+        "email": "https://rmcstrategy.com/contact/",
+        "phone": "https://rmcstrategy.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:somethingelse.com",
+      "name": "Something Else Strategies",
+      "website": "https://somethingelse.com/contact-us/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://somethingelse.com/contact-us/",
+      "field_sources": {
+        "website": "https://somethingelse.com/contact-us/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:jamestownassociates.com",
+      "name": "Jamestown Associates",
+      "website": "https://www.jamestownassociates.com/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.jamestownassociates.com/contact",
+      "field_sources": {
+        "website": "https://www.jamestownassociates.com/contact"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:coldspark.com",
+      "name": "ColdSpark",
+      "website": "https://coldspark.com/contact/",
+      "email": null,
+      "phone": "412-626-6690",
+      "source_url": "https://coldspark.com/contact/",
+      "field_sources": {
+        "website": "https://coldspark.com/contact/",
+        "phone": "https://coldspark.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:strategicperceptioninc.com",
+      "name": "Strategic Perception Inc.",
+      "website": "https://strategicperceptioninc.com/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://strategicperceptioninc.com/contact/",
+      "field_sources": {
+        "website": "https://strategicperceptioninc.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
