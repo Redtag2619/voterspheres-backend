@@ -8244,6 +8244,130 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mailingcenter.net",
+      "name": "Finishing & Mailing Center",
+      "website": "https://mailingcenter.net/political-mail/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://mailingcenter.net/political-mail/",
+      "field_sources": {
+        "website": "https://mailingcenter.net/political-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:1-vision.com",
+      "name": "1Vision",
+      "website": "https://www.1-vision.com/direct-mail/political-election",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.1-vision.com/direct-mail/political-election",
+      "field_sources": {
+        "website": "https://www.1-vision.com/direct-mail/political-election"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:monacogroup.com",
+      "name": "The Monaco Group",
+      "website": "https://www.monacogroup.com/political",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.monacogroup.com/political",
+      "field_sources": {
+        "website": "https://www.monacogroup.com/political"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rightmailtx.com",
+      "name": "RightMail",
+      "website": "https://rightmailtx.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://rightmailtx.com/",
+      "field_sources": {
+        "website": "https://rightmailtx.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:victoryohio.com",
+      "name": "Victory Ohio",
+      "website": "https://www.victoryohio.com/direct-mail.html",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.victoryohio.com/direct-mail.html",
+      "field_sources": {
+        "website": "https://www.victoryohio.com/direct-mail.html"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:political-mailing.com",
+      "name": "Dimaco",
+      "website": "https://political-mailing.com/about",
+      "email": "csr@directmailcompany.com",
+      "phone": "972-242-2427",
+      "source_url": "https://political-mailing.com/about",
+      "field_sources": {
+        "website": "https://political-mailing.com/about",
+        "phone": "https://political-mailing.com/about",
+        "email": "https://political-mailing.com/about"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:johnstoncampaigns.org",
+      "name": "Johnston Campaigns",
+      "website": "https://www.johnstoncampaigns.org/",
+      "email": null,
+      "phone": "713-398-7670",
+      "source_url": "https://www.johnstoncampaigns.org/",
+      "field_sources": {
+        "website": "https://www.johnstoncampaigns.org/",
+        "phone": "https://www.johnstoncampaigns.org/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:alreadyprinting.com",
+      "name": "AlreadyPrinting",
+      "website": "https://alreadyprinting.com/",
+      "email": null,
+      "phone": "844-954-0522",
+      "source_url": "https://alreadyprinting.com/",
+      "field_sources": {
+        "website": "https://alreadyprinting.com/",
+        "phone": "https://alreadyprinting.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
