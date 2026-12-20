@@ -6536,6 +6536,133 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:campaigndeputy.com",
+      "name": "Campaign Deputy",
+      "website": "https://www.campaigndeputy.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.campaigndeputy.com/",
+      "field_sources": {
+        "website": "https://www.campaigndeputy.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:campaignnucleus.com",
+      "name": "Campaign Nucleus",
+      "website": "https://www.campaignnucleus.com/contact",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.campaignnucleus.com/contact",
+      "field_sources": {
+        "website": "https://www.campaignnucleus.com/contact"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:onlinecandidate.com",
+      "name": "Online Candidate",
+      "website": "https://www.onlinecandidate.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.onlinecandidate.com/",
+      "field_sources": {
+        "website": "https://www.onlinecandidate.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:trailblz.com",
+      "name": "Trail Blazer Campaign Services Inc.",
+      "website": "https://www.trailblz.com/contact/",
+      "email": "sales@trailblz.com",
+      "phone": "800-446-1375",
+      "source_url": "https://www.trailblz.com/contact/",
+      "field_sources": {
+        "website": "https://www.trailblz.com/contact/",
+        "email": "https://www.trailblz.com/contact/",
+        "phone": "https://www.trailblz.com/contact/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:electafile.com",
+      "name": "ElectaFile",
+      "website": "https://www.electafile.com/",
+      "email": null,
+      "phone": "919-559-6987",
+      "source_url": "https://www.electafile.com/",
+      "field_sources": {
+        "website": "https://www.electafile.com/",
+        "phone": "https://www.electafile.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicalbank.com",
+      "name": "PoliticalBank",
+      "website": "https://www.politicalbank.com/",
+      "email": null,
+      "phone": "317-620-1484",
+      "source_url": "https://www.politicalbank.com/",
+      "field_sources": {
+        "website": "https://www.politicalbank.com/",
+        "phone": "https://www.politicalbank.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:campaignsandelections.com",
+      "name": "Campaigns & Elections",
+      "website": "https://campaignsandelections.com/contact/",
+      "email": "info@campaignsandelections.com",
+      "phone": "202-644-9008",
+      "source_url": "https://campaignsandelections.com/contact/",
+      "field_sources": {
+        "website": "https://campaignsandelections.com/contact/",
+        "email": "https://campaignsandelections.com/contact/",
+        "phone": "https://campaignsandelections.com/contact/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicalresources.com",
+      "name": "Political Resources",
+      "website": "https://www.politicalresources.com/contact-us",
+      "email": null,
+      "phone": "800-423-2677",
+      "source_url": "https://www.politicalresources.com/contact-us",
+      "field_sources": {
+        "website": "https://www.politicalresources.com/contact-us",
+        "phone": "https://www.politicalresources.com/contact-us"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
