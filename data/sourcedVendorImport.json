@@ -6287,6 +6287,130 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sbdigital.com",
+      "name": "SBDigital",
+      "website": "https://sbdigital.com/",
+      "email": null,
+      "phone": "202-470-1488",
+      "source_url": "https://sbdigital.com/",
+      "field_sources": {
+        "website": "https://sbdigital.com/",
+        "phone": "https://sbdigital.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:upliftcampaigns.com",
+      "name": "Uplift Campaigns",
+      "website": "https://www.upliftcampaigns.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.upliftcampaigns.com/",
+      "field_sources": {
+        "website": "https://www.upliftcampaigns.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:breaksomething.net",
+      "name": "Break Something",
+      "website": "https://breaksomething.net/",
+      "email": "info@breaksomething.net",
+      "phone": null,
+      "source_url": "https://breaksomething.net/",
+      "field_sources": {
+        "website": "https://breaksomething.net/",
+        "email": "https://breaksomething.net/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:assembletheagency.com",
+      "name": "Assemble",
+      "website": "https://assembletheagency.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://assembletheagency.com/",
+      "field_sources": {
+        "website": "https://assembletheagency.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:liftoffcampaigns.com",
+      "name": "Liftoff Campaigns",
+      "website": "https://liftoffcampaigns.com/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://liftoffcampaigns.com/contact/",
+      "field_sources": {
+        "website": "https://liftoffcampaigns.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:aisle518.com",
+      "name": "Aisle 518 Strategies",
+      "website": "https://aisle518.com/",
+      "email": "info@aisle518.com",
+      "phone": null,
+      "source_url": "https://aisle518.com/",
+      "field_sources": {
+        "website": "https://aisle518.com/",
+        "email": "https://aisle518.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:fireflypartners.com",
+      "name": "Firefly Partners",
+      "website": "https://fireflypartners.com/",
+      "email": "hello@fireflypartners.com",
+      "phone": null,
+      "source_url": "https://fireflypartners.com/",
+      "field_sources": {
+        "website": "https://fireflypartners.com/",
+        "email": "https://fireflypartners.com/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mrss.com",
+      "name": "M+R",
+      "website": "https://www.mrss.com/contact/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.mrss.com/contact/",
+      "field_sources": {
+        "website": "https://www.mrss.com/contact/"
+      },
+      "checked_on": "2026-12-18",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
