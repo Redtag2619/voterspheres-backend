@@ -6795,6 +6795,140 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pelhughes.com",
+      "name": "Pel Hughes",
+      "website": "https://pelhughes.com/political/",
+      "email": "info@pelhughes.com",
+      "phone": "504-486-8646",
+      "source_url": "https://pelhughes.com/political/",
+      "field_sources": {
+        "website": "https://pelhughes.com/political/",
+        "phone": "https://pelhughes.com/political/",
+        "email": "https://pelhughes.com/political/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:themailhaus.com",
+      "name": "The Mail Haus",
+      "website": "https://themailhaus.com/political-mailers/",
+      "email": "info@themailhaus.com",
+      "phone": "920-338-9198",
+      "source_url": "https://themailhaus.com/political-mailers/",
+      "field_sources": {
+        "website": "https://themailhaus.com/political-mailers/",
+        "phone": "https://themailhaus.com/political-mailers/",
+        "email": "https://themailhaus.com/political-mailers/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:protopac.com",
+      "name": "Protopac",
+      "website": "https://www.protopac.com/mailings",
+      "email": "protopacink@protopac.com",
+      "phone": "860-274-6796",
+      "source_url": "https://www.protopac.com/mailings",
+      "field_sources": {
+        "website": "https://www.protopac.com/mailings",
+        "phone": "https://www.protopac.com/mailings",
+        "email": "https://www.protopac.com/mailings"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:trademediapartners.com",
+      "name": "Trade Media Partners, LLC",
+      "website": "https://www.trademediapartners.com/contact",
+      "email": "info@trademediapartners.com",
+      "phone": "718-624-2800",
+      "source_url": "https://www.trademediapartners.com/contact",
+      "field_sources": {
+        "website": "https://www.trademediapartners.com/contact",
+        "phone": "https://www.trademediapartners.com/contact",
+        "email": "https://www.trademediapartners.com/contact"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:superprinters.com",
+      "name": "Super Printers",
+      "website": "https://superprinters.com/political-campaign-mail/",
+      "email": "sales@superprinters.com",
+      "phone": "949-863-1100",
+      "source_url": "https://superprinters.com/political-campaign-mail/",
+      "field_sources": {
+        "website": "https://superprinters.com/political-campaign-mail/",
+        "phone": "https://superprinters.com/political-campaign-mail/",
+        "email": "https://superprinters.com/political-campaign-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mittera.com",
+      "name": "MITTERA",
+      "website": "https://mittera.com/political-mail-unions/",
+      "email": "info@mittera.com",
+      "phone": "515-343-5359",
+      "source_url": "https://mittera.com/political-mail-unions/",
+      "field_sources": {
+        "website": "https://mittera.com/political-mail-unions/",
+        "phone": "https://mittera.com/political-mail-unions/",
+        "email": "https://mittera.com/political-mail-unions/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:lawtonconnect.com",
+      "name": "Lawton Connect",
+      "website": "https://www.lawtonconnect.com/industries/political-printing",
+      "email": null,
+      "phone": "407-260-0400",
+      "source_url": "https://www.lawtonconnect.com/industries/political-printing",
+      "field_sources": {
+        "website": "https://www.lawtonconnect.com/industries/political-printing",
+        "phone": "https://www.lawtonconnect.com/industries/political-printing"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:universalmailworks.com",
+      "name": "Universal Mailworks",
+      "website": "https://www.universalmailworks.com/services/political-direct-mail",
+      "email": null,
+      "phone": "562-261-9100",
+      "source_url": "https://www.universalmailworks.com/services/political-direct-mail",
+      "field_sources": {
+        "website": "https://www.universalmailworks.com/services/political-direct-mail",
+        "phone": "https://www.universalmailworks.com/services/political-direct-mail"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
