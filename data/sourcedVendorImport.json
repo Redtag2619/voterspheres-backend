@@ -7853,6 +7853,138 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:targetprintmail.com",
+      "name": "Target Print & Mail",
+      "website": "https://www.targetprintmail.com/products-services/campaign-direct-mail/",
+      "email": "hello@targetprintmail.com",
+      "phone": "850-671-6600",
+      "source_url": "https://www.targetprintmail.com/products-services/campaign-direct-mail/",
+      "field_sources": {
+        "website": "https://www.targetprintmail.com/products-services/campaign-direct-mail/",
+        "phone": "https://www.targetprintmail.com/products-services/campaign-direct-mail/",
+        "email": "https://www.targetprintmail.com/products-services/campaign-direct-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:clashgraphics.com",
+      "name": "Clash Graphics",
+      "website": "https://www.clashgraphics.com/direct-mailers-/",
+      "email": "info@clashgraphics.com",
+      "phone": "678-235-3464",
+      "source_url": "https://www.clashgraphics.com/direct-mailers-/",
+      "field_sources": {
+        "website": "https://www.clashgraphics.com/direct-mailers-/",
+        "phone": "https://www.clashgraphics.com/direct-mailers-/",
+        "email": "https://www.clashgraphics.com/direct-mailers-/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:theinsurgentgroup.com",
+      "name": "The Insurgent Group",
+      "website": "https://theinsurgentgroup.com/direct-voter-services",
+      "email": "info@theinsurgentgroup.com",
+      "phone": "832-855-8309",
+      "source_url": "https://theinsurgentgroup.com/direct-voter-services",
+      "field_sources": {
+        "website": "https://theinsurgentgroup.com/direct-voter-services",
+        "phone": "https://theinsurgentgroup.com/direct-voter-services",
+        "email": "https://theinsurgentgroup.com/direct-voter-services"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:targetleads.com",
+      "name": "TargetLeads",
+      "website": "https://www.targetleads.com/political-mailings/",
+      "email": "info@targetleads.com",
+      "phone": "800-723-5254",
+      "source_url": "https://www.targetleads.com/political-mailings/",
+      "field_sources": {
+        "website": "https://www.targetleads.com/political-mailings/",
+        "phone": "https://www.targetleads.com/political-mailings/",
+        "email": "https://www.targetleads.com/political-mailings/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:excaliburdirect.com",
+      "name": "Excalibur Direct Marketing",
+      "website": "https://excaliburdirect.com/political-mail/",
+      "email": null,
+      "phone": "336-744-5000",
+      "source_url": "https://excaliburdirect.com/political-mail/",
+      "field_sources": {
+        "website": "https://excaliburdirect.com/political-mail/",
+        "phone": "https://excaliburdirect.com/political-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:orionpress.net",
+      "name": "Orion Press",
+      "website": "https://www.orionpress.net/political-direct-mail-campaign",
+      "email": null,
+      "phone": "888-979-6245",
+      "source_url": "https://www.orionpress.net/political-direct-mail-campaign",
+      "field_sources": {
+        "website": "https://www.orionpress.net/political-direct-mail-campaign",
+        "phone": "https://www.orionpress.net/political-direct-mail-campaign"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:commerceprinting.com",
+      "name": "Commerce Printing Services",
+      "website": "https://www.commerceprinting.com/services/political-printing/",
+      "email": null,
+      "phone": "916-442-8100",
+      "source_url": "https://www.commerceprinting.com/services/political-printing/",
+      "field_sources": {
+        "website": "https://www.commerceprinting.com/services/political-printing/",
+        "phone": "https://www.commerceprinting.com/services/political-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pointblankpolitical.com",
+      "name": "Point Blank Political",
+      "website": "https://pointblankpolitical.com/services/printing/direct-mail/",
+      "email": "hello@pointblankpolitical.com",
+      "phone": null,
+      "source_url": "https://pointblankpolitical.com/services/printing/direct-mail/",
+      "field_sources": {
+        "website": "https://pointblankpolitical.com/services/printing/direct-mail/",
+        "email": "https://pointblankpolitical.com/services/printing/direct-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
