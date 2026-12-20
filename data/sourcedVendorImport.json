@@ -7722,6 +7722,137 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mailingsunlimited.com",
+      "name": "Mailings Unlimited",
+      "website": "https://www.mailingsunlimited.com/industries/political-campaigns/",
+      "email": null,
+      "phone": "800-773-7417",
+      "source_url": "https://www.mailingsunlimited.com/industries/political-campaigns/",
+      "field_sources": {
+        "website": "https://www.mailingsunlimited.com/industries/political-campaigns/",
+        "phone": "https://www.mailingsunlimited.com/industries/political-campaigns/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mccarthyandking.com",
+      "name": "McCarthy & King Marketing, Inc.",
+      "website": "https://www.mccarthyandking.com/15335-2/",
+      "email": null,
+      "phone": "508-473-8643",
+      "source_url": "https://www.mccarthyandking.com/15335-2/",
+      "field_sources": {
+        "website": "https://www.mccarthyandking.com/15335-2/",
+        "phone": "https://www.mccarthyandking.com/15335-2/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:alinkprinting.com",
+      "name": "A-Link Printing & Marketing",
+      "website": "https://www.alinkprinting.com/feature/political-campaign-printing-and-direct-mail-in-pittsburgh/",
+      "email": "orders@alinkprinting.com",
+      "phone": "412-220-0290",
+      "source_url": "https://www.alinkprinting.com/feature/political-campaign-printing-and-direct-mail-in-pittsburgh/",
+      "field_sources": {
+        "website": "https://www.alinkprinting.com/feature/political-campaign-printing-and-direct-mail-in-pittsburgh/",
+        "phone": "https://www.alinkprinting.com/feature/political-campaign-printing-and-direct-mail-in-pittsburgh/",
+        "email": "https://www.alinkprinting.com/feature/political-campaign-printing-and-direct-mail-in-pittsburgh/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printtech.com",
+      "name": "Print Tech",
+      "website": "https://printtech.com/support/place-political-mail-order/",
+      "email": null,
+      "phone": "412-963-1500",
+      "source_url": "https://printtech.com/support/place-political-mail-order/",
+      "field_sources": {
+        "website": "https://printtech.com/support/place-political-mail-order/",
+        "phone": "https://printtech.com/support/place-political-mail-order/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printplace.com",
+      "name": "PrintPlace",
+      "website": "https://www.printplace.com/industries/political/",
+      "email": null,
+      "phone": "877-405-3949",
+      "source_url": "https://www.printplace.com/industries/political/",
+      "field_sources": {
+        "website": "https://www.printplace.com/industries/political/",
+        "phone": "https://www.printplace.com/industries/political/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:eaglemailing.com",
+      "name": "Eagle Mailing Service",
+      "website": "https://www.eaglemailing.com/",
+      "email": "estimates@eaglemailing.com",
+      "phone": "800-752-4081",
+      "source_url": "https://www.eaglemailing.com/",
+      "field_sources": {
+        "website": "https://www.eaglemailing.com/",
+        "phone": "https://www.eaglemailing.com/",
+        "email": "https://www.eaglemailing.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bacchuspress.com",
+      "name": "Bacchus Press",
+      "website": "https://bacchuspress.com/unions/",
+      "email": "print@bacchuspress.com",
+      "phone": "510-420-5800",
+      "source_url": "https://bacchuspress.com/unions/",
+      "field_sources": {
+        "website": "https://bacchuspress.com/unions/",
+        "phone": "https://bacchuspress.com/unions/",
+        "email": "https://bacchuspress.com/unions/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:plumdirectmarketing.com",
+      "name": "Plum Direct Marketing",
+      "website": "https://www.plumdirectmarketing.com/lp/political-direct-mail/",
+      "email": null,
+      "phone": "800-992-9663",
+      "source_url": "https://www.plumdirectmarketing.com/lp/political-direct-mail/",
+      "field_sources": {
+        "website": "https://www.plumdirectmarketing.com/lp/political-direct-mail/",
+        "phone": "https://www.plumdirectmarketing.com/lp/political-direct-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
