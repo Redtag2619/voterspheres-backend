@@ -7456,6 +7456,140 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rapidcolor.com",
+      "name": "Rapid Color",
+      "website": "https://rapidcolor.com/austin-political-postcard-printing/",
+      "email": "info@rapidcolor.com",
+      "phone": "702-792-6055",
+      "source_url": "https://rapidcolor.com/austin-political-postcard-printing/",
+      "field_sources": {
+        "website": "https://rapidcolor.com/austin-political-postcard-printing/",
+        "phone": "https://rapidcolor.com/austin-political-postcard-printing/",
+        "email": "https://rapidcolor.com/austin-political-postcard-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:teamgic.com",
+      "name": "Graphic Image Corporation",
+      "website": "https://teamgic.com/service-offered/",
+      "email": null,
+      "phone": "312-829-7800",
+      "source_url": "https://teamgic.com/service-offered/",
+      "field_sources": {
+        "website": "https://teamgic.com/service-offered/",
+        "phone": "https://teamgic.com/service-offered/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:zippityprint.com",
+      "name": "ZippityPrint.com",
+      "website": "https://zippityprint.com/page/service-areas",
+      "email": "info@zippityprint.com",
+      "phone": "800-570-1947",
+      "source_url": "https://zippityprint.com/page/service-areas",
+      "field_sources": {
+        "website": "https://zippityprint.com/page/service-areas",
+        "phone": "https://zippityprint.com/page/service-areas",
+        "email": "https://zippityprint.com/page/service-areas"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:creativeforms.com",
+      "name": "Creative Print Group",
+      "website": "https://www.creativeforms.com/political-marketing",
+      "email": null,
+      "phone": "410-242-8300",
+      "source_url": "https://www.creativeforms.com/political-marketing",
+      "field_sources": {
+        "website": "https://www.creativeforms.com/political-marketing",
+        "phone": "https://www.creativeforms.com/political-marketing"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:kesslercreative.com",
+      "name": "Kessler Creative",
+      "website": "https://kesslercreative.com/political-campaigns/political-campaign/",
+      "email": "info@kesslercreative.com",
+      "phone": "888-416-4098",
+      "source_url": "https://kesslercreative.com/political-campaigns/political-campaign/",
+      "field_sources": {
+        "website": "https://kesslercreative.com/political-campaigns/political-campaign/",
+        "phone": "https://kesslercreative.com/political-campaigns/political-campaign/",
+        "email": "https://kesslercreative.com/political-campaigns/political-campaign/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dxp1.com",
+      "name": "Digital XPress",
+      "website": "https://www.dxp1.com/feeds/service/campaign-mailers",
+      "email": "info@dxp1.com",
+      "phone": "518-438-7817",
+      "source_url": "https://www.dxp1.com/feeds/service/campaign-mailers",
+      "field_sources": {
+        "website": "https://www.dxp1.com/feeds/service/campaign-mailers",
+        "phone": "https://www.dxp1.com/feeds/service/campaign-mailers",
+        "email": "https://www.dxp1.com/feeds/service/campaign-mailers"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:repromagic.com",
+      "name": "ReproMagic",
+      "website": "https://repromagic.com/direct-mail/",
+      "email": "orders@repromagic.com",
+      "phone": "858-277-2488",
+      "source_url": "https://repromagic.com/direct-mail/",
+      "field_sources": {
+        "website": "https://repromagic.com/direct-mail/",
+        "phone": "https://repromagic.com/direct-mail/",
+        "email": "https://repromagic.com/direct-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:jsprintgroup.com",
+      "name": "JS Print Group",
+      "website": "https://www.jsprintgroup.com/what-we-do",
+      "email": "info@jsprintgroup.com",
+      "phone": "218-464-5576",
+      "source_url": "https://www.jsprintgroup.com/what-we-do",
+      "field_sources": {
+        "website": "https://www.jsprintgroup.com/what-we-do",
+        "phone": "https://www.jsprintgroup.com/what-we-do",
+        "email": "https://www.jsprintgroup.com/what-we-do"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
