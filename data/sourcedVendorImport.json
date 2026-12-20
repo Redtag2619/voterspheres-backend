@@ -6929,6 +6929,139 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:flyerstudios.com",
+      "name": "Flyer Studios Inc.",
+      "website": "https://www.flyerstudios.com/political-campaign-printing/products/",
+      "email": "info@flyerstudios.com",
+      "phone": "855-333-5937",
+      "source_url": "https://www.flyerstudios.com/political-campaign-printing/products/",
+      "field_sources": {
+        "website": "https://www.flyerstudios.com/political-campaign-printing/products/",
+        "phone": "https://www.flyerstudios.com/political-campaign-printing/products/",
+        "email": "https://www.flyerstudios.com/political-campaign-printing/products/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:foxpress.com",
+      "name": "Fox Press",
+      "website": "https://foxpress.com/political-printing/",
+      "email": "info@foxpress.com",
+      "phone": "800-604-3063",
+      "source_url": "https://foxpress.com/political-printing/",
+      "field_sources": {
+        "website": "https://foxpress.com/political-printing/",
+        "phone": "https://foxpress.com/political-printing/",
+        "email": "https://foxpress.com/political-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:directmaileasy.com",
+      "name": "Direct Mail Easy",
+      "website": "https://www.directmaileasy.com/feeds/service/campaign-mailer",
+      "email": "info@directmaileasy.com",
+      "phone": null,
+      "source_url": "https://www.directmaileasy.com/feeds/service/campaign-mailer",
+      "field_sources": {
+        "website": "https://www.directmaileasy.com/feeds/service/campaign-mailer",
+        "email": "https://www.directmaileasy.com/feeds/service/campaign-mailer"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:disdirect.com",
+      "name": "DIS Direct",
+      "website": "https://disdirect.com/services/political-direct-mail",
+      "email": "info@disdirect.com",
+      "phone": "866-935-1590",
+      "source_url": "https://disdirect.com/services/political-direct-mail",
+      "field_sources": {
+        "website": "https://disdirect.com/services/political-direct-mail",
+        "phone": "https://disdirect.com/services/political-direct-mail",
+        "email": "https://disdirect.com/services/political-direct-mail"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:artprintingco.com",
+      "name": "Art Printing Company of Lancaster",
+      "website": "https://www.artprintingco.com/political-printing.html",
+      "email": "info@artprintingco.com",
+      "phone": "717-397-6029",
+      "source_url": "https://www.artprintingco.com/political-printing.html",
+      "field_sources": {
+        "website": "https://www.artprintingco.com/political-printing.html",
+        "phone": "https://www.artprintingco.com/political-printing.html",
+        "email": "https://www.artprintingco.com/political-printing.html"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bressers.com",
+      "name": "Bresser's Marketing Solutions",
+      "website": "https://www.bressers.com/Campaign_Mail_-_Messaging_for_PACs_Candidates_Causes",
+      "email": "information@bressers.com",
+      "phone": "800-995-0570",
+      "source_url": "https://www.bressers.com/Campaign_Mail_-_Messaging_for_PACs_Candidates_Causes",
+      "field_sources": {
+        "website": "https://www.bressers.com/Campaign_Mail_-_Messaging_for_PACs_Candidates_Causes",
+        "phone": "https://www.bressers.com/Campaign_Mail_-_Messaging_for_PACs_Candidates_Causes",
+        "email": "https://www.bressers.com/Campaign_Mail_-_Messaging_for_PACs_Candidates_Causes"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mailprosusa.com",
+      "name": "MailProsUSA",
+      "website": "https://mailprosusa.com/political/",
+      "email": null,
+      "phone": "949-380-9500",
+      "source_url": "https://mailprosusa.com/political/",
+      "field_sources": {
+        "website": "https://mailprosusa.com/political/",
+        "phone": "https://mailprosusa.com/political/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printpolitical.net",
+      "name": "Print Political",
+      "website": "https://printpolitical.net/printing-services.html",
+      "email": null,
+      "phone": "850-509-1964",
+      "source_url": "https://printpolitical.net/printing-services.html",
+      "field_sources": {
+        "website": "https://printpolitical.net/printing-services.html",
+        "phone": "https://printpolitical.net/printing-services.html"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
