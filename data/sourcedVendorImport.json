@@ -9160,6 +9160,139 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:donmickey.com",
+      "name": "Don Mickey Designs, Inc.",
+      "website": "https://www.donmickey.com/union-printing/",
+      "email": null,
+      "phone": "505-256-7031",
+      "source_url": "https://www.donmickey.com/union-printing/",
+      "field_sources": {
+        "website": "https://www.donmickey.com/union-printing/",
+        "phone": "https://www.donmickey.com/union-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:wasatchprints.com",
+      "name": "Wasatch Prints",
+      "website": "https://www.wasatchprints.com/services/paper-prints/political-campaign-materials",
+      "email": "sales@wasatchprints.com",
+      "phone": "801-719-7453",
+      "source_url": "https://www.wasatchprints.com/services/paper-prints/political-campaign-materials",
+      "field_sources": {
+        "website": "https://www.wasatchprints.com/services/paper-prints/political-campaign-materials",
+        "phone": "https://www.wasatchprints.com/services/paper-prints/political-campaign-materials",
+        "email": "https://www.wasatchprints.com/services/paper-prints/political-campaign-materials"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:primoprint.com",
+      "name": "Primoprint",
+      "website": "https://primoprint.com/blog/product-category-overview-content/political-campaign-printing/",
+      "email": "info@primoprint.com",
+      "phone": "888-822-5815",
+      "source_url": "https://primoprint.com/blog/product-category-overview-content/political-campaign-printing/",
+      "field_sources": {
+        "website": "https://primoprint.com/blog/product-category-overview-content/political-campaign-printing/",
+        "phone": "https://primoprint.com/blog/product-category-overview-content/political-campaign-printing/",
+        "email": "https://primoprint.com/blog/product-category-overview-content/political-campaign-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:just33llc.com",
+      "name": "Just 33 LLC",
+      "website": "https://just33llc.com/printing/political-printing-essentials/",
+      "email": "sales@just33llc.com",
+      "phone": "833-717-7468",
+      "source_url": "https://just33llc.com/printing/political-printing-essentials/",
+      "field_sources": {
+        "website": "https://just33llc.com/printing/political-printing-essentials/",
+        "phone": "https://just33llc.com/printing/political-printing-essentials/",
+        "email": "https://just33llc.com/printing/political-printing-essentials/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:serviceprintingco.com",
+      "name": "Service Printing",
+      "website": "https://serviceprintingco.com/",
+      "email": "sales@serviceprintingco.com",
+      "phone": "334-269-0058",
+      "source_url": "https://serviceprintingco.com/",
+      "field_sources": {
+        "website": "https://serviceprintingco.com/",
+        "phone": "https://serviceprintingco.com/",
+        "email": "https://serviceprintingco.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:connollyprinting.com",
+      "name": "Connolly Printing LLC",
+      "website": "https://connollyprinting.com/mailings/mailing-packages/fund-raising",
+      "email": null,
+      "phone": "800-406-7206",
+      "source_url": "https://connollyprinting.com/mailings/mailing-packages/fund-raising",
+      "field_sources": {
+        "website": "https://connollyprinting.com/mailings/mailing-packages/fund-raising",
+        "phone": "https://connollyprinting.com/mailings/mailing-packages/fund-raising"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mcclaffertyprinting.com",
+      "name": "McClafferty Printing",
+      "website": "https://mcclaffertyprinting.com/services/",
+      "email": null,
+      "phone": "302-652-8112",
+      "source_url": "https://mcclaffertyprinting.com/services/",
+      "field_sources": {
+        "website": "https://mcclaffertyprinting.com/services/",
+        "phone": "https://mcclaffertyprinting.com/services/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:crst.net",
+      "name": "Cornerstone Services, Inc.",
+      "website": "https://crst.net/services/union-printing",
+      "email": "info@crst.net",
+      "phone": "845-255-5722",
+      "source_url": "https://crst.net/services/union-printing",
+      "field_sources": {
+        "website": "https://crst.net/services/union-printing",
+        "phone": "https://crst.net/services/union-printing",
+        "email": "https://crst.net/services/union-printing"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
