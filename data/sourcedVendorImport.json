@@ -6411,6 +6411,131 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:catalist.us",
+      "name": "Catalist, LLC",
+      "website": "https://catalist.us/",
+      "email": null,
+      "phone": "202-962-7200",
+      "source_url": "https://catalist.us/",
+      "field_sources": {
+        "website": "https://catalist.us/",
+        "phone": "https://catalist.us/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:haystaqdna.com",
+      "name": "Haystaq",
+      "website": "https://haystaqdna.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://haystaqdna.com/",
+      "field_sources": {
+        "website": "https://haystaqdna.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:baskdigital.com",
+      "name": "BASK Digital Media",
+      "website": "https://baskdigital.com/",
+      "email": null,
+      "phone": "619-501-4619",
+      "source_url": "https://baskdigital.com/",
+      "field_sources": {
+        "website": "https://baskdigital.com/",
+        "phone": "https://baskdigital.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:campaignnow.com",
+      "name": "Campaign Now",
+      "website": "https://www.campaignnow.com/",
+      "email": null,
+      "phone": "512-582-3421",
+      "source_url": "https://www.campaignnow.com/",
+      "field_sources": {
+        "website": "https://www.campaignnow.com/",
+        "phone": "https://www.campaignnow.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:nationbuilder.com",
+      "name": "NationBuilder",
+      "website": "https://nationbuilder.com/",
+      "email": null,
+      "phone": "213-992-4809",
+      "source_url": "https://nationbuilder.com/",
+      "field_sources": {
+        "website": "https://nationbuilder.com/",
+        "phone": "https://nationbuilder.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicalmedia.com",
+      "name": "Political Media, Inc.",
+      "website": "https://politicalmedia.com/",
+      "email": null,
+      "phone": "202-558-6640",
+      "source_url": "https://politicalmedia.com/",
+      "field_sources": {
+        "website": "https://politicalmedia.com/",
+        "phone": "https://politicalmedia.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:votergravity.com",
+      "name": "Voter Gravity",
+      "website": "https://votergravity.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://votergravity.com/",
+      "field_sources": {
+        "website": "https://votergravity.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ecanvasser.com",
+      "name": "Ecanvasser",
+      "website": "https://www.ecanvasser.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.ecanvasser.com/",
+      "field_sources": {
+        "website": "https://www.ecanvasser.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
