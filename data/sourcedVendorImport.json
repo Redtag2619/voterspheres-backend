@@ -8898,6 +8898,139 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:graceprinting.com",
+      "name": "Grace Printing",
+      "website": "https://graceprinting.com/speciality/",
+      "email": null,
+      "phone": "847-423-2100",
+      "source_url": "https://graceprinting.com/speciality/",
+      "field_sources": {
+        "website": "https://graceprinting.com/speciality/",
+        "phone": "https://graceprinting.com/speciality/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:economyprinting.us",
+      "name": "Economy Printing, Inc.",
+      "website": "https://economyprinting.us/",
+      "email": "economyprintingva@icloud.com",
+      "phone": "757-485-4445",
+      "source_url": "https://economyprinting.us/",
+      "field_sources": {
+        "website": "https://economyprinting.us/",
+        "phone": "https://economyprinting.us/",
+        "email": "https://economyprinting.us/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rrd.com",
+      "name": "Mount Vernon Printing Company",
+      "website": "https://www.rrd.com/locations/mount-vernon-printing",
+      "email": null,
+      "phone": "301-389-7004",
+      "source_url": "https://www.rrd.com/locations/mount-vernon-printing",
+      "field_sources": {
+        "website": "https://www.rrd.com/locations/mount-vernon-printing",
+        "phone": "https://www.rrd.com/locations/mount-vernon-printing"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:conquestgraphics.com",
+      "name": "Conquest Graphics",
+      "website": "https://www.conquestgraphics.com/industries/political",
+      "email": "sales@conquestgraphics.com",
+      "phone": "800-707-9903",
+      "source_url": "https://www.conquestgraphics.com/industries/political",
+      "field_sources": {
+        "website": "https://www.conquestgraphics.com/industries/political",
+        "phone": "https://www.conquestgraphics.com/industries/political",
+        "email": "https://www.conquestgraphics.com/industries/political"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:cdprinting.net",
+      "name": "C & D Printing",
+      "website": "https://cdprinting.net/services/political.html",
+      "email": "connect@cdprinting.net",
+      "phone": "303-455-2300",
+      "source_url": "https://cdprinting.net/services/political.html",
+      "field_sources": {
+        "website": "https://cdprinting.net/services/political.html",
+        "phone": "https://cdprinting.net/services/political.html",
+        "email": "https://cdprinting.net/services/political.html"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:progress-printing.com",
+      "name": "Progress Printing",
+      "website": "https://progress-printing.com/",
+      "email": null,
+      "phone": "480-754-9406",
+      "source_url": "https://progress-printing.com/",
+      "field_sources": {
+        "website": "https://progress-printing.com/",
+        "phone": "https://progress-printing.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:signsforelections.com",
+      "name": "SignsForElections",
+      "website": "https://signsforelections.com/",
+      "email": "info@signsforelections.com",
+      "phone": "305-520-7728",
+      "source_url": "https://signsforelections.com/",
+      "field_sources": {
+        "website": "https://signsforelections.com/",
+        "phone": "https://signsforelections.com/",
+        "email": "https://signsforelections.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printingpeach.com",
+      "name": "Printing Peach",
+      "website": "https://printingpeach.com/election-printing/",
+      "email": "info@printingpeach.com",
+      "phone": "888-587-2383",
+      "source_url": "https://printingpeach.com/election-printing/",
+      "field_sources": {
+        "website": "https://printingpeach.com/election-printing/",
+        "phone": "https://printingpeach.com/election-printing/",
+        "email": "https://printingpeach.com/election-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
