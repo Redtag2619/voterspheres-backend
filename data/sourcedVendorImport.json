@@ -7590,6 +7590,138 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:theaddressers.com",
+      "name": "The Addressers",
+      "website": "https://www.theaddressers.com/political-campaign-mailer",
+      "email": null,
+      "phone": "800-961-4877",
+      "source_url": "https://www.theaddressers.com/political-campaign-mailer",
+      "field_sources": {
+        "website": "https://www.theaddressers.com/political-campaign-mailer",
+        "phone": "https://www.theaddressers.com/political-campaign-mailer"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:signatureaspen.com",
+      "name": "Signature Aspen",
+      "website": "https://signatureaspen.com/services/political-direct-mail/",
+      "email": "sales@signatureaspen.com",
+      "phone": "713-956-8555",
+      "source_url": "https://signatureaspen.com/services/political-direct-mail/",
+      "field_sources": {
+        "website": "https://signatureaspen.com/services/political-direct-mail/",
+        "phone": "https://signatureaspen.com/services/political-direct-mail/",
+        "email": "https://signatureaspen.com/services/political-direct-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sunprintsolutions.com",
+      "name": "Sun Print Solutions",
+      "website": "https://sunprintsolutions.com/use-a-political-printing-mailing-service-to-get-results/",
+      "email": null,
+      "phone": "801-972-6120",
+      "source_url": "https://sunprintsolutions.com/use-a-political-printing-mailing-service-to-get-results/",
+      "field_sources": {
+        "website": "https://sunprintsolutions.com/use-a-political-printing-mailing-service-to-get-results/",
+        "phone": "https://sunprintsolutions.com/use-a-political-printing-mailing-service-to-get-results/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:suttonsmart.com",
+      "name": "Sutton & Smart",
+      "website": "https://suttonsmart.com/political-direct-mail-for-kansas-city-mo/",
+      "email": "hello@suttonsmart.com",
+      "phone": "480-618-7653",
+      "source_url": "https://suttonsmart.com/political-direct-mail-for-kansas-city-mo/",
+      "field_sources": {
+        "website": "https://suttonsmart.com/political-direct-mail-for-kansas-city-mo/",
+        "phone": "https://suttonsmart.com/political-direct-mail-for-kansas-city-mo/",
+        "email": "https://suttonsmart.com/political-direct-mail-for-kansas-city-mo/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:streamlinecle.com",
+      "name": "Streamline Printing",
+      "website": "https://www.streamlinecle.com/political-mail-printing-services",
+      "email": "info@streamlinecle.com",
+      "phone": "216-264-1104",
+      "source_url": "https://www.streamlinecle.com/political-mail-printing-services",
+      "field_sources": {
+        "website": "https://www.streamlinecle.com/political-mail-printing-services",
+        "phone": "https://www.streamlinecle.com/political-mail-printing-services",
+        "email": "https://www.streamlinecle.com/political-mail-printing-services"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:unitedgmg.com",
+      "name": "United GMG",
+      "website": "https://www.unitedgmg.com/guide-to-political-direct-mail-campaign-mail-tips-benefits-costs-more/",
+      "email": null,
+      "phone": "847-588-7600",
+      "source_url": "https://www.unitedgmg.com/guide-to-political-direct-mail-campaign-mail-tips-benefits-costs-more/",
+      "field_sources": {
+        "website": "https://www.unitedgmg.com/guide-to-political-direct-mail-campaign-mail-tips-benefits-costs-more/",
+        "phone": "https://www.unitedgmg.com/guide-to-political-direct-mail-campaign-mail-tips-benefits-costs-more/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:spectrummarketing.com",
+      "name": "Spectrum Marketing Companies",
+      "website": "https://spectrummarketing.com/industries/political-direct-mail/",
+      "email": null,
+      "phone": "603-627-0042",
+      "source_url": "https://spectrummarketing.com/industries/political-direct-mail/",
+      "field_sources": {
+        "website": "https://spectrummarketing.com/industries/political-direct-mail/",
+        "phone": "https://spectrummarketing.com/industries/political-direct-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:seprint.com",
+      "name": "Southeastern",
+      "website": "https://www.seprint.com/political-direct-mail",
+      "email": "sales@seprint.com",
+      "phone": "305-885-8707",
+      "source_url": "https://www.seprint.com/political-direct-mail",
+      "field_sources": {
+        "website": "https://www.seprint.com/political-direct-mail",
+        "phone": "https://www.seprint.com/political-direct-mail",
+        "email": "https://www.seprint.com/political-direct-mail"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
