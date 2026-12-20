@@ -7062,6 +7062,138 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:meleprinting.com",
+      "name": "Mele Printing",
+      "website": "https://meleprinting.com/election-services/",
+      "email": "info@meleprinting.com",
+      "phone": "866-801-0022",
+      "source_url": "https://meleprinting.com/election-services/",
+      "field_sources": {
+        "website": "https://meleprinting.com/election-services/",
+        "phone": "https://meleprinting.com/election-services/",
+        "email": "https://meleprinting.com/election-services/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printedunion.com",
+      "name": "Pacific Printing Inc.",
+      "website": "https://www.printedunion.com/political-campaign-mailing",
+      "email": "orders@printedunion.com",
+      "phone": "408-293-8083",
+      "source_url": "https://www.printedunion.com/political-campaign-mailing",
+      "field_sources": {
+        "website": "https://www.printedunion.com/political-campaign-mailing",
+        "phone": "https://www.printedunion.com/political-campaign-mailing",
+        "email": "https://www.printedunion.com/political-campaign-mailing"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:americanprinters.com",
+      "name": "American Printing & Mailing",
+      "website": "https://www.americanprinters.com/union-printing/",
+      "email": null,
+      "phone": "512-452-5058",
+      "source_url": "https://www.americanprinters.com/union-printing/",
+      "field_sources": {
+        "website": "https://www.americanprinters.com/union-printing/",
+        "phone": "https://www.americanprinters.com/union-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:cornerstoneprintinginc.com",
+      "name": "Cornerstone Printing, Inc.",
+      "website": "https://www.cornerstoneprintinginc.com/political/",
+      "email": null,
+      "phone": "415-983-2180",
+      "source_url": "https://www.cornerstoneprintinginc.com/political/",
+      "field_sources": {
+        "website": "https://www.cornerstoneprintinginc.com/political/",
+        "phone": "https://www.cornerstoneprintinginc.com/political/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mciprinting.com",
+      "name": "MCI Printing",
+      "website": "https://mciprinting.com/political-printing-services",
+      "email": "info@mciprinting.com",
+      "phone": "314-849-7228",
+      "source_url": "https://mciprinting.com/political-printing-services",
+      "field_sources": {
+        "website": "https://mciprinting.com/political-printing-services",
+        "phone": "https://mciprinting.com/political-printing-services",
+        "email": "https://mciprinting.com/political-printing-services"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:teamconceptprinting.com",
+      "name": "TEAM Concept Printing",
+      "website": "https://www.teamconceptprinting.com/political-campaign-printing",
+      "email": null,
+      "phone": "866-653-8326",
+      "source_url": "https://www.teamconceptprinting.com/political-campaign-printing",
+      "field_sources": {
+        "website": "https://www.teamconceptprinting.com/political-campaign-printing",
+        "phone": "https://www.teamconceptprinting.com/political-campaign-printing"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:msuprint.com",
+      "name": "Marketing Solutions Unlimited",
+      "website": "https://msuprint.com/industries/political-printer-and-mailing-services",
+      "email": null,
+      "phone": "860-523-0670",
+      "source_url": "https://msuprint.com/industries/political-printer-and-mailing-services",
+      "field_sources": {
+        "website": "https://msuprint.com/industries/political-printer-and-mailing-services",
+        "phone": "https://msuprint.com/industries/political-printer-and-mailing-services"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:wethinkink.com",
+      "name": "Think, Inc.",
+      "website": "https://wethinkink.com/union-printing/",
+      "email": "sales@wethinkink.com",
+      "phone": "916-594-0108",
+      "source_url": "https://wethinkink.com/union-printing/",
+      "field_sources": {
+        "website": "https://wethinkink.com/union-printing/",
+        "phone": "https://wethinkink.com/union-printing/",
+        "email": "https://wethinkink.com/union-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
