@@ -7985,6 +7985,136 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printmailpro.com",
+      "name": "PrintMailPro",
+      "website": "https://printmailpro.com/solutions/political-mail/",
+      "email": null,
+      "phone": "888-208-1749",
+      "source_url": "https://printmailpro.com/solutions/political-mail/",
+      "field_sources": {
+        "website": "https://printmailpro.com/solutions/political-mail/",
+        "phone": "https://printmailpro.com/solutions/political-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:metro-mailer.com",
+      "name": "Metro Mailer",
+      "website": "https://metro-mailer.com/services/political-mail/",
+      "email": null,
+      "phone": "817-451-1300",
+      "source_url": "https://metro-mailer.com/services/political-mail/",
+      "field_sources": {
+        "website": "https://metro-mailer.com/services/political-mail/",
+        "phone": "https://metro-mailer.com/services/political-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:atpublishing.com",
+      "name": "AT Publishing & Printing",
+      "website": "https://www.atpublishing.com/solutions/election-season.html",
+      "email": null,
+      "phone": "907-349-7506",
+      "source_url": "https://www.atpublishing.com/solutions/election-season.html",
+      "field_sources": {
+        "website": "https://www.atpublishing.com/solutions/election-season.html",
+        "phone": "https://www.atpublishing.com/solutions/election-season.html"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:publicresponsegroup.org",
+      "name": "Public Response Group",
+      "website": "https://publicresponsegroup.org/",
+      "email": "presponse@sbcglobal.net",
+      "phone": "708-923-7082",
+      "source_url": "https://publicresponsegroup.org/",
+      "field_sources": {
+        "website": "https://publicresponsegroup.org/",
+        "phone": "https://publicresponsegroup.org/",
+        "email": "https://publicresponsegroup.org/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:presortinc.com",
+      "name": "Presort Inc.",
+      "website": "https://presortinc.com/political-direct-mail-before-election-day/",
+      "email": null,
+      "phone": "800-754-7678",
+      "source_url": "https://presortinc.com/political-direct-mail-before-election-day/",
+      "field_sources": {
+        "website": "https://presortinc.com/political-direct-mail-before-election-day/",
+        "phone": "https://presortinc.com/political-direct-mail-before-election-day/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:visioncreativesolutions.com",
+      "name": "Vision Creative Solutions",
+      "website": "https://www.visioncreativesolutions.com/design-print/union-printer-political-printer",
+      "email": null,
+      "phone": "814-938-5864",
+      "source_url": "https://www.visioncreativesolutions.com/design-print/union-printer-political-printer",
+      "field_sources": {
+        "website": "https://www.visioncreativesolutions.com/design-print/union-printer-political-printer",
+        "phone": "https://www.visioncreativesolutions.com/design-print/union-printer-political-printer"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:wallacegraphics.com",
+      "name": "Wallace Graphics",
+      "website": "https://wallacegraphics.com/direct-mail/political-mailers-postcards/",
+      "email": null,
+      "phone": "770-723-0202",
+      "source_url": "https://wallacegraphics.com/direct-mail/political-mailers-postcards/",
+      "field_sources": {
+        "website": "https://wallacegraphics.com/direct-mail/political-mailers-postcards/",
+        "phone": "https://wallacegraphics.com/direct-mail/political-mailers-postcards/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:expressprintgraphics.com",
+      "name": "Express Printing & Graphics",
+      "website": "https://www.expressprintgraphics.com/campaign-materials/",
+      "email": "info@expressprintgraphics.com",
+      "phone": "724-274-7700",
+      "source_url": "https://www.expressprintgraphics.com/campaign-materials/",
+      "field_sources": {
+        "website": "https://www.expressprintgraphics.com/campaign-materials/",
+        "phone": "https://www.expressprintgraphics.com/campaign-materials/",
+        "email": "https://www.expressprintgraphics.com/campaign-materials/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
