@@ -8368,6 +8368,140 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:moxiemedia.biz",
+      "name": "Moxie Media",
+      "website": "https://moxiemedia.biz/contact-us/",
+      "email": null,
+      "phone": "202-964-0755",
+      "source_url": "https://moxiemedia.biz/contact-us/",
+      "field_sources": {
+        "website": "https://moxiemedia.biz/contact-us/",
+        "phone": "https://moxiemedia.biz/contact-us/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicalprinting.com",
+      "name": "Image Cube",
+      "website": "https://politicalprinting.com/",
+      "email": "cs@imagecube.com",
+      "phone": "855-432-7426",
+      "source_url": "https://politicalprinting.com/",
+      "field_sources": {
+        "website": "https://politicalprinting.com/",
+        "phone": "https://politicalprinting.com/",
+        "email": "https://politicalprinting.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:plavidian.com",
+      "name": "Plavidian",
+      "website": "https://www.plavidian.com/political-mail",
+      "email": "info@plavidian.com",
+      "phone": "760-666-3130",
+      "source_url": "https://www.plavidian.com/political-mail",
+      "field_sources": {
+        "website": "https://www.plavidian.com/political-mail",
+        "phone": "https://www.plavidian.com/political-mail",
+        "email": "https://www.plavidian.com/political-mail"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bluestatestrategies.com",
+      "name": "Blue State Strategies",
+      "website": "https://bluestatestrategies.com/",
+      "email": null,
+      "phone": "518-428-3392",
+      "source_url": "https://bluestatestrategies.com/",
+      "field_sources": {
+        "website": "https://bluestatestrategies.com/",
+        "phone": "https://bluestatestrategies.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:centurydirect.net",
+      "name": "Century Direct",
+      "website": "https://www.centurydirect.net/political-mailers-and-direct-mail-services/",
+      "email": "contact@centurydirect.net",
+      "phone": "212-763-0600",
+      "source_url": "https://www.centurydirect.net/political-mailers-and-direct-mail-services/",
+      "field_sources": {
+        "website": "https://www.centurydirect.net/political-mailers-and-direct-mail-services/",
+        "phone": "https://www.centurydirect.net/political-mailers-and-direct-mail-services/",
+        "email": "https://www.centurydirect.net/political-mailers-and-direct-mail-services/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:allprintresources.com",
+      "name": "All Print Resources",
+      "website": "https://www.allprintresources.com/services/digital-printing",
+      "email": "info@allprintresources.com",
+      "phone": "212-361-2400",
+      "source_url": "https://www.allprintresources.com/services/digital-printing",
+      "field_sources": {
+        "website": "https://www.allprintresources.com/services/digital-printing",
+        "phone": "https://www.allprintresources.com/services/digital-printing",
+        "email": "https://www.allprintresources.com/services/digital-printing"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:fortorangepress.com",
+      "name": "Fort Orange Press",
+      "website": "https://www.fortorangepress.com/solutions/political/",
+      "email": "sales@fortorangepress.com",
+      "phone": "800-777-3233",
+      "source_url": "https://www.fortorangepress.com/solutions/political/",
+      "field_sources": {
+        "website": "https://www.fortorangepress.com/solutions/political/",
+        "phone": "https://www.fortorangepress.com/solutions/political/",
+        "email": "https://www.fortorangepress.com/solutions/political/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:maverickprinting.com",
+      "name": "Maverick Printing",
+      "website": "https://maverickprinting.com/reno-political-campaign-printing/",
+      "email": "info@maverickprinting.com",
+      "phone": "775-954-0390",
+      "source_url": "https://maverickprinting.com/reno-political-campaign-printing/",
+      "field_sources": {
+        "website": "https://maverickprinting.com/reno-political-campaign-printing/",
+        "phone": "https://maverickprinting.com/reno-political-campaign-printing/",
+        "email": "https://maverickprinting.com/reno-political-campaign-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
