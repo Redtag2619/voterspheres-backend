@@ -8502,6 +8502,139 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:nashvilledirectmail.com",
+      "name": "Nashville Direct Mail",
+      "website": "https://nashvilledirectmail.com/direct-mail-services.html",
+      "email": "info@betterletter.biz",
+      "phone": "678-289-6557",
+      "source_url": "https://nashvilledirectmail.com/direct-mail-services.html",
+      "field_sources": {
+        "website": "https://nashvilledirectmail.com/direct-mail-services.html",
+        "phone": "https://nashvilledirectmail.com/direct-mail-services.html",
+        "email": "https://nashvilledirectmail.com/direct-mail-services.html"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:votercontact.org",
+      "name": "Voter Contact Campaign Printing",
+      "website": "https://www.votercontact.org/",
+      "email": "info@votercontact.org",
+      "phone": "972-347-4390",
+      "source_url": "https://www.votercontact.org/",
+      "field_sources": {
+        "website": "https://www.votercontact.org/",
+        "phone": "https://www.votercontact.org/",
+        "email": "https://www.votercontact.org/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:almarprinting.com",
+      "name": "Almar Printing",
+      "website": "https://almarprinting.com/political-printing-with-almar/",
+      "email": null,
+      "phone": "816-523-4566",
+      "source_url": "https://almarprinting.com/political-printing-with-almar/",
+      "field_sources": {
+        "website": "https://almarprinting.com/political-printing-with-almar/",
+        "phone": "https://almarprinting.com/political-printing-with-almar/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:leesprinting.com",
+      "name": "Lees Printing",
+      "website": "https://leesprinting.com/print-for-political/",
+      "email": null,
+      "phone": "913-371-0569",
+      "source_url": "https://leesprinting.com/print-for-political/",
+      "field_sources": {
+        "website": "https://leesprinting.com/print-for-political/",
+        "phone": "https://leesprinting.com/print-for-political/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:marksquickprinting.com",
+      "name": "Mark’s Quick Printing, Inc.",
+      "website": "https://marksquickprinting.com/pages/about-us",
+      "email": "service@mqprinting.com",
+      "phone": "314-426-0419",
+      "source_url": "https://marksquickprinting.com/pages/about-us",
+      "field_sources": {
+        "website": "https://marksquickprinting.com/pages/about-us",
+        "phone": "https://marksquickprinting.com/pages/about-us",
+        "email": "https://marksquickprinting.com/pages/about-us"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:alltheanswersinc.com",
+      "name": "All The Answers, Inc.",
+      "website": "https://alltheanswersinc.com/political-campaigns/",
+      "email": "sales@alltheanswersinc.com",
+      "phone": "401-739-3420",
+      "source_url": "https://alltheanswersinc.com/political-campaigns/",
+      "field_sources": {
+        "website": "https://alltheanswersinc.com/political-campaigns/",
+        "phone": "https://alltheanswersinc.com/political-campaigns/",
+        "email": "https://alltheanswersinc.com/political-campaigns/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:scpgroupusa.com",
+      "name": "SCP Group USA",
+      "website": "https://www.scpgroupusa.com/political-campaign-services",
+      "email": null,
+      "phone": "800-833-7868",
+      "source_url": "https://www.scpgroupusa.com/political-campaign-services",
+      "field_sources": {
+        "website": "https://www.scpgroupusa.com/political-campaign-services",
+        "phone": "https://www.scpgroupusa.com/political-campaign-services"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mitchellgraphics.com",
+      "name": "Mitchell Graphics",
+      "website": "https://mitchellgraphics.com/political/",
+      "email": "info@mitchellgraphics.com",
+      "phone": "231-347-4635",
+      "source_url": "https://mitchellgraphics.com/political/",
+      "field_sources": {
+        "website": "https://mitchellgraphics.com/political/",
+        "phone": "https://mitchellgraphics.com/political/",
+        "email": "https://mitchellgraphics.com/political/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
