@@ -9031,6 +9031,135 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:josberningprinting.com",
+      "name": "Jos. Berning Printing",
+      "website": "https://josberningprinting.com/political-campaigns/",
+      "email": null,
+      "phone": "513-721-0781",
+      "source_url": "https://josberningprinting.com/political-campaigns/",
+      "field_sources": {
+        "website": "https://josberningprinting.com/political-campaigns/",
+        "phone": "https://josberningprinting.com/political-campaigns/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:footeprinting.com",
+      "name": "Foote Printing",
+      "website": "https://footeprinting.com/contact-us",
+      "email": null,
+      "phone": "216-431-1757",
+      "source_url": "https://footeprinting.com/contact-us",
+      "field_sources": {
+        "website": "https://footeprinting.com/contact-us",
+        "phone": "https://footeprinting.com/contact-us"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printusaofohio.com",
+      "name": "PrintUSA of Ohio",
+      "website": "https://www.printusaofohio.com/contact-help",
+      "email": null,
+      "phone": "606-356-4432",
+      "source_url": "https://www.printusaofohio.com/contact-help",
+      "field_sources": {
+        "website": "https://www.printusaofohio.com/contact-help",
+        "phone": "https://www.printusaofohio.com/contact-help"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printedimage.com",
+      "name": "The Printed Image",
+      "website": "https://printedimage.com/political-campaign-printing/",
+      "email": null,
+      "phone": "614-221-1412",
+      "source_url": "https://printedimage.com/political-campaign-printing/",
+      "field_sources": {
+        "website": "https://printedimage.com/political-campaign-printing/",
+        "phone": "https://printedimage.com/political-campaign-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:alamomailing.com",
+      "name": "Alamo Mailing",
+      "website": "https://www.alamomailing.com/",
+      "email": null,
+      "phone": "210-637-0404",
+      "source_url": "https://www.alamomailing.com/",
+      "field_sources": {
+        "website": "https://www.alamomailing.com/",
+        "phone": "https://www.alamomailing.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:insyncprinting.com",
+      "name": "Insync Printing LLC",
+      "website": "https://insyncprinting.com/union-printer/",
+      "email": "info@insyncprinting.com",
+      "phone": "503-451-3191",
+      "source_url": "https://insyncprinting.com/union-printer/",
+      "field_sources": {
+        "website": "https://insyncprinting.com/union-printer/",
+        "phone": "https://insyncprinting.com/union-printer/",
+        "email": "https://insyncprinting.com/union-printer/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:trimgraphics.com",
+      "name": "Tri M Graphics",
+      "website": "https://www.trimgraphics.com/printing/political-mailings/",
+      "email": null,
+      "phone": "507-451-3920",
+      "source_url": "https://www.trimgraphics.com/printing/political-mailings/",
+      "field_sources": {
+        "website": "https://www.trimgraphics.com/printing/political-mailings/",
+        "phone": "https://www.trimgraphics.com/printing/political-mailings/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:hypedupmedia.com",
+      "name": "Hyped Up Media",
+      "website": "https://hypedupmedia.com/contact-us/",
+      "email": null,
+      "phone": "954-417-7113",
+      "source_url": "https://hypedupmedia.com/contact-us/",
+      "field_sources": {
+        "website": "https://hypedupmedia.com/contact-us/",
+        "phone": "https://hypedupmedia.com/contact-us/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
