@@ -7322,6 +7322,140 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:jmsprintandmail.com",
+      "name": "JMS Print & Mail LLC",
+      "website": "https://jmsprintandmail.com/political-mailing/",
+      "email": "info@JMSPrintandMail.com",
+      "phone": "347-466-5873",
+      "source_url": "https://jmsprintandmail.com/political-mailing/",
+      "field_sources": {
+        "website": "https://jmsprintandmail.com/political-mailing/",
+        "phone": "https://jmsprintandmail.com/political-mailing/",
+        "email": "https://jmsprintandmail.com/political-mailing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:digitaldogdirect.com",
+      "name": "Digital Dog Direct LLC",
+      "website": "https://www.digitaldogdirect.com/political",
+      "email": null,
+      "phone": "609-882-3444",
+      "source_url": "https://www.digitaldogdirect.com/political",
+      "field_sources": {
+        "website": "https://www.digitaldogdirect.com/political",
+        "phone": "https://www.digitaldogdirect.com/political"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mailsouthjersey.com",
+      "name": "MailSouthJersey.com",
+      "website": "https://www.mailsouthjersey.com/our-services/",
+      "email": "info@mailsj.com",
+      "phone": "856-673-3277",
+      "source_url": "https://www.mailsouthjersey.com/our-services/",
+      "field_sources": {
+        "website": "https://www.mailsouthjersey.com/our-services/",
+        "phone": "https://www.mailsouthjersey.com/our-services/",
+        "email": "https://www.mailsouthjersey.com/our-services/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mosaic.buzz",
+      "name": "MOSAIC",
+      "website": "https://mosaic.buzz/political-campaign-printing/",
+      "email": "info@mosaic.buzz",
+      "phone": "301-927-3800",
+      "source_url": "https://mosaic.buzz/political-campaign-printing/",
+      "field_sources": {
+        "website": "https://mosaic.buzz/political-campaign-printing/",
+        "phone": "https://mosaic.buzz/political-campaign-printing/",
+        "email": "https://mosaic.buzz/political-campaign-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:burtonmayer.com",
+      "name": "Burton & Mayer",
+      "website": "https://www.burtonmayer.com/printing-services/campaign-and-political-printing/",
+      "email": null,
+      "phone": "262-781-0770",
+      "source_url": "https://www.burtonmayer.com/printing-services/campaign-and-political-printing/",
+      "field_sources": {
+        "website": "https://www.burtonmayer.com/printing-services/campaign-and-political-printing/",
+        "phone": "https://www.burtonmayer.com/printing-services/campaign-and-political-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:himpress.com",
+      "name": "Hollywood Impress Printing",
+      "website": "https://himpress.com/union-political-printing.html",
+      "email": "connectwithus@himpress.com",
+      "phone": "503-233-1888",
+      "source_url": "https://himpress.com/union-political-printing.html",
+      "field_sources": {
+        "website": "https://himpress.com/union-political-printing.html",
+        "phone": "https://himpress.com/union-political-printing.html",
+        "email": "https://himpress.com/union-political-printing.html"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:marekgroup.com",
+      "name": "The Marek Group, Inc.",
+      "website": "https://www.marekgroup.com/election-services",
+      "email": "info@marekgroup.com",
+      "phone": "262-549-8900",
+      "source_url": "https://www.marekgroup.com/election-services",
+      "field_sources": {
+        "website": "https://www.marekgroup.com/election-services",
+        "phone": "https://www.marekgroup.com/election-services",
+        "email": "https://www.marekgroup.com/election-services"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gbacampaigns.com",
+      "name": "Gilliard Blanning & Associates",
+      "website": "https://www.gbacampaigns.com/mail/",
+      "email": "info@gbacampaigns.com",
+      "phone": "916-626-6804",
+      "source_url": "https://www.gbacampaigns.com/mail/",
+      "field_sources": {
+        "website": "https://www.gbacampaigns.com/mail/",
+        "phone": "https://www.gbacampaigns.com/mail/",
+        "email": "https://www.gbacampaigns.com/mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
