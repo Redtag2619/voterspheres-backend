@@ -6663,6 +6663,138 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:victorystore.com",
+      "name": "VictoryStore.com",
+      "website": "https://www.victorystore.com/",
+      "email": "info@victorystore.com",
+      "phone": "888-968-2688",
+      "source_url": "https://www.victorystore.com/",
+      "field_sources": {
+        "website": "https://www.victorystore.com/",
+        "phone": "https://www.victorystore.com/",
+        "email": "https://www.victorystore.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:uspress.com",
+      "name": "U.S. Press",
+      "website": "https://www.uspress.com/",
+      "email": "sales@uspress.com",
+      "phone": "800-227-7377",
+      "source_url": "https://www.uspress.com/",
+      "field_sources": {
+        "website": "https://www.uspress.com/",
+        "phone": "https://www.uspress.com/",
+        "email": "https://www.uspress.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dirtcheapsigns.com",
+      "name": "Dirt Cheap Signs",
+      "website": "https://www.dirtcheapsigns.com/",
+      "email": "info@dirtcheapsigns.com",
+      "phone": "888-255-5541",
+      "source_url": "https://www.dirtcheapsigns.com/",
+      "field_sources": {
+        "website": "https://www.dirtcheapsigns.com/",
+        "phone": "https://www.dirtcheapsigns.com/",
+        "email": "https://www.dirtcheapsigns.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:supercheapsigns.com",
+      "name": "Super Cheap Signs",
+      "website": "https://www.supercheapsigns.com/",
+      "email": "info@supercheapsigns.com",
+      "phone": "512-833-9900",
+      "source_url": "https://www.supercheapsigns.com/",
+      "field_sources": {
+        "website": "https://www.supercheapsigns.com/",
+        "phone": "https://www.supercheapsigns.com/",
+        "email": "https://www.supercheapsigns.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:signoutfitters.com",
+      "name": "SignOutfitters.com",
+      "website": "https://www.signoutfitters.com/",
+      "email": null,
+      "phone": "800-513-1695",
+      "source_url": "https://www.signoutfitters.com/",
+      "field_sources": {
+        "website": "https://www.signoutfitters.com/",
+        "phone": "https://www.signoutfitters.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:speedysignsusa.com",
+      "name": "SpeedySignsUSA",
+      "website": "https://www.speedysignsusa.com/",
+      "email": null,
+      "phone": "386-466-0098",
+      "source_url": "https://www.speedysignsusa.com/",
+      "field_sources": {
+        "website": "https://www.speedysignsusa.com/",
+        "phone": "https://www.speedysignsusa.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:signs.com",
+      "name": "Signs.com",
+      "website": "https://www.signs.com/political-signs/",
+      "email": null,
+      "phone": "888-222-4929",
+      "source_url": "https://www.signs.com/political-signs/",
+      "field_sources": {
+        "website": "https://www.signs.com/political-signs/",
+        "phone": "https://www.signs.com/political-signs/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:signsonthecheap.com",
+      "name": "SignsOnTheCheap",
+      "website": "https://www.signsonthecheap.com/political-signs",
+      "email": null,
+      "phone": "866-661-9239",
+      "source_url": "https://www.signsonthecheap.com/political-signs",
+      "field_sources": {
+        "website": "https://www.signsonthecheap.com/political-signs",
+        "phone": "https://www.signsonthecheap.com/political-signs"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
