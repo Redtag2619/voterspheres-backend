@@ -8767,6 +8767,137 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:alliedunionservices.com",
+      "name": "Allied Union Services",
+      "website": "https://alliedunionservices.com/campaign-printing/",
+      "email": null,
+      "phone": "810-750-8291",
+      "source_url": "https://alliedunionservices.com/campaign-printing/",
+      "field_sources": {
+        "website": "https://alliedunionservices.com/campaign-printing/",
+        "phone": "https://alliedunionservices.com/campaign-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:tristaroffset.com",
+      "name": "Tri-Star Offset",
+      "website": "https://www.tristaroffset.com/political-printing/",
+      "email": "info@tristaroffset.com",
+      "phone": "718-894-5555",
+      "source_url": "https://www.tristaroffset.com/political-printing/",
+      "field_sources": {
+        "website": "https://www.tristaroffset.com/political-printing/",
+        "phone": "https://www.tristaroffset.com/political-printing/",
+        "email": "https://www.tristaroffset.com/political-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bigapplepress.com",
+      "name": "Big Apple Press",
+      "website": "https://bigapplepress.com/political-campaign.html",
+      "email": "hello@bigapplepress.com",
+      "phone": "888-877-4440",
+      "source_url": "https://bigapplepress.com/political-campaign.html",
+      "field_sources": {
+        "website": "https://bigapplepress.com/political-campaign.html",
+        "phone": "https://bigapplepress.com/political-campaign.html",
+        "email": "https://bigapplepress.com/political-campaign.html"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:thetsggroup.com",
+      "name": "The TSG Group",
+      "website": "https://thetsggroup.com/political-printing/",
+      "email": null,
+      "phone": "516-292-1505",
+      "source_url": "https://thetsggroup.com/political-printing/",
+      "field_sources": {
+        "website": "https://thetsggroup.com/political-printing/",
+        "phone": "https://thetsggroup.com/political-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:discpro.com",
+      "name": "DiscPro",
+      "website": "https://discpro.com/political-campaign-printing/",
+      "email": null,
+      "phone": "281-999-2717",
+      "source_url": "https://discpro.com/political-campaign-printing/",
+      "field_sources": {
+        "website": "https://discpro.com/political-campaign-printing/",
+        "phone": "https://discpro.com/political-campaign-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:llprinters.com",
+      "name": "L+L Printers",
+      "website": "https://llprinters.com/political-campaign-printing/",
+      "email": "info@llprinters.com",
+      "phone": "760-477-0321",
+      "source_url": "https://llprinters.com/political-campaign-printing/",
+      "field_sources": {
+        "website": "https://llprinters.com/political-campaign-printing/",
+        "phone": "https://llprinters.com/political-campaign-printing/",
+        "email": "https://llprinters.com/political-campaign-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:vistaprinting.com",
+      "name": "Vista Printing",
+      "website": "https://www.vistaprinting.com/feature/political-campaign-printing-in-vista-ca/",
+      "email": null,
+      "phone": "760-726-3532",
+      "source_url": "https://www.vistaprinting.com/feature/political-campaign-printing-in-vista-ca/",
+      "field_sources": {
+        "website": "https://www.vistaprinting.com/feature/political-campaign-printing-in-vista-ca/",
+        "phone": "https://www.vistaprinting.com/feature/political-campaign-printing-in-vista-ca/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printingshoppe.com",
+      "name": "TPS Printing",
+      "website": "https://printingshoppe.com/political-printing-services/",
+      "email": null,
+      "phone": "858-625-4111",
+      "source_url": "https://printingshoppe.com/political-printing-services/",
+      "field_sources": {
+        "website": "https://printingshoppe.com/political-printing-services/",
+        "phone": "https://printingshoppe.com/political-printing-services/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
