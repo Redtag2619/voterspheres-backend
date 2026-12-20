@@ -7194,6 +7194,134 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:forestprinting.net",
+      "name": "Forest Printing Services",
+      "website": "https://forestprinting.net/political-and-campaign/",
+      "email": null,
+      "phone": "708-366-5100",
+      "source_url": "https://forestprinting.net/political-and-campaign/",
+      "field_sources": {
+        "website": "https://forestprinting.net/political-and-campaign/",
+        "phone": "https://forestprinting.net/political-and-campaign/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:prideprinting.ink",
+      "name": "Pride Printing & Mailing Services, Inc.",
+      "website": "https://prideprinting.ink/faq/",
+      "email": null,
+      "phone": "906-228-8182",
+      "source_url": "https://prideprinting.ink/faq/",
+      "field_sources": {
+        "website": "https://prideprinting.ink/faq/",
+        "phone": "https://prideprinting.ink/faq/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:kdcbindery.com",
+      "name": "KDC Mailing & Bindery",
+      "website": "https://kdcbindery.com/politics/",
+      "email": null,
+      "phone": "480-784-4948",
+      "source_url": "https://kdcbindery.com/politics/",
+      "field_sources": {
+        "website": "https://kdcbindery.com/politics/",
+        "phone": "https://kdcbindery.com/politics/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:fastpoliticalsigns.com",
+      "name": "Fast Political Signs",
+      "website": "https://fastpoliticalsigns.com/products/direct-mail",
+      "email": "sales@fastpoliticalsigns.com",
+      "phone": "480-256-9554",
+      "source_url": "https://fastpoliticalsigns.com/products/direct-mail",
+      "field_sources": {
+        "website": "https://fastpoliticalsigns.com/products/direct-mail",
+        "phone": "https://fastpoliticalsigns.com/products/direct-mail",
+        "email": "https://fastpoliticalsigns.com/products/direct-mail"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:parkpress.com",
+      "name": "Park Press",
+      "website": "https://parkpress.com/product/political-printing/",
+      "email": null,
+      "phone": "781-233-7800",
+      "source_url": "https://parkpress.com/product/political-printing/",
+      "field_sources": {
+        "website": "https://parkpress.com/product/political-printing/",
+        "phone": "https://parkpress.com/product/political-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mailpro.org",
+      "name": "Mail Processing Associates",
+      "website": "https://www.mailpro.org/industries/political/",
+      "email": null,
+      "phone": "863-687-6945",
+      "source_url": "https://www.mailpro.org/industries/political/",
+      "field_sources": {
+        "website": "https://www.mailpro.org/industries/political/",
+        "phone": "https://www.mailpro.org/industries/political/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:valleypl.com",
+      "name": "Valley Print Logistics",
+      "website": "https://valleypl.com/",
+      "email": null,
+      "phone": "316-755-0061",
+      "source_url": "https://valleypl.com/",
+      "field_sources": {
+        "website": "https://valleypl.com/",
+        "phone": "https://valleypl.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:corazonprinting.com",
+      "name": "Corazón Printing",
+      "website": "https://corazonprinting.com/mail-house/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://corazonprinting.com/mail-house/",
+      "field_sources": {
+        "website": "https://corazonprinting.com/mail-house/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
