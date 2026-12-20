@@ -8115,6 +8115,135 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:eastcoastpress.com",
+      "name": "East Coast Printing",
+      "website": "https://www.eastcoastpress.com/campaign-printing.htm",
+      "email": "info@eastcoastpress.com",
+      "phone": "781-875-1020",
+      "source_url": "https://www.eastcoastpress.com/campaign-printing.htm",
+      "field_sources": {
+        "website": "https://www.eastcoastpress.com/campaign-printing.htm",
+        "phone": "https://www.eastcoastpress.com/campaign-printing.htm",
+        "email": "https://www.eastcoastpress.com/campaign-printing.htm"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:millprinting.com",
+      "name": "Millennium Press",
+      "website": "https://millprinting.com/",
+      "email": "info@millprinting.com",
+      "phone": "413-821-0028",
+      "source_url": "https://millprinting.com/",
+      "field_sources": {
+        "website": "https://millprinting.com/",
+        "phone": "https://millprinting.com/",
+        "email": "https://millprinting.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:chicagosouth.minutemanpress.com",
+      "name": "Minuteman Press Chicago South",
+      "website": "https://chicagosouth.minutemanpress.com/political-campaign-printing-services/",
+      "email": null,
+      "phone": "773-874-8550",
+      "source_url": "https://chicagosouth.minutemanpress.com/political-campaign-printing-services/",
+      "field_sources": {
+        "website": "https://chicagosouth.minutemanpress.com/political-campaign-printing-services/",
+        "phone": "https://chicagosouth.minutemanpress.com/political-campaign-printing-services/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:thriftcoprinting.com",
+      "name": "Thriftco Printing",
+      "website": "https://www.thriftcoprinting.com/about-us",
+      "email": "info@thriftcoprinting.com",
+      "phone": "978-531-5546",
+      "source_url": "https://www.thriftcoprinting.com/about-us",
+      "field_sources": {
+        "website": "https://www.thriftcoprinting.com/about-us",
+        "phone": "https://www.thriftcoprinting.com/about-us",
+        "email": "https://www.thriftcoprinting.com/about-us"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:letterstream.com",
+      "name": "LetterStream",
+      "website": "https://www.letterstream.com/political-mail/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.letterstream.com/political-mail/",
+      "field_sources": {
+        "website": "https://www.letterstream.com/political-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:demprinting.com",
+      "name": "DemPrinting.com",
+      "website": "https://www.demprinting.com/product/directmailpostcards",
+      "email": "hello@gibsonprint.com",
+      "phone": null,
+      "source_url": "https://www.demprinting.com/product/directmailpostcards",
+      "field_sources": {
+        "website": "https://www.demprinting.com/product/directmailpostcards",
+        "email": "https://www.demprinting.com/product/directmailpostcards"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:zpress.com",
+      "name": "Zpress",
+      "website": "https://www.zpress.com/industry/political-marketing",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.zpress.com/industry/political-marketing",
+      "field_sources": {
+        "website": "https://www.zpress.com/industry/political-marketing"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:stiglerprinting.com",
+      "name": "Stigler Printing",
+      "website": "https://stiglerprinting.com/direct-mail/",
+      "email": null,
+      "phone": "918-967-8768",
+      "source_url": "https://stiglerprinting.com/direct-mail/",
+      "field_sources": {
+        "website": "https://stiglerprinting.com/direct-mail/",
+        "phone": "https://stiglerprinting.com/direct-mail/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
