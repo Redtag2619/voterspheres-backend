@@ -10347,6 +10347,136 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mcleodconsult.com",
+      "name": "McLeod Consulting",
+      "website": "https://www.mcleodconsult.com/copy-of-gold",
+      "email": null,
+      "phone": "617-262-7294",
+      "source_url": "https://www.mcleodconsult.com/copy-of-gold",
+      "field_sources": {
+        "website": "https://www.mcleodconsult.com/copy-of-gold",
+        "phone": "https://www.mcleodconsult.com/copy-of-gold"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:parkeradvisorygroup.com",
+      "name": "Parker Advisory Group",
+      "website": "https://parkeradvisorygroup.com/services/",
+      "email": "info@parkeradvisorygroup.com",
+      "phone": "816-213-3910",
+      "source_url": "https://parkeradvisorygroup.com/services/",
+      "field_sources": {
+        "website": "https://parkeradvisorygroup.com/services/",
+        "phone": "https://parkeradvisorygroup.com/services/",
+        "email": "https://parkeradvisorygroup.com/services/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:axialcommunications.com",
+      "name": "Axial Media and Communications, LLC",
+      "website": "https://www.axialcommunications.com/",
+      "email": null,
+      "phone": "951-231-4541",
+      "source_url": "https://www.axialcommunications.com/",
+      "field_sources": {
+        "website": "https://www.axialcommunications.com/",
+        "phone": "https://www.axialcommunications.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:paladinpolitical.com",
+      "name": "The Paladin Political Group",
+      "website": "https://paladinpolitical.com/about-us/",
+      "email": "info@paladinpolitical.com",
+      "phone": null,
+      "source_url": "https://paladinpolitical.com/about-us/",
+      "field_sources": {
+        "website": "https://paladinpolitical.com/about-us/",
+        "email": "https://paladinpolitical.com/about-us/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:hayesdent.com",
+      "name": "Hayes Dent Public Strategies",
+      "website": "https://www.hayesdent.com/political-consultantion",
+      "email": "office@hayesdent.com",
+      "phone": "601-352-1160",
+      "source_url": "https://www.hayesdent.com/political-consultantion",
+      "field_sources": {
+        "website": "https://www.hayesdent.com/political-consultantion",
+        "phone": "https://www.hayesdent.com/political-consultantion",
+        "email": "https://www.hayesdent.com/political-consultantion"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:millerconsultingservicesllc.com",
+      "name": "Miller Consulting Services, LLC",
+      "website": "https://www.millerconsultingservicesllc.com/",
+      "email": null,
+      "phone": "703-786-7756",
+      "source_url": "https://www.millerconsultingservicesllc.com/",
+      "field_sources": {
+        "website": "https://www.millerconsultingservicesllc.com/",
+        "phone": "https://www.millerconsultingservicesllc.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:winanelection.com",
+      "name": "Political Marketing International, Inc.",
+      "website": "https://www.winanelection.com/states/louisiana-political-campaign-services.html",
+      "email": null,
+      "phone": "850-482-5079",
+      "source_url": "https://www.winanelection.com/states/louisiana-political-campaign-services.html",
+      "field_sources": {
+        "website": "https://www.winanelection.com/states/louisiana-political-campaign-services.html",
+        "phone": "https://www.winanelection.com/states/louisiana-political-campaign-services.html"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:doubleeaglestrategies.org",
+      "name": "Double Eagle Strategies",
+      "website": "https://doubleeaglestrategies.org/",
+      "email": null,
+      "phone": "703-203-7200",
+      "source_url": "https://doubleeaglestrategies.org/",
+      "field_sources": {
+        "website": "https://doubleeaglestrategies.org/",
+        "phone": "https://doubleeaglestrategies.org/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
