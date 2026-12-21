@@ -11229,6 +11229,131 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:edgewater-strategies.com",
+      "name": "Edgewater Strategies",
+      "website": "https://www.edgewater-strategies.com/services",
+      "email": null,
+      "phone": "619-944-3834",
+      "source_url": "https://www.edgewater-strategies.com/services",
+      "field_sources": {
+        "website": "https://www.edgewater-strategies.com/services",
+        "phone": "https://www.edgewater-strategies.com/services"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:lgcampaigns.com",
+      "name": "LG Campaigns",
+      "website": "https://www.lgcampaigns.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.lgcampaigns.com/",
+      "field_sources": {
+        "website": "https://www.lgcampaigns.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:growthpolitical.com",
+      "name": "Growth Political Strategies",
+      "website": "https://www.growthpolitical.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.growthpolitical.com/",
+      "field_sources": {
+        "website": "https://www.growthpolitical.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:proverbstrategyadvisors.com",
+      "name": "Proverb Strategy Advisors",
+      "website": "https://www.proverbstrategyadvisors.com/",
+      "email": null,
+      "phone": "415-805-1304",
+      "source_url": "https://www.proverbstrategyadvisors.com/",
+      "field_sources": {
+        "website": "https://www.proverbstrategyadvisors.com/",
+        "phone": "https://www.proverbstrategyadvisors.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pwlobby.com",
+      "name": "Pac/West Public Affairs",
+      "website": "https://pwlobby.com/our-services/campaign-consulting/",
+      "email": "info@pwlobby.com",
+      "phone": null,
+      "source_url": "https://pwlobby.com/our-services/campaign-consulting/",
+      "field_sources": {
+        "website": "https://pwlobby.com/our-services/campaign-consulting/",
+        "email": "https://pwlobby.com/our-services/campaign-consulting/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:besomeoneconsulting.com",
+      "name": "Be Someone Consulting",
+      "website": "https://www.besomeoneconsulting.com/mail",
+      "email": null,
+      "phone": "281-770-1660",
+      "source_url": "https://www.besomeoneconsulting.com/mail",
+      "field_sources": {
+        "website": "https://www.besomeoneconsulting.com/mail",
+        "phone": "https://www.besomeoneconsulting.com/mail"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:lawsonstrategies.com",
+      "name": "Lawson Strategies",
+      "website": "https://lawsonstrategies.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://lawsonstrategies.com/",
+      "field_sources": {
+        "website": "https://lawsonstrategies.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gtbpartners.com",
+      "name": "GTB Partners",
+      "website": "https://www.gtbpartners.com/new-jersey-political-consulting-firm/",
+      "email": null,
+      "phone": "609-309-9309",
+      "source_url": "https://www.gtbpartners.com/new-jersey-political-consulting-firm/",
+      "field_sources": {
+        "website": "https://www.gtbpartners.com/new-jersey-political-consulting-firm/",
+        "phone": "https://www.gtbpartners.com/new-jersey-political-consulting-firm/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
