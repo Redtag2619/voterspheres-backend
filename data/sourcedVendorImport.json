@@ -12886,6 +12886,135 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:kochandhoos.com",
+      "name": "Koch & Hoos, LLC",
+      "website": "https://www.kochandhoos.com/faq",
+      "email": "info@kochandhoos.com",
+      "phone": "703-299-8571",
+      "source_url": "https://www.kochandhoos.com/faq",
+      "field_sources": {
+        "website": "https://www.kochandhoos.com/faq",
+        "phone": "https://www.kochandhoos.com/faq",
+        "email": "https://www.kochandhoos.com/faq"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sextonpac.com",
+      "name": "Sexton PAC Consulting",
+      "website": "https://sextonpac.com/",
+      "email": null,
+      "phone": "301-325-5361",
+      "source_url": "https://sextonpac.com/",
+      "field_sources": {
+        "website": "https://sextonpac.com/",
+        "phone": "https://sextonpac.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:capitolresponse.us",
+      "name": "Capitol Response",
+      "website": "https://www.capitolresponse.us/",
+      "email": null,
+      "phone": "770-435-5586",
+      "source_url": "https://www.capitolresponse.us/",
+      "field_sources": {
+        "website": "https://www.capitolresponse.us/",
+        "phone": "https://www.capitolresponse.us/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicalcomplianceservices.com",
+      "name": "McCauley & Associates, PC",
+      "website": "https://politicalcomplianceservices.com/",
+      "email": null,
+      "phone": "385-202-7284",
+      "source_url": "https://politicalcomplianceservices.com/",
+      "field_sources": {
+        "website": "https://politicalcomplianceservices.com/",
+        "phone": "https://politicalcomplianceservices.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:wardlawless.com",
+      "name": "Ward & Lawless LLC",
+      "website": "https://wardlawless.com/",
+      "email": null,
+      "phone": "888-658-8484",
+      "source_url": "https://wardlawless.com/",
+      "field_sources": {
+        "website": "https://wardlawless.com/",
+        "phone": "https://wardlawless.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:broghamercompliance.com",
+      "name": "Broghamer Compliance",
+      "website": "https://broghamercompliance.com/",
+      "email": "info@broghamerllc.com",
+      "phone": null,
+      "source_url": "https://broghamercompliance.com/",
+      "field_sources": {
+        "website": "https://broghamercompliance.com/",
+        "email": "https://broghamercompliance.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:qstreetcompliance.com",
+      "name": "Q Street Compliance, Inc.",
+      "website": "https://www.qstreetcompliance.com/",
+      "email": "info@qstreetcompliance.com",
+      "phone": null,
+      "source_url": "https://www.qstreetcompliance.com/",
+      "field_sources": {
+        "website": "https://www.qstreetcompliance.com/",
+        "email": "https://www.qstreetcompliance.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ferrenhallcompliance.com",
+      "name": "Ferrenhall Compliance LLC",
+      "website": "https://www.ferrenhallcompliance.com/",
+      "email": "info@ferrenhallcompliance.com",
+      "phone": null,
+      "source_url": "https://www.ferrenhallcompliance.com/",
+      "field_sources": {
+        "website": "https://www.ferrenhallcompliance.com/",
+        "email": "https://www.ferrenhallcompliance.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
