@@ -12758,6 +12758,134 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:fundraisermax.com",
+      "name": "FundraiserMax",
+      "website": "https://fundraisermax.com/features/call-time",
+      "email": "support@fundraisermax.com",
+      "phone": "888-712-3863",
+      "source_url": "https://fundraisermax.com/features/call-time",
+      "field_sources": {
+        "website": "https://fundraisermax.com/features/call-time",
+        "phone": "https://fundraisermax.com/features/call-time",
+        "email": "https://fundraisermax.com/features/call-time"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gulfpartyline.com",
+      "name": "Gulf Partyline Corporation",
+      "website": "https://www.gulfpartyline.com/solutions/fundraising",
+      "email": null,
+      "phone": "404-777-3921",
+      "source_url": "https://www.gulfpartyline.com/solutions/fundraising",
+      "field_sources": {
+        "website": "https://www.gulfpartyline.com/solutions/fundraising",
+        "phone": "https://www.gulfpartyline.com/solutions/fundraising"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:join.raisemore.app",
+      "name": "Raise More",
+      "website": "https://join.raisemore.app/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://join.raisemore.app/",
+      "field_sources": {
+        "website": "https://join.raisemore.app/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:raisethemoney.com",
+      "name": "Raise The Money, Inc.",
+      "website": "https://raisethemoney.com/politics",
+      "email": "info@raisethemoney.com",
+      "phone": "202-681-1733",
+      "source_url": "https://raisethemoney.com/politics",
+      "field_sources": {
+        "website": "https://raisethemoney.com/politics",
+        "phone": "https://raisethemoney.com/politics",
+        "email": "https://raisethemoney.com/politics"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:elitecardprocessing.com",
+      "name": "Elite Card Processing",
+      "website": "https://www.elitecardprocessing.com/political-accounts",
+      "email": null,
+      "phone": "877-415-8627",
+      "source_url": "https://www.elitecardprocessing.com/political-accounts",
+      "field_sources": {
+        "website": "https://www.elitecardprocessing.com/political-accounts",
+        "phone": "https://www.elitecardprocessing.com/political-accounts"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:verastly.com",
+      "name": "Verastly",
+      "website": "https://verastly.com/campaign/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://verastly.com/campaign/",
+      "field_sources": {
+        "website": "https://verastly.com/campaign/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bonfire.com",
+      "name": "Bonfire",
+      "website": "https://www.bonfire.com/fundraising/political/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.bonfire.com/fundraising/political/",
+      "field_sources": {
+        "website": "https://www.bonfire.com/fundraising/political/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:donormozo.com",
+      "name": "DonorMozo",
+      "website": "https://donormozo.com/fundraising-for-political-campaigns/",
+      "email": "hello@donormozo.com",
+      "phone": "925-255-0999",
+      "source_url": "https://donormozo.com/fundraising-for-political-campaigns/",
+      "field_sources": {
+        "website": "https://donormozo.com/fundraising-for-political-campaigns/",
+        "phone": "https://donormozo.com/fundraising-for-political-campaigns/",
+        "email": "https://donormozo.com/fundraising-for-political-campaigns/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
