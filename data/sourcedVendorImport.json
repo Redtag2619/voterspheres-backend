@@ -11105,6 +11105,130 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:landmarkcommunications.net",
+      "name": "Landmark Communications, Inc.",
+      "website": "https://landmarkcommunications.net/about-us/",
+      "email": null,
+      "phone": "770-813-1000",
+      "source_url": "https://landmarkcommunications.net/about-us/",
+      "field_sources": {
+        "website": "https://landmarkcommunications.net/about-us/",
+        "phone": "https://landmarkcommunications.net/about-us/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:propitiousllc.com",
+      "name": "Propitious LLC",
+      "website": "https://www.propitiousllc.com/",
+      "email": null,
+      "phone": "678-232-7889",
+      "source_url": "https://www.propitiousllc.com/",
+      "field_sources": {
+        "website": "https://www.propitiousllc.com/",
+        "phone": "https://www.propitiousllc.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:robertmorrisgroup.com",
+      "name": "The Robert Morris Group",
+      "website": "https://robertmorrisgroup.com/",
+      "email": "info@robertmorrisgroup.com",
+      "phone": "202-213-1159",
+      "source_url": "https://robertmorrisgroup.com/",
+      "field_sources": {
+        "website": "https://robertmorrisgroup.com/",
+        "phone": "https://robertmorrisgroup.com/",
+        "email": "https://robertmorrisgroup.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:grassrootslab.com",
+      "name": "GrassrootsLab",
+      "website": "https://www.grassrootslab.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.grassrootslab.com/",
+      "field_sources": {
+        "website": "https://www.grassrootslab.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:vipiconsulting.com",
+      "name": "VIPI Consulting",
+      "website": "https://www.vipiconsulting.com/services",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.vipiconsulting.com/services",
+      "field_sources": {
+        "website": "https://www.vipiconsulting.com/services"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:localcampaignpros.com",
+      "name": "Local Campaign Pros",
+      "website": "https://www.localcampaignpros.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.localcampaignpros.com/",
+      "field_sources": {
+        "website": "https://www.localcampaignpros.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:amplifypublicaffairs.com",
+      "name": "Amplify Public Affairs",
+      "website": "https://www.amplifypublicaffairs.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.amplifypublicaffairs.com/",
+      "field_sources": {
+        "website": "https://www.amplifypublicaffairs.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:engage-strategies.com",
+      "name": "Engage Strategies",
+      "website": "https://www.engage-strategies.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.engage-strategies.com/",
+      "field_sources": {
+        "website": "https://www.engage-strategies.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
