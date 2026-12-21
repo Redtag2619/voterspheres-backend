@@ -11611,6 +11611,139 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:northstaropinion.com",
+      "name": "North Star Opinion Research",
+      "website": "https://www.northstaropinion.com/about/",
+      "email": "info@northstaropinion.com",
+      "phone": "703-836-7666",
+      "source_url": "https://www.northstaropinion.com/about/",
+      "field_sources": {
+        "website": "https://www.northstaropinion.com/about/",
+        "phone": "https://www.northstaropinion.com/about/",
+        "email": "https://www.northstaropinion.com/about/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:meetingst.com",
+      "name": "Meeting Street Insights",
+      "website": "https://meetingst.com/services/",
+      "email": "info@meetingst.com",
+      "phone": "703-980-3171",
+      "source_url": "https://meetingst.com/services/",
+      "field_sources": {
+        "website": "https://meetingst.com/services/",
+        "phone": "https://meetingst.com/services/",
+        "email": "https://meetingst.com/services/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:americanpulse.us",
+      "name": "American Pulse",
+      "website": "https://www.americanpulse.us/",
+      "email": null,
+      "phone": "202-929-4452",
+      "source_url": "https://www.americanpulse.us/",
+      "field_sources": {
+        "website": "https://www.americanpulse.us/",
+        "phone": "https://www.americanpulse.us/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gallowayresearch.com",
+      "name": "Galloway Research Service, Inc.",
+      "website": "https://www.gallowayresearch.com/research/voter-research",
+      "email": "info@gallowayresearch.com",
+      "phone": null,
+      "source_url": "https://www.gallowayresearch.com/research/voter-research",
+      "field_sources": {
+        "website": "https://www.gallowayresearch.com/research/voter-research",
+        "email": "https://www.gallowayresearch.com/research/voter-research"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:victoriaresearch.com",
+      "name": "Victoria Research & Consulting",
+      "website": "https://www.victoriaresearch.com/",
+      "email": "info@victoriaresearch.com",
+      "phone": "240-893-5487",
+      "source_url": "https://www.victoriaresearch.com/",
+      "field_sources": {
+        "website": "https://www.victoriaresearch.com/",
+        "phone": "https://www.victoriaresearch.com/",
+        "email": "https://www.victoriaresearch.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:arcinsights.com",
+      "name": "Arc Insights",
+      "website": "https://www.arcinsights.com/about",
+      "email": "info@arcinsights.com",
+      "phone": null,
+      "source_url": "https://www.arcinsights.com/about",
+      "field_sources": {
+        "website": "https://www.arcinsights.com/about",
+        "email": "https://www.arcinsights.com/about"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:fallonresearch.com",
+      "name": "Fallon Research & Communications, Inc.",
+      "website": "https://fallonresearch.com/about-us",
+      "email": "info@fallonresearch.com",
+      "phone": "614-341-7005",
+      "source_url": "https://fallonresearch.com/about-us",
+      "field_sources": {
+        "website": "https://fallonresearch.com/about-us",
+        "phone": "https://fallonresearch.com/about-us",
+        "email": "https://fallonresearch.com/about-us"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:hickmananalytics.com",
+      "name": "Hickman Analytics",
+      "website": "https://www.hickmananalytics.com/",
+      "email": "info@hickmananalytics.com",
+      "phone": "202-851-4747",
+      "source_url": "https://www.hickmananalytics.com/",
+      "field_sources": {
+        "website": "https://www.hickmananalytics.com/",
+        "phone": "https://www.hickmananalytics.com/",
+        "email": "https://www.hickmananalytics.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
