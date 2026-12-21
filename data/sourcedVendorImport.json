@@ -10981,6 +10981,130 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:cmastrategies.com",
+      "name": "CMA Strategies, Inc.",
+      "website": "https://www.cmastrategies.com/about-us",
+      "email": null,
+      "phone": "405-236-0971",
+      "source_url": "https://www.cmastrategies.com/about-us",
+      "field_sources": {
+        "website": "https://www.cmastrategies.com/about-us",
+        "phone": "https://www.cmastrategies.com/about-us"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ascendaction.com",
+      "name": "Ascend Action",
+      "website": "https://www.ascendaction.com/contact-us",
+      "email": null,
+      "phone": "580-775-4349",
+      "source_url": "https://www.ascendaction.com/contact-us",
+      "field_sources": {
+        "website": "https://www.ascendaction.com/contact-us",
+        "phone": "https://www.ascendaction.com/contact-us"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:camppolitical.com",
+      "name": "CAMP",
+      "website": "https://camppolitical.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://camppolitical.com/",
+      "field_sources": {
+        "website": "https://camppolitical.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:equippedmarketing.com",
+      "name": "Equipped Marketing",
+      "website": "https://equippedmarketing.com/services/political-services/",
+      "email": null,
+      "phone": "405-757-1838",
+      "source_url": "https://equippedmarketing.com/services/political-services/",
+      "field_sources": {
+        "website": "https://equippedmarketing.com/services/political-services/",
+        "phone": "https://equippedmarketing.com/services/political-services/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:michaelcookconsulting.com",
+      "name": "Cook Consulting",
+      "website": "https://michaelcookconsulting.com/about-us",
+      "email": null,
+      "phone": null,
+      "source_url": "https://michaelcookconsulting.com/about-us",
+      "field_sources": {
+        "website": "https://michaelcookconsulting.com/about-us"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:kcstrategies.com",
+      "name": "KC Strategies",
+      "website": "https://kcstrategies.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://kcstrategies.com/",
+      "field_sources": {
+        "website": "https://kcstrategies.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:quicksilverscc.com",
+      "name": "QuickSilver SCC Consulting",
+      "website": "https://quicksilverscc.com/",
+      "email": null,
+      "phone": "408-256-3408",
+      "source_url": "https://quicksilverscc.com/",
+      "field_sources": {
+        "website": "https://quicksilverscc.com/",
+        "phone": "https://quicksilverscc.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:storefrontpolitical.com",
+      "name": "Storefront Political Media",
+      "website": "https://storefrontpolitical.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://storefrontpolitical.com/",
+      "field_sources": {
+        "website": "https://storefrontpolitical.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
