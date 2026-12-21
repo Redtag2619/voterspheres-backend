@@ -11869,6 +11869,138 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:aimonline.us",
+      "name": "American Information Marketing, LLC",
+      "website": "https://www.aimonline.us/",
+      "email": null,
+      "phone": "866-365-8683",
+      "source_url": "https://www.aimonline.us/",
+      "field_sources": {
+        "website": "https://www.aimonline.us/",
+        "phone": "https://www.aimonline.us/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:keystonedatastrategies.com",
+      "name": "Keystone Data Strategies, LLC",
+      "website": "https://www.keystonedatastrategies.com/",
+      "email": "info@keystonedatastrategies.com",
+      "phone": null,
+      "source_url": "https://www.keystonedatastrategies.com/",
+      "field_sources": {
+        "website": "https://www.keystonedatastrategies.com/",
+        "email": "https://www.keystonedatastrategies.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicalcomms.com",
+      "name": "Political Comms",
+      "website": "https://politicalcomms.com/data/",
+      "email": null,
+      "phone": "202-990-1127",
+      "source_url": "https://politicalcomms.com/data/",
+      "field_sources": {
+        "website": "https://politicalcomms.com/data/",
+        "phone": "https://politicalcomms.com/data/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:datazapp.com",
+      "name": "DataZapp",
+      "website": "https://www.datazapp.com/voter-political-marketing-data/",
+      "email": null,
+      "phone": "888-374-3282",
+      "source_url": "https://www.datazapp.com/voter-political-marketing-data/",
+      "field_sources": {
+        "website": "https://www.datazapp.com/voter-political-marketing-data/",
+        "phone": "https://www.datazapp.com/voter-political-marketing-data/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:voterping.com",
+      "name": "VoterPing",
+      "website": "https://voterping.com/voter-data-services",
+      "email": "info@voterping.com",
+      "phone": "771-233-5300",
+      "source_url": "https://voterping.com/voter-data-services",
+      "field_sources": {
+        "website": "https://voterping.com/voter-data-services",
+        "phone": "https://voterping.com/voter-data-services",
+        "email": "https://voterping.com/voter-data-services"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:prospectsinfluential.com",
+      "name": "Prospects Influential",
+      "website": "https://www.prospectsinfluential.com/registered-voters-mailing-list/",
+      "email": "info@pilists.com",
+      "phone": "800-352-2282",
+      "source_url": "https://www.prospectsinfluential.com/registered-voters-mailing-list/",
+      "field_sources": {
+        "website": "https://www.prospectsinfluential.com/registered-voters-mailing-list/",
+        "phone": "https://www.prospectsinfluential.com/registered-voters-mailing-list/",
+        "email": "https://www.prospectsinfluential.com/registered-voters-mailing-list/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gravismarketing.com",
+      "name": "Gravis Marketing",
+      "website": "https://gravismarketing.com/service/voter-data-lists/",
+      "email": "sales@gravismarketing.com",
+      "phone": "800-371-3129",
+      "source_url": "https://gravismarketing.com/service/voter-data-lists/",
+      "field_sources": {
+        "website": "https://gravismarketing.com/service/voter-data-lists/",
+        "phone": "https://gravismarketing.com/service/voter-data-lists/",
+        "email": "https://gravismarketing.com/service/voter-data-lists/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:beyondvoterlists.com",
+      "name": "Beyond Voter Lists (AccuList, Inc.)",
+      "website": "https://www.beyondvoterlists.com/",
+      "email": "sales@beyondvoterlists.com",
+      "phone": "877-445-4787",
+      "source_url": "https://www.beyondvoterlists.com/",
+      "field_sources": {
+        "website": "https://www.beyondvoterlists.com/",
+        "phone": "https://www.beyondvoterlists.com/",
+        "email": "https://www.beyondvoterlists.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
