@@ -1,5 +1,4 @@
 import {readFileSync,writeFileSync,mkdtempSync} from 'node:fs';
-import {createRequire} from 'node:module';
 import {resolve,join} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {tmpdir} from 'node:os';
@@ -11,13 +10,48 @@ const m=validateSourcedVendorManifest(JSON.parse(readFileSync('data/sourcedVendo
 const evidence=JSON.parse(readFileSync(args.find(a=>a.startsWith('--evidence='))?.slice(11)??new URL('./evidence.json',import.meta.url),'utf8').replace(/^\uFEFF/,''));
 let rows=null;
 if(args.includes('--database')){
-  if(!process.env.DATABASE_URL)throw Error('DATABASE_URL must be set in the backend environment.');
-  const {Client}=createRequire(resolve('package.json'))('pg');
-  const client=new Client({connectionString:process.env.DATABASE_URL,connectionTimeoutMillis:8000,application_name:'vendor_coverage_readonly'});
-  try {await client.connect();rows=await readInventory(client,m);}
-  catch(e){throw Error('Read-only inventory unavailable. Check connection and SELECT permission. Code '+(e.code??'unknown'));}
-  finally{await client.end();}
+  let pool, client, stage = "load backend pool";
+
+  try {
+    const db = await import(
+      pathToFileURL(resolve("db/pool.js"))
+    );
+
+    pool = db.pool ?? db.default?.pool ?? db.default;
+
+    if (typeof pool?.connect !== "function") {
+      throw Error("Backend pool unavailable");
+    }
+
+    stage = "connect";
+    client = await pool.connect();
+
+    stage = "read inventory";
+    rows = await readInventory(client, m);
+
+  } catch (e) {
+    const code = /^[A-Z0-9_]{1,40}$/.test(e.code ?? "")
+      ? e.code
+      : "unknown";
+
+    const hint = /no encryption|ssl off|ssl required|tls required/i.test(e.message)
+      ? " Check TLS requirements."
+      : "";
+
+    throw Error(
+      "Read-only audit failed at " + stage +
+      " (" + code + ")." + hint
+    );
+
+  } finally {
+    try {
+      client?.release(true);
+    } finally {
+      await pool?.end?.();
+    }
+  }
 }
+
 const r=audit(m,evidence,rows);
 console.log(JSON.stringify(r.summary,null,2));
 if(!args.includes('--summary')){
