@@ -9821,6 +9821,139 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:winmarketing.net",
+      "name": "Win Marketing",
+      "website": "https://www.winmarketing.net/",
+      "email": "info@winmarketing.com",
+      "phone": "630-833-5100",
+      "source_url": "https://www.winmarketing.net/",
+      "field_sources": {
+        "website": "https://www.winmarketing.net/",
+        "phone": "https://www.winmarketing.net/",
+        "email": "https://www.winmarketing.net/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:blueravencampaigns.com",
+      "name": "Blue Raven Campaigns",
+      "website": "https://www.blueravencampaigns.com/",
+      "email": "info@blueravencampaigns.com",
+      "phone": null,
+      "source_url": "https://www.blueravencampaigns.com/",
+      "field_sources": {
+        "website": "https://www.blueravencampaigns.com/",
+        "email": "https://www.blueravencampaigns.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:trifectacampaigns.org",
+      "name": "Trifecta Campaigns",
+      "website": "https://trifectacampaigns.org/",
+      "email": "info@trifectacampaigns.org",
+      "phone": null,
+      "source_url": "https://trifectacampaigns.org/",
+      "field_sources": {
+        "website": "https://trifectacampaigns.org/",
+        "email": "https://trifectacampaigns.org/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:brightlinecomms.com",
+      "name": "BrightLine Communications",
+      "website": "https://www.brightlinecomms.com/",
+      "email": "info@brightlinecomms.com",
+      "phone": null,
+      "source_url": "https://www.brightlinecomms.com/",
+      "field_sources": {
+        "website": "https://www.brightlinecomms.com/",
+        "email": "https://www.brightlinecomms.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mammothmg.com",
+      "name": "Mammoth Marketing Group",
+      "website": "https://www.mammothmg.com/what-we-do/",
+      "email": "info@mammothmg.com",
+      "phone": "713-515-3857",
+      "source_url": "https://www.mammothmg.com/what-we-do/",
+      "field_sources": {
+        "website": "https://www.mammothmg.com/what-we-do/",
+        "phone": "https://www.mammothmg.com/what-we-do/",
+        "email": "https://www.mammothmg.com/what-we-do/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:patriotstrategies.com",
+      "name": "Patriot Strategies",
+      "website": "https://www.patriotstrategies.com/about/presidents-message",
+      "email": "info@patriotstrategies.com",
+      "phone": "888-943-8728",
+      "source_url": "https://www.patriotstrategies.com/about/presidents-message",
+      "field_sources": {
+        "website": "https://www.patriotstrategies.com/about/presidents-message",
+        "phone": "https://www.patriotstrategies.com/about/presidents-message",
+        "email": "https://www.patriotstrategies.com/about/presidents-message"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:tbhstrategies.com",
+      "name": "TBH Strategies",
+      "website": "https://www.tbhstrategies.com/political-consultants",
+      "email": "info@tbhstrategies.com",
+      "phone": "219-263-8754",
+      "source_url": "https://www.tbhstrategies.com/political-consultants",
+      "field_sources": {
+        "website": "https://www.tbhstrategies.com/political-consultants",
+        "phone": "https://www.tbhstrategies.com/political-consultants",
+        "email": "https://www.tbhstrategies.com/political-consultants"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:theresolute.group",
+      "name": "The Resolute Group",
+      "website": "https://theresolute.group/",
+      "email": "info@theresolute.group",
+      "phone": "602-402-1238",
+      "source_url": "https://theresolute.group/",
+      "field_sources": {
+        "website": "https://theresolute.group/",
+        "phone": "https://theresolute.group/",
+        "email": "https://theresolute.group/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
