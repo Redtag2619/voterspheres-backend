@@ -9556,6 +9556,135 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:muelrathpublicaffairs.com",
+      "name": "Muelrath Public Affairs",
+      "website": "https://www.muelrathpublicaffairs.com/political-consultant/",
+      "email": null,
+      "phone": "707-542-4078",
+      "source_url": "https://www.muelrathpublicaffairs.com/political-consultant/",
+      "field_sources": {
+        "website": "https://www.muelrathpublicaffairs.com/political-consultant/",
+        "phone": "https://www.muelrathpublicaffairs.com/political-consultant/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sstflorida.com",
+      "name": "Strategic Solutions of Florida",
+      "website": "https://sstflorida.com/",
+      "email": "info@sstflorida.com",
+      "phone": "813-690-2727",
+      "source_url": "https://sstflorida.com/",
+      "field_sources": {
+        "website": "https://sstflorida.com/",
+        "phone": "https://sstflorida.com/",
+        "email": "https://sstflorida.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:edgecommunicationsllc.com",
+      "name": "EDGE Communications, LLC",
+      "website": "https://edgecommunicationsllc.com/",
+      "email": null,
+      "phone": "786-762-4990",
+      "source_url": "https://edgecommunicationsllc.com/",
+      "field_sources": {
+        "website": "https://edgecommunicationsllc.com/",
+        "phone": "https://edgecommunicationsllc.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ignite-strategies.com",
+      "name": "Ignite Strategies",
+      "website": "https://ignite-strategies.com/",
+      "email": null,
+      "phone": "717-963-7163",
+      "source_url": "https://ignite-strategies.com/",
+      "field_sources": {
+        "website": "https://ignite-strategies.com/",
+        "phone": "https://ignite-strategies.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:eagleconsult.com",
+      "name": "Eagle Consult",
+      "website": "https://eagleconsult.com/",
+      "email": null,
+      "phone": "717-574-6674",
+      "source_url": "https://eagleconsult.com/",
+      "field_sources": {
+        "website": "https://eagleconsult.com/",
+        "phone": "https://eagleconsult.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gencostrategies.com",
+      "name": "Genco Strategies",
+      "website": "https://gencostrategies.com/",
+      "email": null,
+      "phone": "512-270-9636",
+      "source_url": "https://gencostrategies.com/",
+      "field_sources": {
+        "website": "https://gencostrategies.com/",
+        "phone": "https://gencostrategies.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:flagshipcampaigns.com",
+      "name": "Flagship Campaigns LLC",
+      "website": "https://flagshipcampaigns.com/",
+      "email": null,
+      "phone": "210-908-7637",
+      "source_url": "https://flagshipcampaigns.com/",
+      "field_sources": {
+        "website": "https://flagshipcampaigns.com/",
+        "phone": "https://flagshipcampaigns.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:campaign-impact.com",
+      "name": "Campaign Impact",
+      "website": "https://www.campaign-impact.com/",
+      "email": "info@campaign-impact.com",
+      "phone": null,
+      "source_url": "https://www.campaign-impact.com/",
+      "field_sources": {
+        "website": "https://www.campaign-impact.com/",
+        "email": "https://www.campaign-impact.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
