@@ -9954,6 +9954,139 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:capenconsulting.com",
+      "name": "Capen Consulting",
+      "website": "https://www.capenconsulting.com/political-consulting",
+      "email": "info@capenconsulting.com",
+      "phone": null,
+      "source_url": "https://www.capenconsulting.com/political-consulting",
+      "field_sources": {
+        "website": "https://www.capenconsulting.com/political-consulting",
+        "email": "https://www.capenconsulting.com/political-consulting"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:argo.us",
+      "name": "Argo Strategies",
+      "website": "https://www.argo.us/",
+      "email": "info@argo.us",
+      "phone": "206-745-2010",
+      "source_url": "https://www.argo.us/",
+      "field_sources": {
+        "website": "https://www.argo.us/",
+        "phone": "https://www.argo.us/",
+        "email": "https://www.argo.us/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:newmedianw.com",
+      "name": "New Media Northwest",
+      "website": "https://newmedianw.com/",
+      "email": "info@newmedianw.com",
+      "phone": "503-763-0400",
+      "source_url": "https://newmedianw.com/",
+      "field_sources": {
+        "website": "https://newmedianw.com/",
+        "phone": "https://newmedianw.com/",
+        "email": "https://newmedianw.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:tholanderconsulting.com",
+      "name": "Tholander Consulting",
+      "website": "https://www.tholanderconsulting.com/services",
+      "email": "info@tholanderconsulting.com",
+      "phone": "530-524-1651",
+      "source_url": "https://www.tholanderconsulting.com/services",
+      "field_sources": {
+        "website": "https://www.tholanderconsulting.com/services",
+        "phone": "https://www.tholanderconsulting.com/services",
+        "email": "https://www.tholanderconsulting.com/services"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:585mediapartners.com",
+      "name": "585 Media Partners",
+      "website": "https://585mediapartners.com/",
+      "email": "info@585mediapartners.com",
+      "phone": null,
+      "source_url": "https://585mediapartners.com/",
+      "field_sources": {
+        "website": "https://585mediapartners.com/",
+        "email": "https://585mediapartners.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:southernmajority.com",
+      "name": "Southern Majority",
+      "website": "https://www.southernmajority.com/what-we-do",
+      "email": "info@southernmajority.com",
+      "phone": "478-747-7450",
+      "source_url": "https://www.southernmajority.com/what-we-do",
+      "field_sources": {
+        "website": "https://www.southernmajority.com/what-we-do",
+        "phone": "https://www.southernmajority.com/what-we-do",
+        "email": "https://www.southernmajority.com/what-we-do"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:impactpolitics.com",
+      "name": "Impact Politics",
+      "website": "https://impactpolitics.com/services/",
+      "email": "info@impactpolitics.com",
+      "phone": "202-503-4402",
+      "source_url": "https://impactpolitics.com/services/",
+      "field_sources": {
+        "website": "https://impactpolitics.com/services/",
+        "phone": "https://impactpolitics.com/services/",
+        "email": "https://impactpolitics.com/services/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:lstrategies.org",
+      "name": "L-Strategies",
+      "website": "https://lstrategies.org/",
+      "email": "info@lstrategies.org",
+      "phone": null,
+      "source_url": "https://lstrategies.org/",
+      "field_sources": {
+        "website": "https://lstrategies.org/",
+        "email": "https://lstrategies.org/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
