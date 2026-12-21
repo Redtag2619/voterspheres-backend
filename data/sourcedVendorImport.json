@@ -11744,6 +11744,131 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:hartresearch.com",
+      "name": "Hart Research",
+      "website": "https://hartresearch.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://hartresearch.com/",
+      "field_sources": {
+        "website": "https://hartresearch.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mason-dixon.com",
+      "name": "Mason-Dixon Polling & Strategy",
+      "website": "https://mason-dixon.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://mason-dixon.com/",
+      "field_sources": {
+        "website": "https://mason-dixon.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:hoffmanresearchgroup.com",
+      "name": "The Hoffman Research Group",
+      "website": "https://hoffmanresearchgroup.com/",
+      "email": null,
+      "phone": "503-257-0101",
+      "source_url": "https://hoffmanresearchgroup.com/",
+      "field_sources": {
+        "website": "https://hoffmanresearchgroup.com/",
+        "phone": "https://hoffmanresearchgroup.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:peakinsights.com",
+      "name": "Peak Insights",
+      "website": "https://peakinsights.com/",
+      "email": null,
+      "phone": "866-411-4888",
+      "source_url": "https://peakinsights.com/",
+      "field_sources": {
+        "website": "https://peakinsights.com/",
+        "phone": "https://peakinsights.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:i-360.com",
+      "name": "i360",
+      "website": "https://www.i-360.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.i-360.com/",
+      "field_sources": {
+        "website": "https://www.i-360.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicaldata.com",
+      "name": "Political Data Intelligence (PDI)",
+      "website": "https://politicaldata.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://politicaldata.com/",
+      "field_sources": {
+        "website": "https://politicaldata.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:thedatatrust.com",
+      "name": "Data Trust",
+      "website": "https://thedatatrust.com/",
+      "email": null,
+      "phone": "202-733-5235",
+      "source_url": "https://thedatatrust.com/",
+      "field_sources": {
+        "website": "https://thedatatrust.com/",
+        "phone": "https://thedatatrust.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:amerilist.com",
+      "name": "AmeriList",
+      "website": "https://www.amerilist.com/registered-voters-data",
+      "email": "info@amerilist.com",
+      "phone": "800-457-2899",
+      "source_url": "https://www.amerilist.com/registered-voters-data",
+      "field_sources": {
+        "website": "https://www.amerilist.com/registered-voters-data",
+        "phone": "https://www.amerilist.com/registered-voters-data",
+        "email": "https://www.amerilist.com/registered-voters-data"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
