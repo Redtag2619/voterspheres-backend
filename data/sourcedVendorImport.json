@@ -11354,6 +11354,133 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dadianconsulting.com",
+      "name": "Dadian & Associates, Inc.",
+      "website": "https://www.dadianconsulting.com/services/",
+      "email": null,
+      "phone": "619-702-2095",
+      "source_url": "https://www.dadianconsulting.com/services/",
+      "field_sources": {
+        "website": "https://www.dadianconsulting.com/services/",
+        "phone": "https://www.dadianconsulting.com/services/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sweeneycampaigns.com",
+      "name": "Sweeney Campaigns",
+      "website": "https://sweeneycampaigns.com/",
+      "email": "info@sweeneycampaigns.com",
+      "phone": "914-588-5258",
+      "source_url": "https://sweeneycampaigns.com/",
+      "field_sources": {
+        "website": "https://sweeneycampaigns.com/",
+        "phone": "https://sweeneycampaigns.com/",
+        "email": "https://sweeneycampaigns.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ballotandbridge.com",
+      "name": "Ballot & Bridge",
+      "website": "https://ballotandbridge.com/",
+      "email": "info@ballotandbridge.com",
+      "phone": "307-352-5719",
+      "source_url": "https://ballotandbridge.com/",
+      "field_sources": {
+        "website": "https://ballotandbridge.com/",
+        "phone": "https://ballotandbridge.com/",
+        "email": "https://ballotandbridge.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:compassadvocacy.com",
+      "name": "Compass Public Relations",
+      "website": "https://www.compassadvocacy.com/grassroots-campaign-management/",
+      "email": "compass@compassadvocacy.com",
+      "phone": "443-343-7143",
+      "source_url": "https://www.compassadvocacy.com/grassroots-campaign-management/",
+      "field_sources": {
+        "website": "https://www.compassadvocacy.com/grassroots-campaign-management/",
+        "phone": "https://www.compassadvocacy.com/grassroots-campaign-management/",
+        "email": "https://www.compassadvocacy.com/grassroots-campaign-management/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:praxispolitical.com",
+      "name": "Praxis Political",
+      "website": "https://www.praxispolitical.com/campaigns_candidates/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.praxispolitical.com/campaigns_candidates/",
+      "field_sources": {
+        "website": "https://www.praxispolitical.com/campaigns_candidates/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:midwestcommunicationsgroup.com",
+      "name": "Midwest Communications Group",
+      "website": "https://midwestcommunicationsgroup.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://midwestcommunicationsgroup.com/",
+      "field_sources": {
+        "website": "https://midwestcommunicationsgroup.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:enwrightrimes.com",
+      "name": "Enwright Rimes",
+      "website": "https://www.enwrightrimes.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.enwrightrimes.com/",
+      "field_sources": {
+        "website": "https://www.enwrightrimes.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:vespiapartners.com",
+      "name": "Vespia Partners",
+      "website": "https://www.vespiapartners.com/about/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.vespiapartners.com/about/",
+      "field_sources": {
+        "website": "https://www.vespiapartners.com/about/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
