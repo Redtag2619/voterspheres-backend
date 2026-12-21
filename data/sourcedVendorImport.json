@@ -9293,6 +9293,138 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:earlyexpress.com",
+      "name": "Early Express",
+      "website": "https://www.earlyexpress.com/political",
+      "email": "info@earlyexpress.com",
+      "phone": "937-223-5801",
+      "source_url": "https://www.earlyexpress.com/political",
+      "field_sources": {
+        "website": "https://www.earlyexpress.com/political",
+        "phone": "https://www.earlyexpress.com/political",
+        "email": "https://www.earlyexpress.com/political"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:preferreddirect.com",
+      "name": "Preferred Direct",
+      "website": "https://www.preferreddirect.com/industries-served/political-campaign-mail-printing-services/",
+      "email": null,
+      "phone": "833-425-7007",
+      "source_url": "https://www.preferreddirect.com/industries-served/political-campaign-mail-printing-services/",
+      "field_sources": {
+        "website": "https://www.preferreddirect.com/industries-served/political-campaign-mail-printing-services/",
+        "phone": "https://www.preferreddirect.com/industries-served/political-campaign-mail-printing-services/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:eliteprintingonline.com",
+      "name": "Elite Printing",
+      "website": "https://www.eliteprintingonline.com/servicecenter/products_services.html/title/political-campaign-materials",
+      "email": null,
+      "phone": "561-969-9999",
+      "source_url": "https://www.eliteprintingonline.com/servicecenter/products_services.html/title/political-campaign-materials",
+      "field_sources": {
+        "website": "https://www.eliteprintingonline.com/servicecenter/products_services.html/title/political-campaign-materials",
+        "phone": "https://www.eliteprintingonline.com/servicecenter/products_services.html/title/political-campaign-materials"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printitplus.com",
+      "name": "Print It Plus",
+      "website": "https://printitplus.com/services/political-campaign-materials",
+      "email": "info@printitplus.com",
+      "phone": "561-790-0884",
+      "source_url": "https://printitplus.com/services/political-campaign-materials",
+      "field_sources": {
+        "website": "https://printitplus.com/services/political-campaign-materials",
+        "phone": "https://printitplus.com/services/political-campaign-materials",
+        "email": "https://printitplus.com/services/political-campaign-materials"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sirspeedy.com",
+      "name": "Sir Speedy New Orleans",
+      "website": "https://www.sirspeedy.com/neworleansla040/products-services/industry-specific/political",
+      "email": null,
+      "phone": "504-586-9812",
+      "source_url": "https://www.sirspeedy.com/neworleansla040/products-services/industry-specific/political",
+      "field_sources": {
+        "website": "https://www.sirspeedy.com/neworleansla040/products-services/industry-specific/political",
+        "phone": "https://www.sirspeedy.com/neworleansla040/products-services/industry-specific/political"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:peliton.com",
+      "name": "Peliton",
+      "website": "https://www.peliton.com/CampaignSigns.html",
+      "email": "screenprinting@peliton.com",
+      "phone": "229-247-1269",
+      "source_url": "https://www.peliton.com/CampaignSigns.html",
+      "field_sources": {
+        "website": "https://www.peliton.com/CampaignSigns.html",
+        "phone": "https://www.peliton.com/CampaignSigns.html",
+        "email": "https://www.peliton.com/CampaignSigns.html"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sprint2print.com",
+      "name": "Sprint2Print",
+      "website": "https://sprint2print.com/campaign-printing/",
+      "email": null,
+      "phone": "713-681-9000",
+      "source_url": "https://sprint2print.com/campaign-printing/",
+      "field_sources": {
+        "website": "https://sprint2print.com/campaign-printing/",
+        "phone": "https://sprint2print.com/campaign-printing/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:capitolpromotions.com",
+      "name": "Capitol Promotions",
+      "website": "https://www.capitolpromotions.com/",
+      "email": "info@capitolpromotions.com",
+      "phone": "800-884-3024",
+      "source_url": "https://www.capitolpromotions.com/",
+      "field_sources": {
+        "website": "https://www.capitolpromotions.com/",
+        "phone": "https://www.capitolpromotions.com/",
+        "email": "https://www.capitolpromotions.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
