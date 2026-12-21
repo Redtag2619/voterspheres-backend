@@ -12625,6 +12625,139 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:advainc.com",
+      "name": "Advantage Inc.",
+      "website": "https://advainc.com/political-elections/",
+      "email": null,
+      "phone": "703-524-1565",
+      "source_url": "https://advainc.com/political-elections/",
+      "field_sources": {
+        "website": "https://advainc.com/political-elections/",
+        "phone": "https://advainc.com/political-elections/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:visibletrends.com",
+      "name": "Double A Solutions LLC (Visible Trends)",
+      "website": "https://www.visibletrends.com/",
+      "email": "sales@visibletrends.com",
+      "phone": "419-464-9886",
+      "source_url": "https://www.visibletrends.com/",
+      "field_sources": {
+        "website": "https://www.visibletrends.com/",
+        "phone": "https://www.visibletrends.com/",
+        "email": "https://www.visibletrends.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:foresight365.com",
+      "name": "Foresight",
+      "website": "https://foresight365.com/political-services/",
+      "email": "sales@foresight365.com",
+      "phone": "813-333-2333",
+      "source_url": "https://foresight365.com/political-services/",
+      "field_sources": {
+        "website": "https://foresight365.com/political-services/",
+        "phone": "https://foresight365.com/political-services/",
+        "email": "https://foresight365.com/political-services/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:idctechnologies.com",
+      "name": "IDC Technologies",
+      "website": "https://www.idctechnologies.com/services/political-call-center-services",
+      "email": "info@idctechnologies.com",
+      "phone": null,
+      "source_url": "https://www.idctechnologies.com/services/political-call-center-services",
+      "field_sources": {
+        "website": "https://www.idctechnologies.com/services/political-call-center-services",
+        "email": "https://www.idctechnologies.com/services/political-call-center-services"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:robotalker.com",
+      "name": "RoboTalker",
+      "website": "https://robotalker.com/political-phone-calls",
+      "email": "info@robotalker.com",
+      "phone": "954-320-6484",
+      "source_url": "https://robotalker.com/political-phone-calls",
+      "field_sources": {
+        "website": "https://robotalker.com/political-phone-calls",
+        "phone": "https://robotalker.com/political-phone-calls",
+        "email": "https://robotalker.com/political-phone-calls"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:voterphones.com",
+      "name": "Voter Phones",
+      "website": "https://www.voterphones.com/",
+      "email": null,
+      "phone": "202-299-4191",
+      "source_url": "https://www.voterphones.com/",
+      "field_sources": {
+        "website": "https://www.voterphones.com/",
+        "phone": "https://www.voterphones.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ammpolitical.com",
+      "name": "AMM Political Strategies",
+      "website": "https://www.ammpolitical.com/",
+      "email": "team@ammpolitical.com",
+      "phone": "817-780-0800",
+      "source_url": "https://www.ammpolitical.com/",
+      "field_sources": {
+        "website": "https://www.ammpolitical.com/",
+        "phone": "https://www.ammpolitical.com/",
+        "email": "https://www.ammpolitical.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:atc-technology.com",
+      "name": "ATC Service Solutions",
+      "website": "https://atc-technology.com/live-calling",
+      "email": "info@atc-technology.com",
+      "phone": "866-370-0994",
+      "source_url": "https://atc-technology.com/live-calling",
+      "field_sources": {
+        "website": "https://atc-technology.com/live-calling",
+        "phone": "https://atc-technology.com/live-calling",
+        "email": "https://atc-technology.com/live-calling"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
