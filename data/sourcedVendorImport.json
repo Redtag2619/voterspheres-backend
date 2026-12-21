@@ -12001,6 +12001,132 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:leidosiq.com",
+      "name": "Leidos Digital Solutions, Inc.",
+      "website": "https://leidosiq.com/voter-data/",
+      "email": null,
+      "phone": "703-206-0030",
+      "source_url": "https://leidosiq.com/voter-data/",
+      "field_sources": {
+        "website": "https://leidosiq.com/voter-data/",
+        "phone": "https://leidosiq.com/voter-data/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:melissa.com",
+      "name": "Melissa",
+      "website": "https://www.melissa.com/direct/get-out-the-vote",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.melissa.com/direct/get-out-the-vote",
+      "field_sources": {
+        "website": "https://www.melissa.com/direct/get-out-the-vote"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:primetimelists.com",
+      "name": "Prime Time Lists",
+      "website": "https://www.primetimelists.com/voter-lists",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.primetimelists.com/voter-lists",
+      "field_sources": {
+        "website": "https://www.primetimelists.com/voter-lists"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:campaignsidekick.vote",
+      "name": "Campaign Sidekick LLC (Pulsar)",
+      "website": "https://campaignsidekick.vote/",
+      "email": "team@campaignsidekick.vote",
+      "phone": null,
+      "source_url": "https://campaignsidekick.vote/",
+      "field_sources": {
+        "website": "https://campaignsidekick.vote/",
+        "email": "https://campaignsidekick.vote/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:electat.com",
+      "name": "Elect@ LLC",
+      "website": "https://electat.com/",
+      "email": null,
+      "phone": "504-715-8281",
+      "source_url": "https://electat.com/",
+      "field_sources": {
+        "website": "https://electat.com/",
+        "phone": "https://electat.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rightinsight.org",
+      "name": "Right Insight",
+      "website": "https://www.rightinsight.org/",
+      "email": "info@rightinsight.org",
+      "phone": "208-477-1121",
+      "source_url": "https://www.rightinsight.org/",
+      "field_sources": {
+        "website": "https://www.rightinsight.org/",
+        "phone": "https://www.rightinsight.org/",
+        "email": "https://www.rightinsight.org/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:runningmate.io",
+      "name": "Civitech PBC (RunningMate)",
+      "website": "https://runningmate.io/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://runningmate.io/",
+      "field_sources": {
+        "website": "https://runningmate.io/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:home.goodchange.app",
+      "name": "Level Wins (GoodChange)",
+      "website": "https://home.goodchange.app/features/",
+      "email": "contact@goodchange.app",
+      "phone": null,
+      "source_url": "https://home.goodchange.app/features/",
+      "field_sources": {
+        "website": "https://home.goodchange.app/features/",
+        "email": "https://home.goodchange.app/features/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
