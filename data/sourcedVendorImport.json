@@ -12249,6 +12249,132 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:campaignguru.ai",
+      "name": "CampaignGuru",
+      "website": "https://campaignguru.ai/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://campaignguru.ai/",
+      "field_sources": {
+        "website": "https://campaignguru.ai/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:electd.io",
+      "name": "Electd Inc.",
+      "website": "https://www.electd.io/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.electd.io/",
+      "field_sources": {
+        "website": "https://www.electd.io/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:consult.tv",
+      "name": "CONSULTV",
+      "website": "https://www.consult.tv/specialty-verticals/political-campaigns/",
+      "email": "support@consult.tv",
+      "phone": "866-523-2420",
+      "source_url": "https://www.consult.tv/specialty-verticals/political-campaigns/",
+      "field_sources": {
+        "website": "https://www.consult.tv/specialty-verticals/political-campaigns/",
+        "phone": "https://www.consult.tv/specialty-verticals/political-campaigns/",
+        "email": "https://www.consult.tv/specialty-verticals/political-campaigns/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:eltoro.com",
+      "name": "El Toro",
+      "website": "https://eltoro.com/political-advertising/",
+      "email": null,
+      "phone": "502-353-0390",
+      "source_url": "https://eltoro.com/political-advertising/",
+      "field_sources": {
+        "website": "https://eltoro.com/political-advertising/",
+        "phone": "https://eltoro.com/political-advertising/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:wearemiq.com",
+      "name": "MiQ",
+      "website": "https://www.wearemiq.com/us/politics",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.wearemiq.com/us/politics",
+      "field_sources": {
+        "website": "https://www.wearemiq.com/us/politics"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:republicdigitalstrategy.com",
+      "name": "Republic Digital Strategy",
+      "website": "https://republicdigitalstrategy.com/programmatic-advertising",
+      "email": null,
+      "phone": "918-798-8789",
+      "source_url": "https://republicdigitalstrategy.com/programmatic-advertising",
+      "field_sources": {
+        "website": "https://republicdigitalstrategy.com/programmatic-advertising",
+        "phone": "https://republicdigitalstrategy.com/programmatic-advertising"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:wearetopple.com",
+      "name": "Topple",
+      "website": "https://wearetopple.com/markets/politics-public-affairs/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://wearetopple.com/markets/politics-public-affairs/",
+      "field_sources": {
+        "website": "https://wearetopple.com/markets/politics-public-affairs/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:1631digital.com",
+      "name": "1631 Digital",
+      "website": "https://1631digital.com/political/",
+      "email": "contact@1631digital.com",
+      "phone": "202-627-6850",
+      "source_url": "https://1631digital.com/political/",
+      "field_sources": {
+        "website": "https://1631digital.com/political/",
+        "phone": "https://1631digital.com/political/",
+        "email": "https://1631digital.com/political/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
