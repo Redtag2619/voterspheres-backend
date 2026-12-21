@@ -9685,6 +9685,142 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dumondgroup.com",
+      "name": "Dumond Group",
+      "website": "https://www.dumondgroup.com/home",
+      "email": "info@dumondgroup.com",
+      "phone": "915-247-6612",
+      "source_url": "https://www.dumondgroup.com/home",
+      "field_sources": {
+        "website": "https://www.dumondgroup.com/home",
+        "phone": "https://www.dumondgroup.com/home",
+        "email": "https://www.dumondgroup.com/home"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bluevictorycomms.com",
+      "name": "Blue Victory Communications",
+      "website": "https://www.bluevictorycomms.com/",
+      "email": "info@bluevictorycomms.com",
+      "phone": "903-278-0860",
+      "source_url": "https://www.bluevictorycomms.com/",
+      "field_sources": {
+        "website": "https://www.bluevictorycomms.com/",
+        "phone": "https://www.bluevictorycomms.com/",
+        "email": "https://www.bluevictorycomms.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:tomahawkstrategies.com",
+      "name": "Tomahawk Strategies",
+      "website": "https://www.tomahawkstrategies.com/",
+      "email": "info@tomahawkstrategies.com",
+      "phone": "539-867-1618",
+      "source_url": "https://www.tomahawkstrategies.com/",
+      "field_sources": {
+        "website": "https://www.tomahawkstrategies.com/",
+        "phone": "https://www.tomahawkstrategies.com/",
+        "email": "https://www.tomahawkstrategies.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:cleansweepcampaigns.com",
+      "name": "Clean Sweep Campaigns",
+      "website": "https://www.cleansweepcampaigns.com/",
+      "email": "info@cleansweepcampaigns.com",
+      "phone": "415-291-0679",
+      "source_url": "https://www.cleansweepcampaigns.com/",
+      "field_sources": {
+        "website": "https://www.cleansweepcampaigns.com/",
+        "phone": "https://www.cleansweepcampaigns.com/",
+        "email": "https://www.cleansweepcampaigns.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:theallaingroup.com",
+      "name": "The Allain Group, Inc.",
+      "website": "https://theallaingroup.com/services",
+      "email": "info@theallaingroup.com",
+      "phone": "601-842-4030",
+      "source_url": "https://theallaingroup.com/services",
+      "field_sources": {
+        "website": "https://theallaingroup.com/services",
+        "phone": "https://theallaingroup.com/services",
+        "email": "https://theallaingroup.com/services"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:impactstrategiesllc.org",
+      "name": "Impact Strategies, LLC",
+      "website": "https://impactstrategiesllc.org/",
+      "email": "info@impactstrategiesllc.org",
+      "phone": "860-391-6165",
+      "source_url": "https://impactstrategiesllc.org/",
+      "field_sources": {
+        "website": "https://impactstrategiesllc.org/",
+        "phone": "https://impactstrategiesllc.org/",
+        "email": "https://impactstrategiesllc.org/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:connectivestrategies.com",
+      "name": "Connective Strategies",
+      "website": "https://www.connectivestrategies.com/services",
+      "email": "info@csainc.nyc",
+      "phone": "347-927-5408",
+      "source_url": "https://www.connectivestrategies.com/services",
+      "field_sources": {
+        "website": "https://www.connectivestrategies.com/services",
+        "phone": "https://www.connectivestrategies.com/services",
+        "email": "https://www.connectivestrategies.com/services"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:casitasmedia.com",
+      "name": "Casitas Media",
+      "website": "https://www.casitasmedia.com/about",
+      "email": "info@casitasmedia.com",
+      "phone": "323-270-0725",
+      "source_url": "https://www.casitasmedia.com/about",
+      "field_sources": {
+        "website": "https://www.casitasmedia.com/about",
+        "phone": "https://www.casitasmedia.com/about",
+        "email": "https://www.casitasmedia.com/about"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
