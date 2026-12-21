@@ -9425,6 +9425,137 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:yardsigns.org",
+      "name": "Heritage Signs, Frames and More, LLC",
+      "website": "https://yardsigns.org/palm-cards/",
+      "email": null,
+      "phone": "321-253-0424",
+      "source_url": "https://yardsigns.org/palm-cards/",
+      "field_sources": {
+        "website": "https://yardsigns.org/palm-cards/",
+        "phone": "https://yardsigns.org/palm-cards/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicalcampaignsuperstore.com",
+      "name": "Political Campaign Superstore",
+      "website": "https://politicalcampaignsuperstore.com/palm-cards/",
+      "email": null,
+      "phone": "202-271-0900",
+      "source_url": "https://politicalcampaignsuperstore.com/palm-cards/",
+      "field_sources": {
+        "website": "https://politicalcampaignsuperstore.com/palm-cards/",
+        "phone": "https://politicalcampaignsuperstore.com/palm-cards/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:johnsmithmarketing.com",
+      "name": "John Smith Marketing Nashville, Inc.",
+      "website": "https://www.johnsmithmarketing.com/",
+      "email": null,
+      "phone": "615-573-5536",
+      "source_url": "https://www.johnsmithmarketing.com/",
+      "field_sources": {
+        "website": "https://www.johnsmithmarketing.com/",
+        "phone": "https://www.johnsmithmarketing.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:atlsigncompany.com",
+      "name": "Atlanta Sign Company",
+      "website": "https://www.atlsigncompany.com/political-signs/",
+      "email": null,
+      "phone": "678-433-9878",
+      "source_url": "https://www.atlsigncompany.com/political-signs/",
+      "field_sources": {
+        "website": "https://www.atlsigncompany.com/political-signs/",
+        "phone": "https://www.atlsigncompany.com/political-signs/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bigdaddyssigns.com",
+      "name": "Big Daddys Signs",
+      "website": "https://bigdaddyssigns.com/",
+      "email": "sales@bigdaddyssigns.com",
+      "phone": "800-535-2139",
+      "source_url": "https://bigdaddyssigns.com/",
+      "field_sources": {
+        "website": "https://bigdaddyssigns.com/",
+        "phone": "https://bigdaddyssigns.com/",
+        "email": "https://bigdaddyssigns.com/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:atlaswrapco.com",
+      "name": "Atlas Wrap & Sign Co",
+      "website": "https://atlaswrapco.com/product/campaign-signs/",
+      "email": "info@atlaswrapco.com",
+      "phone": "207-573-1673",
+      "source_url": "https://atlaswrapco.com/product/campaign-signs/",
+      "field_sources": {
+        "website": "https://atlaswrapco.com/product/campaign-signs/",
+        "phone": "https://atlaswrapco.com/product/campaign-signs/",
+        "email": "https://atlaswrapco.com/product/campaign-signs/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:apogeesigns.com",
+      "name": "Apogee Signs",
+      "website": "https://apogeesigns.com/political-signs/",
+      "email": "signs@apogeesigns.com",
+      "phone": "800-625-6826",
+      "source_url": "https://apogeesigns.com/political-signs/",
+      "field_sources": {
+        "website": "https://apogeesigns.com/political-signs/",
+        "phone": "https://apogeesigns.com/political-signs/",
+        "email": "https://apogeesigns.com/political-signs/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:vincysprinting.com",
+      "name": "Vincys Printing",
+      "website": "https://vincysprinting.com/other-services/",
+      "email": null,
+      "phone": "518-355-4363",
+      "source_url": "https://vincysprinting.com/other-services/",
+      "field_sources": {
+        "website": "https://vincysprinting.com/other-services/",
+        "phone": "https://vincysprinting.com/other-services/"
+      },
+      "checked_on": "2026-12-20",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
