@@ -16,7 +16,7 @@ export function validateSourcedVendorManifest(manifest){
    if(manifest.profile_scope!=='canonical_public_entity_profiles_only'||p.external_id!=='directory:organization:'+host(p.website)||p.committee_id||p.identity_basis!=='official_organization_website'||p.identity_source_url!==p.source_url||p.category!=='Political organization'||p.contact_purpose!=='public_organization_inquiries')throw fail('Website organization identity and source must agree.');
   }else if(p.external_id!=='directory:web:'+host(p.website)||p.committee_id||p.identity_source_url||p.category==='Political organization')throw fail('Business identity cannot carry committee references.');
   if(typeof p.name!=='string'||!p.name.trim()||p.name.length>300||ids.has(p.external_id)||domains.has(host(p.website))||p.fec_identity_status!=='not_linked')throw fail('Invalid or duplicate contact profile.');
-  website(p.website);website(p.source_url);if(host(p.website)!==host(p.source_url)||!/^2026-12-(17|18|20)$/.test(p.checked_on))throw fail('Source or checked date requires review.');
+  website(p.website);website(p.source_url);if(host(p.website)!==host(p.source_url)||!/^2026-12-(17|18|20|21)$/.test(p.checked_on))throw fail('Source or checked date requires review.');
   if(p.email!==null&&(typeof p.email!=='string'||!/^[^\s@<>?]+@[^\s@<>?]+\.[^\s@<>?]+$/.test(p.email)))throw fail('Invalid published email.');
   if(p.phone!==null&&(typeof p.phone!=='string'||!/^\+?[0-9(). -]{7,30}$/.test(p.phone)))throw fail('Invalid published phone.');
   for(const field of ['website','email','phone'])if(p[field]&&p.field_sources?.[field]!==p.source_url)throw fail('Missing field source.');
