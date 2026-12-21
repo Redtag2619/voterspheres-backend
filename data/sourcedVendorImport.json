@@ -12127,6 +12127,128 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:callhub.io",
+      "name": "CallHub",
+      "website": "https://callhub.io/industries/political/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://callhub.io/industries/political/",
+      "field_sources": {
+        "website": "https://callhub.io/industries/political/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:reach.vote",
+      "name": "Reach Progress PBC (Reach)",
+      "website": "https://www.reach.vote/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.reach.vote/",
+      "field_sources": {
+        "website": "https://www.reach.vote/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:solidarity.tech",
+      "name": "Solidarity Tech",
+      "website": "https://www.solidarity.tech/best-crm-for-political-campaigns",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.solidarity.tech/best-crm-for-political-campaigns",
+      "field_sources": {
+        "website": "https://www.solidarity.tech/best-crm-for-political-campaigns"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:knockbase.com",
+      "name": "Knockbase",
+      "website": "https://www.knockbase.com/political-canvassing-software",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.knockbase.com/political-canvassing-software",
+      "field_sources": {
+        "website": "https://www.knockbase.com/political-canvassing-software"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:hubble.vote",
+      "name": "MythCoders, LLC (Hubble)",
+      "website": "https://hubble.vote/features/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://hubble.vote/features/",
+      "field_sources": {
+        "website": "https://hubble.vote/features/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:qomon.com",
+      "name": "Qomon",
+      "website": "https://qomon.com/contact",
+      "email": null,
+      "phone": "929-506-9349",
+      "source_url": "https://qomon.com/contact",
+      "field_sources": {
+        "website": "https://qomon.com/contact",
+        "phone": "https://qomon.com/contact"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:vottiv.com",
+      "name": "Vottiv",
+      "website": "https://www.vottiv.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.vottiv.com/",
+      "field_sources": {
+        "website": "https://www.vottiv.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:handraiser.com",
+      "name": "Kickdrum Technology Group LLC (Handraiser)",
+      "website": "https://handraiser.com/",
+      "email": "support@handraiser.com",
+      "phone": null,
+      "source_url": "https://handraiser.com/",
+      "field_sources": {
+        "website": "https://handraiser.com/",
+        "email": "https://handraiser.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
