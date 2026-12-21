@@ -12375,6 +12375,128 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:strategus.com",
+      "name": "Strategus",
+      "website": "https://www.strategus.com/industries/political",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.strategus.com/industries/political",
+      "field_sources": {
+        "website": "https://www.strategus.com/industries/political"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:voterfile.io",
+      "name": "Lopez Labs LLC (VoterFile)",
+      "website": "https://voterfile.io/streaming-tv-ads-for-campaigns",
+      "email": "hello@voterfile.io",
+      "phone": null,
+      "source_url": "https://voterfile.io/streaming-tv-ads-for-campaigns",
+      "field_sources": {
+        "website": "https://voterfile.io/streaming-tv-ads-for-campaigns",
+        "email": "https://voterfile.io/streaming-tv-ads-for-campaigns"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:jamloop.com",
+      "name": "Jamloop LLC",
+      "website": "https://jamloop.com/industry/political-ctv-advertising",
+      "email": null,
+      "phone": null,
+      "source_url": "https://jamloop.com/industry/political-ctv-advertising",
+      "field_sources": {
+        "website": "https://jamloop.com/industry/political-ctv-advertising"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ampersand.tv",
+      "name": "Ampersand",
+      "website": "https://www.ampersand.tv/contact",
+      "email": "political@ampersand.tv",
+      "phone": null,
+      "source_url": "https://www.ampersand.tv/contact",
+      "field_sources": {
+        "website": "https://www.ampersand.tv/contact",
+        "email": "https://www.ampersand.tv/contact"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:nexxen.com",
+      "name": "Nexxen International Ltd.",
+      "website": "https://nexxen.com/political-advertising/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://nexxen.com/political-advertising/",
+      "field_sources": {
+        "website": "https://nexxen.com/political-advertising/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:basis.com",
+      "name": "Basis",
+      "website": "https://basis.com/political-advertising-2026",
+      "email": null,
+      "phone": null,
+      "source_url": "https://basis.com/political-advertising-2026",
+      "field_sources": {
+        "website": "https://basis.com/political-advertising-2026"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:spectrumreach.com",
+      "name": "Spectrum Reach",
+      "website": "https://www.spectrumreach.com/industries/political",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.spectrumreach.com/industries/political",
+      "field_sources": {
+        "website": "https://www.spectrumreach.com/industries/political"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:stackadapt.com",
+      "name": "StackAdapt",
+      "website": "https://www.stackadapt.com/industry-solutions/political",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.stackadapt.com/industry-solutions/political",
+      "field_sources": {
+        "website": "https://www.stackadapt.com/industry-solutions/political"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
