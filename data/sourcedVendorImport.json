@@ -10729,6 +10729,133 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:1889co.com",
+      "name": "1889 Consulting",
+      "website": "https://1889co.com/",
+      "email": null,
+      "phone": "701-595-9204",
+      "source_url": "https://1889co.com/",
+      "field_sources": {
+        "website": "https://1889co.com/",
+        "phone": "https://1889co.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:innovativepolitics.com",
+      "name": "Innovative Politics",
+      "website": "https://innovativepolitics.com/achievements/",
+      "email": "info@peoplewhothink.com",
+      "phone": "985-809-1975",
+      "source_url": "https://innovativepolitics.com/achievements/",
+      "field_sources": {
+        "website": "https://innovativepolitics.com/achievements/",
+        "phone": "https://innovativepolitics.com/achievements/",
+        "email": "https://innovativepolitics.com/achievements/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:reformationstrategies.com",
+      "name": "Reformation Strategies",
+      "website": "https://www.reformationstrategies.com/",
+      "email": null,
+      "phone": "702-334-6154",
+      "source_url": "https://www.reformationstrategies.com/",
+      "field_sources": {
+        "website": "https://www.reformationstrategies.com/",
+        "phone": "https://www.reformationstrategies.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rdpstrategies.com",
+      "name": "RDP Strategies",
+      "website": "https://www.rdpstrategies.com/",
+      "email": null,
+      "phone": "202-607-6702",
+      "source_url": "https://www.rdpstrategies.com/",
+      "field_sources": {
+        "website": "https://www.rdpstrategies.com/",
+        "phone": "https://www.rdpstrategies.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pegasusstrategies.com",
+      "name": "Pegasus Strategies",
+      "website": "https://www.pegasusstrategies.com/",
+      "email": "contact@pegasusstrategies.com",
+      "phone": "386-999-1971",
+      "source_url": "https://www.pegasusstrategies.com/",
+      "field_sources": {
+        "website": "https://www.pegasusstrategies.com/",
+        "phone": "https://www.pegasusstrategies.com/",
+        "email": "https://www.pegasusstrategies.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:parktowne.net",
+      "name": "Parktowne Associates",
+      "website": "https://www.parktowne.net/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.parktowne.net/",
+      "field_sources": {
+        "website": "https://www.parktowne.net/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:tjpstrategies.com",
+      "name": "TJP Strategies",
+      "website": "https://tjpstrategies.com/services/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://tjpstrategies.com/services/",
+      "field_sources": {
+        "website": "https://tjpstrategies.com/services/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:checkmatewins.com",
+      "name": "Checkmate Strategies",
+      "website": "https://www.checkmatewins.com/about/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.checkmatewins.com/about/",
+      "field_sources": {
+        "website": "https://www.checkmatewins.com/about/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
