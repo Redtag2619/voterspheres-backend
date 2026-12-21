@@ -13015,6 +13015,72 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicaltreasury.com",
+      "name": "Political Treasury Group",
+      "website": "https://www.politicaltreasury.com/",
+      "email": "mail@politicaltreasury.com",
+      "phone": "916-234-6210",
+      "source_url": "https://www.politicaltreasury.com/",
+      "field_sources": {
+        "website": "https://www.politicaltreasury.com/",
+        "phone": "https://www.politicaltreasury.com/",
+        "email": "https://www.politicaltreasury.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:campaign-compliance.com",
+      "name": "Campaign Compliance Group Inc.",
+      "website": "https://campaign-compliance.com/home",
+      "email": "info@campaign-compliance.com",
+      "phone": "949-858-7448",
+      "source_url": "https://campaign-compliance.com/home",
+      "field_sources": {
+        "website": "https://campaign-compliance.com/home",
+        "phone": "https://campaign-compliance.com/home",
+        "email": "https://campaign-compliance.com/home"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:electioncfo.com",
+      "name": "Election CFO",
+      "website": "https://www.electioncfo.com/",
+      "email": null,
+      "phone": "703-558-9063",
+      "source_url": "https://www.electioncfo.com/",
+      "field_sources": {
+        "website": "https://www.electioncfo.com/",
+        "phone": "https://www.electioncfo.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:obriencompliance.com",
+      "name": "O'Brien & Associates Compliance Services, Inc.",
+      "website": "https://obriencompliance.com/",
+      "email": "compliance@obriencompliance.com",
+      "phone": null,
+      "source_url": "https://obriencompliance.com/",
+      "field_sources": {
+        "website": "https://obriencompliance.com/",
+        "email": "https://obriencompliance.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
