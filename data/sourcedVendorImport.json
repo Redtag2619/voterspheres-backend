@@ -10603,6 +10603,132 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:solidaritystrategies.com",
+      "name": "Solidarity Strategies",
+      "website": "https://www.solidaritystrategies.com/about",
+      "email": "info@solidaritystrategies.com",
+      "phone": "401-236-7589",
+      "source_url": "https://www.solidaritystrategies.com/about",
+      "field_sources": {
+        "website": "https://www.solidaritystrategies.com/about",
+        "phone": "https://www.solidaritystrategies.com/about",
+        "email": "https://www.solidaritystrategies.com/about"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mjustrategies.com",
+      "name": "MJU Strategies",
+      "website": "https://mjustrategies.com/",
+      "email": "info@mjustrategies.com",
+      "phone": null,
+      "source_url": "https://mjustrategies.com/",
+      "field_sources": {
+        "website": "https://mjustrategies.com/",
+        "email": "https://mjustrategies.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:executivetargeting.com",
+      "name": "Executive Targeting and Consulting LLC",
+      "website": "https://executivetargeting.com/executivetargetingandconsulting",
+      "email": null,
+      "phone": "216-225-1037",
+      "source_url": "https://executivetargeting.com/executivetargetingandconsulting",
+      "field_sources": {
+        "website": "https://executivetargeting.com/executivetargetingandconsulting",
+        "phone": "https://executivetargeting.com/executivetargetingandconsulting"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:palafoxproductions.com",
+      "name": "Palafox Productions & Promotions",
+      "website": "https://palafoxproductions.com/john-wyche-joining-team/",
+      "email": "info@palafoxproductions.com",
+      "phone": "386-569-7028",
+      "source_url": "https://palafoxproductions.com/john-wyche-joining-team/",
+      "field_sources": {
+        "website": "https://palafoxproductions.com/john-wyche-joining-team/",
+        "phone": "https://palafoxproductions.com/john-wyche-joining-team/",
+        "email": "https://palafoxproductions.com/john-wyche-joining-team/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:zenithstr.com",
+      "name": "Zenith Strategies",
+      "website": "https://www.zenithstr.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.zenithstr.com/",
+      "field_sources": {
+        "website": "https://www.zenithstr.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:strategy77.com",
+      "name": "Strategy 77",
+      "website": "https://www.strategy77.com/about",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.strategy77.com/about",
+      "field_sources": {
+        "website": "https://www.strategy77.com/about"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:crossroadscampaigns.com",
+      "name": "Crossroads Campaigns",
+      "website": "https://www.crossroadscampaigns.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.crossroadscampaigns.com/",
+      "field_sources": {
+        "website": "https://www.crossroadscampaigns.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:consultblueprint.com",
+      "name": "Blueprint Consulting LLC",
+      "website": "https://www.consultblueprint.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.consultblueprint.com/",
+      "field_sources": {
+        "website": "https://www.consultblueprint.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
