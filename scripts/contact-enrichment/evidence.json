@@ -1,0 +1,56 @@
+[
+  {
+    "external_id": "directory:web:ngpvan.com",
+    "field": "phone",
+    "value": "202-686-9330",
+    "source": "https://www.ngpvan.com/",
+    "checked_on": "2026-12-21",
+    "purpose": "general_business",
+    "note": "Company website footer"
+  },
+  {
+    "external_id": "directory:web:crossroadscampaigns.com",
+    "field": "phone",
+    "value": "202-962-0595",
+    "source": "https://www.crossroadscampaigns.com/",
+    "checked_on": "2026-12-21",
+    "purpose": "general_business",
+    "note": "Office number, separate fax excluded"
+  },
+  {
+    "external_id": "directory:web:corazonprinting.com",
+    "field": "phone",
+    "value": "720-319-7818",
+    "source": "https://www.corazonprinting.com/quote",
+    "checked_on": "2026-12-21",
+    "purpose": "general_business",
+    "note": "Quote inquiries"
+  },
+  {
+    "external_id": "directory:web:corazonprinting.com",
+    "field": "email",
+    "value": "info@corazonprinting.com",
+    "source": "https://www.corazonprinting.com/quote",
+    "checked_on": "2026-12-21",
+    "purpose": "general_business",
+    "note": "General inquiries on quote page"
+  },
+  {
+    "external_id": "directory:web:letterstream.com",
+    "field": "phone",
+    "value": "888-501-5288",
+    "source": "https://www.letterstream.com/contact/",
+    "checked_on": "2026-12-21",
+    "purpose": "general_business",
+    "note": "Contact page toll-free line"
+  },
+  {
+    "external_id": "directory:web:gqrr.com",
+    "field": "phone",
+    "value": "202-478-8300",
+    "source": "https://www.gqrr.com/communications/",
+    "checked_on": "2026-12-21",
+    "purpose": "general_business",
+    "note": "Washington office footer"
+  }
+]
