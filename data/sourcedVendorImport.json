@@ -10218,6 +10218,135 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:jfhstrategies.com",
+      "name": "JFH Strategies",
+      "website": "https://www.jfhstrategies.com/",
+      "email": null,
+      "phone": "717-329-4429",
+      "source_url": "https://www.jfhstrategies.com/",
+      "field_sources": {
+        "website": "https://www.jfhstrategies.com/",
+        "phone": "https://www.jfhstrategies.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:win-vote.com",
+      "name": "Win Vote Consultants",
+      "website": "https://www.win-vote.com/about",
+      "email": null,
+      "phone": "310-947-7745",
+      "source_url": "https://www.win-vote.com/about",
+      "field_sources": {
+        "website": "https://www.win-vote.com/about",
+        "phone": "https://www.win-vote.com/about"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pacificcampaignsolutions.com",
+      "name": "Pacific Campaign Solutions",
+      "website": "https://www.pacificcampaignsolutions.com/",
+      "email": null,
+      "phone": "805-413-4077",
+      "source_url": "https://www.pacificcampaignsolutions.com/",
+      "field_sources": {
+        "website": "https://www.pacificcampaignsolutions.com/",
+        "phone": "https://www.pacificcampaignsolutions.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:chrisjonesconsulting.net",
+      "name": "Christopher Jones Consulting",
+      "website": "https://chrisjonesconsulting.net/",
+      "email": null,
+      "phone": "916-663-9650",
+      "source_url": "https://chrisjonesconsulting.net/",
+      "field_sources": {
+        "website": "https://chrisjonesconsulting.net/",
+        "phone": "https://chrisjonesconsulting.net/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:superior.blue",
+      "name": "Superior Blue Strategies",
+      "website": "https://www.superior.blue/",
+      "email": null,
+      "phone": "218-464-6560",
+      "source_url": "https://www.superior.blue/",
+      "field_sources": {
+        "website": "https://www.superior.blue/",
+        "phone": "https://www.superior.blue/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:515group.us",
+      "name": "515 Group",
+      "website": "https://www.515group.us/",
+      "email": null,
+      "phone": "515-344-9697",
+      "source_url": "https://www.515group.us/",
+      "field_sources": {
+        "website": "https://www.515group.us/",
+        "phone": "https://www.515group.us/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:team-roe.com",
+      "name": "Team Roe",
+      "website": "https://www.team-roe.com/services",
+      "email": "info@team-roe.com",
+      "phone": "586-770-8007",
+      "source_url": "https://www.team-roe.com/services",
+      "field_sources": {
+        "website": "https://www.team-roe.com/services",
+        "phone": "https://www.team-roe.com/services",
+        "email": "https://www.team-roe.com/services"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:allynmedia.com",
+      "name": "Allyn Media",
+      "website": "https://allynmedia.com/political-consulting/",
+      "email": "allynmedia@allynmedia.com",
+      "phone": null,
+      "source_url": "https://allynmedia.com/political-consulting/",
+      "field_sources": {
+        "website": "https://allynmedia.com/political-consulting/",
+        "email": "https://allynmedia.com/political-consulting/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
