@@ -10856,6 +10856,131 @@
       "fec_identity_status": "not_linked",
       "entity_type": "business",
       "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:electionimpactgroup.com",
+      "name": "Election Impact Group",
+      "website": "https://www.electionimpactgroup.com/contact",
+      "email": null,
+      "phone": "662-832-8882",
+      "source_url": "https://www.electionimpactgroup.com/contact",
+      "field_sources": {
+        "website": "https://www.electionimpactgroup.com/contact",
+        "phone": "https://www.electionimpactgroup.com/contact"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sertoriangroup.com",
+      "name": "Sertorian Group",
+      "website": "https://www.sertoriangroup.com/services",
+      "email": null,
+      "phone": "804-337-5534",
+      "source_url": "https://www.sertoriangroup.com/services",
+      "field_sources": {
+        "website": "https://www.sertoriangroup.com/services",
+        "phone": "https://www.sertoriangroup.com/services"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:chartiersgroup.com",
+      "name": "Chartiers Group",
+      "website": "https://www.chartiersgroup.com/",
+      "email": "info@chartiersgroup.com",
+      "phone": "412-254-3306",
+      "source_url": "https://www.chartiersgroup.com/",
+      "field_sources": {
+        "website": "https://www.chartiersgroup.com/",
+        "phone": "https://www.chartiersgroup.com/",
+        "email": "https://www.chartiersgroup.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:madisonstrategiesllc.com",
+      "name": "Madison Strategies",
+      "website": "https://www.madisonstrategiesllc.com/services/",
+      "email": null,
+      "phone": "202-888-1764",
+      "source_url": "https://www.madisonstrategiesllc.com/services/",
+      "field_sources": {
+        "website": "https://www.madisonstrategiesllc.com/services/",
+        "phone": "https://www.madisonstrategiesllc.com/services/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gorightstrategies.com",
+      "name": "Go Right Strategies",
+      "website": "https://gorightstrategies.com/arizona-political-consultant/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://gorightstrategies.com/arizona-political-consultant/",
+      "field_sources": {
+        "website": "https://gorightstrategies.com/arizona-political-consultant/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:tnvor.com",
+      "name": "VOR Media",
+      "website": "https://www.tnvor.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.tnvor.com/",
+      "field_sources": {
+        "website": "https://www.tnvor.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:fieldhousecampaigns.com",
+      "name": "Fieldhouse Campaigns",
+      "website": "https://www.fieldhousecampaigns.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://www.fieldhousecampaigns.com/",
+      "field_sources": {
+        "website": "https://www.fieldhousecampaigns.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:malbertmedia.com",
+      "name": "Malbert Media",
+      "website": "https://malbertmedia.com/",
+      "email": null,
+      "phone": null,
+      "source_url": "https://malbertmedia.com/",
+      "field_sources": {
+        "website": "https://malbertmedia.com/"
+      },
+      "checked_on": "2026-12-21",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
     }
   ]
 }
