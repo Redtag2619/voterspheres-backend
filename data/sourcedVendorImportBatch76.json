@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:newportprint.com",
+      "name": "Newport Print & Mail",
+      "website": "https://newportprint.com/",
+      "email": null,
+      "phone": "401-236-7270",
+      "source_url": "https://newportprint.com/",
+      "field_sources": {
+        "website": "https://newportprint.com/",
+        "phone": "https://newportprint.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:barileprinters.com",
+      "name": "Barile Printers",
+      "website": "https://www.barileprinters.com/",
+      "email": "barileprinters@sbcglobal.net",
+      "phone": "860-224-0127",
+      "source_url": "https://www.barileprinters.com/",
+      "field_sources": {
+        "website": "https://www.barileprinters.com/",
+        "phone": "https://www.barileprinters.com/contact-us",
+        "email": "https://www.barileprinters.com/contact-us"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:studio24graphix.com",
+      "name": "Studio 24 Graphix & Printing",
+      "website": "https://studio24graphix.com/product-category/political-campaigns/",
+      "email": "jobs@studio24graphix.com",
+      "phone": "617-296-2058",
+      "source_url": "https://studio24graphix.com/product-category/political-campaigns/",
+      "field_sources": {
+        "website": "https://studio24graphix.com/product-category/political-campaigns/",
+        "phone": "https://studio24graphix.com/contact-us/",
+        "email": "https://studio24graphix.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pigeoncreekdesigns.com",
+      "name": "Pigeon Creek Designs",
+      "website": "https://pigeoncreekdesigns.com/campaign-services/",
+      "email": null,
+      "phone": "610-207-0111",
+      "source_url": "https://pigeoncreekdesigns.com/campaign-services/",
+      "field_sources": {
+        "website": "https://pigeoncreekdesigns.com/campaign-services/",
+        "phone": "https://pigeoncreekdesigns.com/campaign-services/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:kyprint.com",
+      "name": "Kentucky Printing",
+      "website": "https://kyprint.com/political-campaign-printing/",
+      "email": "kyprint@kyprint.com",
+      "phone": "859-623-0828",
+      "source_url": "https://kyprint.com/political-campaign-printing/",
+      "field_sources": {
+        "website": "https://kyprint.com/political-campaign-printing/",
+        "phone": "https://kyprint.com/contact-us/",
+        "email": "https://kyprint.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:poorehouseprinting.com",
+      "name": "Poore House Printing",
+      "website": "https://poorehouseprinting.com/political-direct-mail-making-a-voter-connection/",
+      "email": null,
+      "phone": "410-745-3200",
+      "source_url": "https://poorehouseprinting.com/political-direct-mail-making-a-voter-connection/",
+      "field_sources": {
+        "website": "https://poorehouseprinting.com/political-direct-mail-making-a-voter-connection/",
+        "phone": "https://poorehouseprinting.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mseprinting.com",
+      "name": "MSE Printing",
+      "website": "https://www.mseprinting.com/industry-specific/political",
+      "email": "info@mseprinting.com",
+      "phone": "763-542-8812",
+      "source_url": "https://www.mseprinting.com/industry-specific/political",
+      "field_sources": {
+        "website": "https://www.mseprinting.com/industry-specific/political",
+        "phone": "https://www.mseprinting.com/industry-specific/political",
+        "email": "https://www.mseprinting.com/industry-specific/political"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dmsmails.com",
+      "name": "Direct Mail Systems (DMS)",
+      "website": "https://www.dmsmails.com/political-fundraising",
+      "email": "info@dmsmails.com",
+      "phone": "727-573-1985",
+      "source_url": "https://www.dmsmails.com/political-fundraising",
+      "field_sources": {
+        "website": "https://www.dmsmails.com/political-fundraising",
+        "phone": "https://www.dmsmails.com/political-fundraising",
+        "email": "https://www.dmsmails.com/political-fundraising"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
