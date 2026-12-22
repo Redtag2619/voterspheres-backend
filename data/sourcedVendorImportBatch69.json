@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:penmor.com",
+      "name": "Penmor Lithographers",
+      "website": "https://penmor.com/direct-mail-variable-data-printing/",
+      "email": "info@penmor.com",
+      "phone": "207-784-1341",
+      "source_url": "https://penmor.com/direct-mail-variable-data-printing/",
+      "field_sources": {
+        "website": "https://penmor.com/direct-mail-variable-data-printing/",
+        "email": "https://penmor.com/contact/",
+        "phone": "https://penmor.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mailers.com",
+      "name": "Full Service Mailers, Inc.",
+      "website": "https://mailers.com/",
+      "email": null,
+      "phone": "973-478-8813",
+      "source_url": "https://mailers.com/",
+      "field_sources": {
+        "website": "https://mailers.com/",
+        "phone": "https://mailers.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pgpco.com",
+      "name": "Professional Graphics Printing Company",
+      "website": "https://www.pgpco.com/",
+      "email": null,
+      "phone": "301-470-7177",
+      "source_url": "https://www.pgpco.com/",
+      "field_sources": {
+        "website": "https://www.pgpco.com/",
+        "phone": "https://www.pgpco.com/contact-a-maryland-printer/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:eastcoastmedia.com",
+      "name": "East Coast Media",
+      "website": "https://www.eastcoastmedia.com/mailing-services-overview.html",
+      "email": "info@eastcoastmedia.com",
+      "phone": "908-575-9700",
+      "source_url": "https://www.eastcoastmedia.com/mailing-services-overview.html",
+      "field_sources": {
+        "website": "https://www.eastcoastmedia.com/mailing-services-overview.html",
+        "email": "https://www.eastcoastmedia.com/contact-east-coast-media.html",
+        "phone": "https://www.eastcoastmedia.com/contact-east-coast-media.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:fmcprinting.com",
+      "name": "FMC Printing",
+      "website": "https://fmcprinting.com/political-mail/",
+      "email": null,
+      "phone": "214-747-6244",
+      "source_url": "https://fmcprinting.com/political-mail/",
+      "field_sources": {
+        "website": "https://fmcprinting.com/political-mail/",
+        "phone": "https://fmcprinting.com/political-mail/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:wtprints.com",
+      "name": "Western Trade Printing",
+      "website": "https://wtprints.com/page/wholesale-mailing-services-direct-mail-printing",
+      "email": null,
+      "phone": "559-251-8595",
+      "source_url": "https://wtprints.com/page/wholesale-mailing-services-direct-mail-printing",
+      "field_sources": {
+        "website": "https://wtprints.com/page/wholesale-mailing-services-direct-mail-printing",
+        "phone": "https://wtprints.com/page/wholesale-mailing-services-direct-mail-printing"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:presstigeprinting.com",
+      "name": "Presstige Printing",
+      "website": "https://presstigeprinting.com/",
+      "email": "website@presstigeprinting.com",
+      "phone": "239-949-8518",
+      "source_url": "https://presstigeprinting.com/",
+      "field_sources": {
+        "website": "https://presstigeprinting.com/",
+        "email": "https://presstigeprinting.com/",
+        "phone": "https://presstigeprinting.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dynamicmarketingllc.com",
+      "name": "Dynamic Marketing",
+      "website": "https://www.dynamicmarketingllc.com/feature/political-printing-and-mailing-in-detroit-mi/",
+      "email": null,
+      "phone": "248-585-0426",
+      "source_url": "https://www.dynamicmarketingllc.com/feature/political-printing-and-mailing-in-detroit-mi/",
+      "field_sources": {
+        "website": "https://www.dynamicmarketingllc.com/feature/political-printing-and-mailing-in-detroit-mi/",
+        "phone": "https://www.dynamicmarketingllc.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
