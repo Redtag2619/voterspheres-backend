@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:masterprinting.ink",
+      "name": "Master Printing + Mailing",
+      "website": "https://masterprinting.ink/union-printing-direct-mail/",
+      "email": "info@masterprinting.ink",
+      "phone": "216-351-2246",
+      "source_url": "https://masterprinting.ink/union-printing-direct-mail/",
+      "field_sources": {
+        "website": "https://masterprinting.ink/union-printing-direct-mail/",
+        "phone": "https://masterprinting.ink/contact-us/",
+        "email": "https://masterprinting.ink/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:accu-print.com",
+      "name": "Accu-Print",
+      "website": "https://www.accu-print.com/products_and_services/politicalcampaigns-san-antonio.html",
+      "email": "info@accu-print.com",
+      "phone": "210-692-1927",
+      "source_url": "https://www.accu-print.com/products_and_services/politicalcampaigns-san-antonio.html",
+      "field_sources": {
+        "website": "https://www.accu-print.com/products_and_services/politicalcampaigns-san-antonio.html",
+        "phone": "https://www.accu-print.com/contact.html",
+        "email": "https://www.accu-print.com/contact.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mailingprosinc.com",
+      "name": "Mailing Pros Inc",
+      "website": "https://www.mailingprosinc.com/political-mailing-services",
+      "email": "mpi@mailingprosinc.com",
+      "phone": "714-892-7251",
+      "source_url": "https://www.mailingprosinc.com/political-mailing-services",
+      "field_sources": {
+        "website": "https://www.mailingprosinc.com/political-mailing-services",
+        "phone": "https://mailingprosinc.com/",
+        "email": "https://mailingprosinc.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:morelink.com",
+      "name": "Morel Ink",
+      "website": "https://morelink.com/what-we-do/capabilities/political/",
+      "email": "info@morelink.com",
+      "phone": "888-968-4067",
+      "source_url": "https://morelink.com/what-we-do/capabilities/political/",
+      "field_sources": {
+        "website": "https://morelink.com/what-we-do/capabilities/political/",
+        "phone": "https://morelink.com/contact/",
+        "email": "https://morelink.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ambimail.com",
+      "name": "AMBI Mail & Marketing",
+      "website": "https://ambimail.com/political-services/",
+      "email": null,
+      "phone": "307-266-2223",
+      "source_url": "https://ambimail.com/political-services/",
+      "field_sources": {
+        "website": "https://ambimail.com/political-services/",
+        "phone": "https://ambimail.com/political-services/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:addressnmail.com",
+      "name": "Address N’ Mail",
+      "website": "https://www.addressnmail.com/for-political-mailings/",
+      "email": null,
+      "phone": "321-729-6245",
+      "source_url": "https://www.addressnmail.com/for-political-mailings/",
+      "field_sources": {
+        "website": "https://www.addressnmail.com/for-political-mailings/",
+        "phone": "https://www.addressnmail.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:philprint.com",
+      "name": "Phillips Printing Company",
+      "website": "https://philprint.com/political-mailings/",
+      "email": null,
+      "phone": "888-275-7445",
+      "source_url": "https://philprint.com/political-mailings/",
+      "field_sources": {
+        "website": "https://philprint.com/political-mailings/",
+        "phone": "https://philprint.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:jbfoley.com",
+      "name": "JB Foley Printing Co., Inc.",
+      "website": "https://jbfoley.com/",
+      "email": null,
+      "phone": "401-467-3616",
+      "source_url": "https://jbfoley.com/",
+      "field_sources": {
+        "website": "https://jbfoley.com/",
+        "phone": "https://jbfoley.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
