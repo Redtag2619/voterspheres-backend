@@ -4,7 +4,7 @@ import {validateInputs as validateBatch68Inputs,planBatch68} from './sourcedVend
 
 export const BASE_HASH='5540495c6e14fb333d905199068af5e8e38212b4775f20b8782c4f2c125887ca';
 export const PRIOR_HASH='1f4e3f8004097bd63db3037748aff291ce8fce775243c82cca87eafaae5bdb4d';
-export const BATCH_HASH='5041d17898c605dcc0a17f8adc549af55af27df50e4c25d2b638a261e1cf8825';
+export const BATCH_HASH='97cf6426fcbc10388ed15fd997117fc7537f0abf9942706a4f50a5407d93c89e';
 const sha=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
 const fail=message=>Object.assign(new Error(message),{code:'BATCH69_BLOCKED'});
 const check=(ok,message)=>{if(!ok)throw fail(message);};
@@ -18,7 +18,7 @@ const alias={
  'directory:web:mailers.com':['Full Service Mailers','Mailers.com'],
  'directory:web:pgpco.com':['Professional Graphics Printing Co','Professional Graphics'],
  'directory:web:eastcoastmedia.com':['East Coast Media Inc'],
- 'directory:web:fmcprinting.com':['FMC Printing Inc'],
+ 'directory:web:ssicards.com':['SSI Cards Inc'],
  'directory:web:wtprints.com':['Western Trade Printing Inc'],
  'directory:web:presstigeprinting.com':['Presstige Printing Inc'],
  'directory:web:dynamicmarketingllc.com':['Dynamic Marketing LLC']

@@ -33,7 +33,7 @@ function mock(){
 }
 test('reviewed manifests validate and retain 773 historical and eight Batch 68 profiles',()=>{
  validateInputs(base,prior,batch);assert.equal(base.profiles.length,773);assert.equal(prior.profiles.length,8);assert.equal(batch.profiles.length,8);
- assert.equal(batch.profiles.filter(p=>p.phone).length,8);assert.equal(batch.profiles.filter(p=>p.email).length,3);
+ assert.equal(batch.profiles.filter(p=>p.phone).length,8);assert.equal(batch.profiles.filter(p=>p.email).length,4);
  assert.ok(batch.profiles.every(p=>p.checked_on==='2026-12-22'&&p.fec_identity_status==='not_linked'));
 });
 test('preview eight additions; repeat preserves all 789 and prior vendor contacts',async()=>{
@@ -104,4 +104,32 @@ test('existing Batch 68 contact improvements stay intact',async()=>{
  const old=structuredClone(db.rows);const p=await runBatch69(db,base,prior,batch);
  await runBatch69(db,base,prior,batch,{apply:true,expectedPlan:p.plan_sha256});
  assert.deepEqual(db.rows.slice(0,781),old);
+});
+
+test('R1 preserves Finishing & Mailing Center after the discovered FMC phone collision',async()=>{
+ const db=mock(),existing=db.rows.find(r=>r.external_id==='directory:web:mailingcenter.net');
+ assert.ok(existing);existing.phone='214-747-6244';
+ const before=structuredClone(db.rows);
+ assert.equal(batch.profiles.some(p=>p.external_id==='directory:web:fmcprinting.com'),false);
+ const plan=await runBatch69(db,base,prior,batch);
+ assert.deepEqual([plan.inserts,plan.preserved,plan.conflicts],[8,781,0]);
+ assert.ok(plan.actions.some(a=>a.external_id==='directory:web:ssicards.com'&&a.action==='insert'));
+ await runBatch69(db,base,prior,batch,{apply:true,expectedPlan:plan.plan_sha256});
+ assert.deepEqual(db.rows.slice(0,781),before);
+ assert.equal(db.rows.filter(r=>r.phone==='214-747-6244').length,1);
+});
+test('R1 rejects the previous production preview digest without writing',async()=>{
+ const db=mock();
+ await assert.rejects(runBatch69(db,base,prior,batch,{apply:true,expectedPlan:'2c1d57c2f5b6f1218784c43419a0515f5db55adb7380c8b2b5a13f61d26b657b'}),/changed/);
+ assert.equal(db.writes,0);
+});
+test('R1 detects a pre-existing SSI Cards phone or alias in production',async()=>{
+ for(const fields of [{phone:'1 (800) 800-7741'},{vendor_name:'SSI Cards Inc'}]){
+  const db=mock();db.rows.push({...db.rows[0],id:992,source:'manual',external_id:'manual:ssi',name:'Other',vendor_name:'Other',website:'https://other.org',email:null,phone:null,...fields});
+  const plan=await runBatch69(db,base,prior,batch);
+  assert.equal(plan.conflicts,1);
+  assert.ok(plan.actions.some(a=>a.external_id==='directory:web:ssicards.com'&&a.action==='conflict'));
+  await assert.rejects(runBatch69(db,base,prior,batch,{apply:true,expectedPlan:plan.plan_sha256}),/conflicts/);
+  assert.equal(db.writes,0);
+ }
 });

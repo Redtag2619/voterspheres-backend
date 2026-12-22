@@ -71,15 +71,16 @@
       "category": "Political services"
     },
     {
-      "external_id": "directory:web:fmcprinting.com",
-      "name": "FMC Printing",
-      "website": "https://fmcprinting.com/political-mail/",
-      "email": null,
-      "phone": "214-747-6244",
-      "source_url": "https://fmcprinting.com/political-mail/",
+      "external_id": "directory:web:ssicards.com",
+      "name": "SSI Cards",
+      "website": "https://www.ssicards.com/mailing-services/",
+      "email": "contact@ssicards.com",
+      "phone": "800-800-7741",
+      "source_url": "https://www.ssicards.com/mailing-services/",
       "field_sources": {
-        "website": "https://fmcprinting.com/political-mail/",
-        "phone": "https://fmcprinting.com/political-mail/"
+        "website": "https://www.ssicards.com/mailing-services/",
+        "email": "https://www.ssicards.com/contact/",
+        "phone": "https://www.ssicards.com/contact/"
       },
       "checked_on": "2026-12-22",
       "fec_identity_status": "not_linked",
