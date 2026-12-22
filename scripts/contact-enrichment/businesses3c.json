@@ -1,0 +1,128 @@
+[
+  {
+    "external_id": "directory:web:campaigndeputy.com",
+    "field": "phone",
+    "value": "202-915-0500",
+    "source": "https://www.campaigndeputy.com/lp/free-demo-1/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Demo and sales inquiries"
+  },
+  {
+    "external_id": "directory:web:campaigndeputy.com",
+    "field": "email",
+    "value": "sales@campaigndeputy.com",
+    "source": "https://www.campaigndeputy.com/lp/free-demo-1/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Demo and sales inquiries"
+  },
+  {
+    "external_id": "directory:web:melissa.com",
+    "field": "phone",
+    "value": "800-635-4772",
+    "source": "https://www.melissa.com/getting-started-with-melissa",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Sales line published as 1-800-MELISSA (635-4772)"
+  },
+  {
+    "external_id": "directory:web:melissa.com",
+    "field": "email",
+    "value": "sales@melissa.com",
+    "source": "https://www.melissa.com/getting-started-with-melissa",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Sales line published as 1-800-MELISSA (635-4772)"
+  },
+  {
+    "external_id": "directory:web:hubble.vote",
+    "field": "email",
+    "value": "hello@hubble.vote",
+    "source": "https://hubble.vote/pricing.html",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Hubble pricing inquiries"
+  },
+  {
+    "external_id": "directory:web:onlinecandidate.com",
+    "field": "phone",
+    "value": "845-926-3400",
+    "source": "https://www.onlinecandidate.com/contact/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Office contact page"
+  },
+  {
+    "external_id": "directory:web:onlinecandidate.com",
+    "field": "email",
+    "value": "contact@onlinecandidate.com",
+    "source": "https://www.onlinecandidate.com/contact/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Office contact page"
+  },
+  {
+    "external_id": "directory:web:reach.vote",
+    "field": "email",
+    "value": "info@reach.vote",
+    "source": "https://www.reach.vote/wp-content/uploads/Reach-Pricing-Sheet-20260101.pdf",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "2026 pricing sheet"
+  },
+  {
+    "external_id": "directory:web:rumbleup.com",
+    "field": "phone",
+    "value": "833-530-4400",
+    "source": "https://rumbleup.com/blog/conversation-automation-and-5-fresh-features",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Sales team contact"
+  },
+  {
+    "external_id": "directory:web:rumbleup.com",
+    "field": "email",
+    "value": "sales@rumbleup.com",
+    "source": "https://rumbleup.com/blog/conversation-automation-and-5-fresh-features",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Sales team contact"
+  },
+  {
+    "external_id": "directory:web:scaletowin.com",
+    "field": "email",
+    "value": "sales@scaletowin.com",
+    "source": "https://www.scaletowin.com/10dlc-political",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Sales inquiries for political messaging"
+  },
+  {
+    "external_id": "directory:web:stackadapt.com",
+    "field": "email",
+    "value": "info@stackadapt.com",
+    "source": "https://www.stackadapt.com/main/wp-content/uploads/sites/2/2025/12/20251207_Infographic_2026-Trends.pdf",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "2026 trends publication footer"
+  },
+  {
+    "external_id": "directory:web:strategus.com",
+    "field": "phone",
+    "value": "720-707-3304",
+    "source": "https://www.strategus.com/hubfs/Dynamic%20Creative%20Ads.pdf?hsLang=en",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Dynamic Creative Ads business contact"
+  },
+  {
+    "external_id": "directory:web:verastly.com",
+    "field": "phone",
+    "value": "208-567-4990",
+    "source": "https://www.verastly.com/contact",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Company line answered by AI assistant"
+  }
+]
