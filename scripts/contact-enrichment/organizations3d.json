@@ -1,0 +1,218 @@
+[
+  {
+    "external_id": "directory:organization:civicnation.org",
+    "field": "phone",
+    "value": "202-838-6964",
+    "source": "https://civicnation.org/terms-of-use/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "Organization questions and feedback"
+  },
+  {
+    "external_id": "directory:organization:civicnation.org",
+    "field": "email",
+    "value": "info@civicnation.org",
+    "source": "https://civicnation.org/terms-of-use/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "Organization questions and feedback"
+  },
+  {
+    "external_id": "directory:organization:aflcio.org",
+    "field": "phone",
+    "value": "202-637-5000",
+    "source": "https://aflcio.org/sites/default/files/2026-03/Letter%20to%20Apollo%20Global%20Management%E2%80%99s%20Lead%20Independent%20Director%20Gary%20Cohn%203.11.2026.pdf#page=1",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "2026 letterhead"
+  },
+  {
+    "external_id": "directory:organization:aft.org",
+    "field": "phone",
+    "value": "202-879-4400",
+    "source": "https://www.aft.org/sites/default/files/media/documents/2026/AFT%20Communications%20Intern%20Description%202026.pdf#page=1",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "2026 national office letterhead"
+  },
+  {
+    "external_id": "directory:organization:atr.org",
+    "field": "phone",
+    "value": "202-785-0266",
+    "source": "https://atr.org/contact-atr-a2883/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "Office line"
+  },
+  {
+    "external_id": "directory:fec:C00487470",
+    "field": "phone",
+    "value": "202-955-5500",
+    "source": "https://www.clubforgrowth.org/about/club-for-growth-action/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "Committee disclosure on Action page"
+  },
+  {
+    "external_id": "directory:organization:cei.org",
+    "field": "phone",
+    "value": "202-331-1010",
+    "source": "https://cei.org/experts/travis-burk/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "General inquiries, media excluded"
+  },
+  {
+    "external_id": "directory:organization:democracyforward.org",
+    "field": "email",
+    "value": "info@democracyforward.org",
+    "source": "https://democracyforward.org/wp-content/uploads/2025/12/DF-YearEndReport2023-Screen-Final-2-1.pdf#page=14",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "Impact report contact"
+  },
+  {
+    "external_id": "directory:organization:hawaiidemocrats.org",
+    "field": "phone",
+    "value": "808-596-2980",
+    "source": "https://www.hawaiidemocrats.org/_files/ugd/cac0ab_0df2598e489144bbb7fef2f5f8753462.pdf#page=2",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "2026 convention form office header"
+  },
+  {
+    "external_id": "directory:organization:floridadems.org",
+    "field": "phone",
+    "value": "850-222-3411",
+    "source": "https://floridadems.org/wp-content/uploads/2024/01/How-To-Run-For-District-Level-Delegate-2024.pdf#page=1",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "State party contact in 2024 guide"
+  },
+  {
+    "external_id": "directory:organization:headcount.org",
+    "field": "email",
+    "value": "info@headcount.org",
+    "source": "https://www.headcount.org/privacy-policy",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "How to contact us section"
+  },
+  {
+    "external_id": "directory:organization:illinois.gop",
+    "field": "email",
+    "value": "info@illinois.gop",
+    "source": "https://illinois.gop/gop-data-center/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "State party information requests"
+  },
+  {
+    "external_id": "directory:organization:nfib.com",
+    "field": "phone",
+    "value": "800-634-2669",
+    "source": "https://www.nfib.com/contact-us/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "NFIB-NOW contact line"
+  },
+  {
+    "external_id": "directory:organization:nul.org",
+    "field": "phone",
+    "value": "212-558-5300",
+    "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf#page=14",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "National office listing"
+  },
+  {
+    "external_id": "directory:organization:oregon.gop",
+    "field": "phone",
+    "value": "503-597-8881",
+    "source": "https://oregon.gop/wp-content/uploads/2024/05/May-2024-Newsletter.pdf#page=1",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "May 2024 party newsletter masthead"
+  },
+  {
+    "external_id": "directory:organization:oregon.gop",
+    "field": "email",
+    "value": "INFO@oregon.gop",
+    "source": "https://oregon.gop/wp-content/uploads/2024/05/May-2024-Newsletter.pdf#page=1",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "May 2024 party newsletter masthead"
+  },
+  {
+    "external_id": "directory:organization:protectdemocracy.org",
+    "field": "email",
+    "value": "info@protectdemocracy.org",
+    "source": "https://protectdemocracy.org/about/contact/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "General inquiries"
+  },
+  {
+    "external_id": "directory:organization:citizen.org",
+    "field": "phone",
+    "value": "202-588-1000",
+    "source": "https://www.citizen.org/wp-content/uploads/The-New-IGs-FINAL-PC-Report-12.10.2026.pdf#page=2",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "Main office listing"
+  },
+  {
+    "external_id": "directory:organization:reproductivefreedomforall.org",
+    "field": "phone",
+    "value": "202-973-3000",
+    "source": "https://reproductivefreedomforall.org/contact-us/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "General phone, fax excluded"
+  },
+  {
+    "external_id": "directory:organization:rga.org",
+    "field": "phone",
+    "value": "202-662-4140",
+    "source": "https://www.rga.org/about/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "About page telephone"
+  },
+  {
+    "external_id": "directory:organization:rslc.gop",
+    "field": "phone",
+    "value": "202-448-5160",
+    "source": "https://rslc.gop/wp-content/uploads/2025/05/2025-RLCC-Membership-Packet-Executive-Committee.pdf#page=14",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "RSLC footer in 2025 membership packet"
+  },
+  {
+    "external_id": "directory:organization:sdgop.com",
+    "field": "email",
+    "value": "office@sdgop.com",
+    "source": "https://www.sdgop.com/meeting/2026-summer-scc/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "State office questions"
+  },
+  {
+    "external_id": "directory:organization:voteriders.org",
+    "field": "email",
+    "value": "INFO@voteriders.org",
+    "source": "https://voteriders.org/wp-content/uploads/2026/03/20260310_VR_Overview.pdf#page=2",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "Organization overview contact"
+  },
+  {
+    "external_id": "directory:organization:yda.org",
+    "field": "email",
+    "value": "office@yda.org",
+    "source": "https://yda.org/privacy-policy/",
+    "checked_on": "2026-12-22",
+    "purpose": "public_organization_inquiries",
+    "note": "Organization postal and email section"
+  }
+]
