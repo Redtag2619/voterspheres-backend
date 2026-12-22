@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:lamorindaprinting.com",
+      "name": "Lamorinda Printing",
+      "website": "https://lamorindaprinting.com/",
+      "email": "mail@lamorindaprinting.com",
+      "phone": "925-592-7380",
+      "source_url": "https://lamorindaprinting.com/",
+      "field_sources": {
+        "website": "https://lamorindaprinting.com/",
+        "phone": "https://lamorindaprinting.com/",
+        "email": "https://lamorindaprinting.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:theprintersofoklahoma.com",
+      "name": "The Printers of Oklahoma",
+      "website": "https://www.theprintersofoklahoma.com/our-services/direct-mail/",
+      "email": "Mail@ThePrintersOfOklahoma.com",
+      "phone": "405-943-8855",
+      "source_url": "https://www.theprintersofoklahoma.com/our-services/direct-mail/",
+      "field_sources": {
+        "website": "https://www.theprintersofoklahoma.com/our-services/direct-mail/",
+        "phone": "https://www.theprintersofoklahoma.com/contact/",
+        "email": "https://www.theprintersofoklahoma.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:creativeprintconsulting.com",
+      "name": "Creative Print Consulting, LLC",
+      "website": "https://creativeprintconsulting.com/political.html",
+      "email": null,
+      "phone": "562-726-2807",
+      "source_url": "https://creativeprintconsulting.com/political.html",
+      "field_sources": {
+        "website": "https://creativeprintconsulting.com/political.html",
+        "phone": "https://creativeprintconsulting.com/about.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:performancemailing.com",
+      "name": "Performance Mailing",
+      "website": "https://performancemailing.com/",
+      "email": null,
+      "phone": "847-549-0500",
+      "source_url": "https://performancemailing.com/",
+      "field_sources": {
+        "website": "https://performancemailing.com/",
+        "phone": "https://performancemailing.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:press-print.net",
+      "name": "Press Print",
+      "website": "https://press-print.net/political-printing",
+      "email": "info@press-print.net",
+      "phone": "888-463-3102",
+      "source_url": "https://press-print.net/political-printing",
+      "field_sources": {
+        "website": "https://press-print.net/political-printing",
+        "phone": "https://press-print.net/contact-us",
+        "email": "https://press-print.net/contact-us"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printingpartners.net",
+      "name": "Printing Partners",
+      "website": "https://www.printingpartners.net/political-campaign-examples/",
+      "email": "News@PrintingPartners.net",
+      "phone": "317-635-2282",
+      "source_url": "https://www.printingpartners.net/political-campaign-examples/",
+      "field_sources": {
+        "website": "https://www.printingpartners.net/political-campaign-examples/",
+        "phone": "https://www.printingpartners.net/contact/",
+        "email": "https://www.printingpartners.net/services/direct-mailing-services/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:quartermileinc.com",
+      "name": "Quarter Mile Inc.",
+      "website": "https://quartermileinc.com/political/",
+      "email": null,
+      "phone": "956-722-7690",
+      "source_url": "https://quartermileinc.com/political/",
+      "field_sources": {
+        "website": "https://quartermileinc.com/political/",
+        "phone": "https://quartermileinc.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dallasprinting.com",
+      "name": "Dallas Printing",
+      "website": "https://dallasprinting.com/mails/",
+      "email": "service@dallasprinting.com",
+      "phone": "214-691-8325",
+      "source_url": "https://dallasprinting.com/mails/",
+      "field_sources": {
+        "website": "https://dallasprinting.com/mails/",
+        "phone": "https://dallasprinting.com/place-an-order/",
+        "email": "https://dallasprinting.com/place-an-order/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
