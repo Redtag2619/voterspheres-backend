@@ -1,0 +1,146 @@
+[
+  {
+    "external_id": "directory:web:amplifypublicaffairs.com",
+    "field": "phone",
+    "value": "202-809-6013",
+    "source": "https://www.amplifypublicaffairs.com/contact",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Get In Touch section"
+  },
+  {
+    "external_id": "directory:web:amplifypublicaffairs.com",
+    "field": "email",
+    "value": "info@amplifypublicaffairs.com",
+    "source": "https://www.amplifypublicaffairs.com/contact",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Get In Touch section"
+  },
+  {
+    "external_id": "directory:web:bluestate.co",
+    "field": "phone",
+    "value": "800-290-6826",
+    "source": "https://www.bluestate.co/who-we-are/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Shared US office line"
+  },
+  {
+    "external_id": "directory:web:michaelcookconsulting.com",
+    "field": "phone",
+    "value": "501-256-3032",
+    "source": "https://michaelcookconsulting.com/contact-us",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Company phone on Little Rock contact page"
+  },
+  {
+    "external_id": "directory:web:hamiltoncn.com",
+    "field": "phone",
+    "value": "646-912-9960",
+    "source": "https://www.hamiltoncn.com/contact",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Company contact page"
+  },
+  {
+    "external_id": "directory:web:hamiltoncn.com",
+    "field": "email",
+    "value": "Info@hamiltoncn.com",
+    "source": "https://www.hamiltoncn.com/contact",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Company contact page"
+  },
+  {
+    "external_id": "directory:web:haystaqdna.com",
+    "field": "phone",
+    "value": "202-548-2562",
+    "source": "https://haystaqdna.com/phone-email-appends/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Service inquiries"
+  },
+  {
+    "external_id": "directory:web:haystaqdna.com",
+    "field": "email",
+    "value": "info@haystaqdna.com",
+    "source": "https://haystaqdna.com/phone-email-appends/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Service inquiries"
+  },
+  {
+    "external_id": "directory:web:kcstrategies.com",
+    "field": "phone",
+    "value": "512-696-1417",
+    "source": "https://kcstrategies.com/connect/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Consultation inquiries"
+  },
+  {
+    "external_id": "directory:web:localcampaignpros.com",
+    "field": "phone",
+    "value": "323-686-8377",
+    "source": "https://www.localcampaignpros.com/contact",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Start a conversation section"
+  },
+  {
+    "external_id": "directory:web:localcampaignpros.com",
+    "field": "email",
+    "value": "info@localcampaignpros.com",
+    "source": "https://www.localcampaignpros.com/contact",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Start a conversation section"
+  },
+  {
+    "external_id": "directory:web:strategy77.com",
+    "field": "phone",
+    "value": "405-334-7919",
+    "source": "https://www.strategy77.com/home",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Company inquiry form section"
+  },
+  {
+    "external_id": "directory:web:strategy77.com",
+    "field": "email",
+    "value": "info@strategy77.com",
+    "source": "https://www.strategy77.com/home",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Company inquiry form section"
+  },
+  {
+    "external_id": "directory:web:tjpstrategies.com",
+    "field": "phone",
+    "value": "816-368-0071",
+    "source": "https://tjpstrategies.com/contact/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Company contact page"
+  },
+  {
+    "external_id": "directory:web:tjpstrategies.com",
+    "field": "email",
+    "value": "info@tjpstrategies.com",
+    "source": "https://tjpstrategies.com/contact/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Company contact page"
+  },
+  {
+    "external_id": "directory:web:fieldhousecampaigns.com",
+    "field": "phone",
+    "value": "317-527-1047",
+    "source": "https://www.fieldhousecampaigns.com/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Indianapolis company contact footer"
+  }
+]
