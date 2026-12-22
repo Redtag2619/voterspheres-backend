@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:abracadabraprinting.com",
+      "name": "Abracadabra Printing",
+      "website": "https://www.abracadabraprinting.com/feature/union-political-printing/",
+      "email": "Service@AbracadabraPrinting.com",
+      "phone": "206-343-9087",
+      "source_url": "https://www.abracadabraprinting.com/feature/union-political-printing/",
+      "field_sources": {
+        "website": "https://www.abracadabraprinting.com/feature/union-political-printing/",
+        "phone": "https://www.abracadabraprinting.com/contact-us/",
+        "email": "https://www.abracadabraprinting.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dfwcheapsignsdirect.com",
+      "name": "DFW Cheap Signs Direct",
+      "website": "https://dfwcheapsignsdirect.com/",
+      "email": "dfwcheapsignsdirect@gmail.com",
+      "phone": "817-808-2888",
+      "source_url": "https://dfwcheapsignsdirect.com/",
+      "field_sources": {
+        "website": "https://dfwcheapsignsdirect.com/",
+        "phone": "https://dfwcheapsignsdirect.com/contact-us/",
+        "email": "https://dfwcheapsignsdirect.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:skymailint.com",
+      "name": "Skymail International",
+      "website": "https://www.skymailint.com/inkjet-printing/",
+      "email": null,
+      "phone": "801-977-8900",
+      "source_url": "https://www.skymailint.com/inkjet-printing/",
+      "field_sources": {
+        "website": "https://www.skymailint.com/inkjet-printing/",
+        "phone": "https://www.skymailint.com/hours-of-operation/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dtcprintbrokers.com",
+      "name": "DTC Print Brokers",
+      "website": "https://dtcprintbrokers.com/services/",
+      "email": null,
+      "phone": "303-792-9757",
+      "source_url": "https://dtcprintbrokers.com/services/",
+      "field_sources": {
+        "website": "https://dtcprintbrokers.com/services/",
+        "phone": "https://dtcprintbrokers.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:digitizemedia.co",
+      "name": "Digitize Media",
+      "website": "https://www.digitizemedia.co/political-mail.php",
+      "email": "bdmpsorders@gmail.com",
+      "phone": "510-251-8660",
+      "source_url": "https://www.digitizemedia.co/political-mail.php",
+      "field_sources": {
+        "website": "https://www.digitizemedia.co/political-mail.php",
+        "phone": "https://www.digitizemedia.co/contact.php",
+        "email": "https://www.digitizemedia.co/contact.php"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bzmailing.com",
+      "name": "BZ Mailing Services, Inc.",
+      "website": "https://bzmailing.com/political-direct-mail",
+      "email": null,
+      "phone": "386-274-1447",
+      "source_url": "https://bzmailing.com/political-direct-mail",
+      "field_sources": {
+        "website": "https://bzmailing.com/political-direct-mail",
+        "phone": "https://bzmailing.com/get-quote"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:delftprinting.com",
+      "name": "Delft Printing, Inc.",
+      "website": "https://delftprinting.com/product/group/Mailing",
+      "email": "info@delftprinting.com",
+      "phone": "716-683-1100",
+      "source_url": "https://delftprinting.com/product/group/Mailing",
+      "field_sources": {
+        "website": "https://delftprinting.com/product/group/Mailing",
+        "phone": "https://delftprinting.com/content/Contact-Us",
+        "email": "https://delftprinting.com/content/Contact-Us"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printpapa.com",
+      "name": "PrintPapa",
+      "website": "https://www.printpapa.com/eshop/pc/Political-Campaign-Direct-Mail-Postcards-c665.htm",
+      "email": "contact@printpapa.com",
+      "phone": "408-567-9553",
+      "source_url": "https://www.printpapa.com/eshop/pc/Political-Campaign-Direct-Mail-Postcards-c665.htm",
+      "field_sources": {
+        "website": "https://www.printpapa.com/eshop/pc/Political-Campaign-Direct-Mail-Postcards-c665.htm",
+        "phone": "https://www.printpapa.com/eshop/pc/contact-us.asp",
+        "email": "https://www.printpapa.com/eshop/pc/privacy-policy.asp"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
