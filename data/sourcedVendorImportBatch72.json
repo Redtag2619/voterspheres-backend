@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:tristateprinting.net",
+      "name": "Tri-State Printing, Inc.",
+      "website": "https://tristateprinting.net/campaign-print/",
+      "email": "info@tristateprinting.net",
+      "phone": "301-733-9560",
+      "source_url": "https://tristateprinting.net/campaign-print/",
+      "field_sources": {
+        "website": "https://tristateprinting.net/campaign-print/",
+        "phone": "https://tristateprinting.net/contact/",
+        "email": "https://tristateprinting.net/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pnpncinc.com",
+      "name": "PNP NC INC",
+      "website": "https://pnpncinc.com/",
+      "email": "pnpncinc@gmail.com",
+      "phone": "252-496-0041",
+      "source_url": "https://pnpncinc.com/",
+      "field_sources": {
+        "website": "https://pnpncinc.com/",
+        "phone": "https://pnpncinc.com/contact-us/",
+        "email": "https://pnpncinc.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:kennedyprinting.com",
+      "name": "Kennedy Printing Company",
+      "website": "https://kennedyprinting.com/",
+      "email": "info@kennedyprinting.com",
+      "phone": "215-474-5150",
+      "source_url": "https://kennedyprinting.com/",
+      "field_sources": {
+        "website": "https://kennedyprinting.com/",
+        "phone": "https://kennedyprinting.com/contact/",
+        "email": "https://kennedyprinting.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:breakerpress.com",
+      "name": "Breaker Press",
+      "website": "https://www.breakerpress.com/",
+      "email": null,
+      "phone": "773-927-1666",
+      "source_url": "https://www.breakerpress.com/",
+      "field_sources": {
+        "website": "https://www.breakerpress.com/",
+        "phone": "https://www.breakerpress.com/contact"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:autoprintomaha.com",
+      "name": "Automatic Printing Co.",
+      "website": "https://www.autoprintomaha.com/union",
+      "email": null,
+      "phone": "402-341-2351",
+      "source_url": "https://www.autoprintomaha.com/union",
+      "field_sources": {
+        "website": "https://www.autoprintomaha.com/union",
+        "phone": "https://www.autoprintomaha.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:integriprint.com",
+      "name": "IntegriPrint, Inc.",
+      "website": "https://integriprint.com/political-campaign-print-marketing-materials/",
+      "email": "clientcare@integriprint.com",
+      "phone": "763-682-3750",
+      "source_url": "https://integriprint.com/political-campaign-print-marketing-materials/",
+      "field_sources": {
+        "website": "https://integriprint.com/political-campaign-print-marketing-materials/",
+        "phone": "https://integriprint.com/contact-us/",
+        "email": "https://integriprint.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:go2innovation.com",
+      "name": "Innovation Printing and Promotions",
+      "website": "https://www.go2innovation.com/feature/political-printing/",
+      "email": null,
+      "phone": "718-641-2222",
+      "source_url": "https://www.go2innovation.com/feature/political-printing/",
+      "field_sources": {
+        "website": "https://www.go2innovation.com/feature/political-printing/",
+        "phone": "https://www.go2innovation.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:thomasgraphicsinc.com",
+      "name": "Thomas Graphics, Inc.",
+      "website": "https://www.thomasgraphicsinc.com/products_and_services/direct-mail.html",
+      "email": null,
+      "phone": "512-719-3535",
+      "source_url": "https://www.thomasgraphicsinc.com/products_and_services/direct-mail.html",
+      "field_sources": {
+        "website": "https://www.thomasgraphicsinc.com/products_and_services/direct-mail.html",
+        "phone": "https://www.thomasgraphicsinc.com/who-we-are/contact.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
