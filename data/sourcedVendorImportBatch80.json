@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:assureddirectmail.com",
+      "name": "Assured Direct Mail",
+      "website": "https://www.assureddirectmail.com/direct-mailing.html",
+      "email": "info@assureddirectmail.com",
+      "phone": "801-331-6400",
+      "source_url": "https://www.assureddirectmail.com/direct-mailing.html",
+      "field_sources": {
+        "website": "https://www.assureddirectmail.com/direct-mailing.html",
+        "phone": "https://www.assureddirectmail.com/contact-us.html",
+        "email": "https://www.assureddirectmail.com/contact-us.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rangerprinting.com",
+      "name": "Ranger Printing",
+      "website": "https://rangerprinting.com/printing/",
+      "email": "shop@rangeronline.com",
+      "phone": "407-869-0024",
+      "source_url": "https://rangerprinting.com/printing/",
+      "field_sources": {
+        "website": "https://rangerprinting.com/printing/",
+        "phone": "https://rangerprinting.com/contact/",
+        "email": "https://rangerprinting.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:shamrockprinters.com",
+      "name": "Shamrock Printing Company",
+      "website": "https://shamrockprinters.com/mailing-services",
+      "email": "orders@ShamrockPrinters.com",
+      "phone": "586-752-8580",
+      "source_url": "https://shamrockprinters.com/mailing-services",
+      "field_sources": {
+        "website": "https://shamrockprinters.com/mailing-services",
+        "phone": "https://shamrockprinters.com/contact-us",
+        "email": "https://shamrockprinters.com/contact-us"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:post-press.com",
+      "name": "Post Press Specialties",
+      "website": "https://post-press.com/puttubg-the-post-in-post-press-specialties/amp/",
+      "email": null,
+      "phone": "816-257-1919",
+      "source_url": "https://post-press.com/puttubg-the-post-in-post-press-specialties/amp/",
+      "field_sources": {
+        "website": "https://post-press.com/puttubg-the-post-in-post-press-specialties/amp/",
+        "phone": "https://post-press.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:theschielegroup.com",
+      "name": "The Schiele Group",
+      "website": "https://www.theschielegroup.com/post/political-campaign-printing-union-bug-printing-that-builds-trust",
+      "email": "sales@schielegroup.com",
+      "phone": "847-434-5455",
+      "source_url": "https://www.theschielegroup.com/post/political-campaign-printing-union-bug-printing-that-builds-trust",
+      "field_sources": {
+        "website": "https://www.theschielegroup.com/post/political-campaign-printing-union-bug-printing-that-builds-trust",
+        "phone": "https://www.theschielegroup.com/",
+        "email": "https://www.theschielegroup.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:linemark.com",
+      "name": "Linemark",
+      "website": "https://www.linemark.com/get-out-the-vote-postcard-printing-for-voter-outreach/",
+      "email": null,
+      "phone": "301-925-9000",
+      "source_url": "https://www.linemark.com/get-out-the-vote-postcard-printing-for-voter-outreach/",
+      "field_sources": {
+        "website": "https://www.linemark.com/get-out-the-vote-postcard-printing-for-voter-outreach/",
+        "phone": "https://www.linemark.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:m13print.com",
+      "name": "M13 Graphics",
+      "website": "https://m13print.com/political-printing",
+      "email": null,
+      "phone": "847-310-1913",
+      "source_url": "https://m13print.com/political-printing",
+      "field_sources": {
+        "website": "https://m13print.com/political-printing",
+        "phone": "https://m13print.com/contact"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:themarvelgroup.com",
+      "name": "The Marvel Group, LLC",
+      "website": "https://www.themarvelgroup.com/directmail.html",
+      "email": null,
+      "phone": "816-228-9000",
+      "source_url": "https://www.themarvelgroup.com/directmail.html",
+      "field_sources": {
+        "website": "https://www.themarvelgroup.com/directmail.html",
+        "phone": "https://www.themarvelgroup.com/directmail.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
