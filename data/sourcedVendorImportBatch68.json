@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:wpprinting.com",
+      "name": "Westerleigh Press",
+      "website": "https://wpprinting.com/political-printing/",
+      "email": "info@wpprinting.com",
+      "phone": null,
+      "source_url": "https://wpprinting.com/political-printing/",
+      "field_sources": {
+        "website": "https://wpprinting.com/political-printing/",
+        "email": "https://wpprinting.com/political-printing/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pdqvegas.com",
+      "name": "PDQ Printing of Las Vegas",
+      "website": "https://www.pdqvegas.com/",
+      "email": null,
+      "phone": "702-876-3235",
+      "source_url": "https://www.pdqvegas.com/",
+      "field_sources": {
+        "website": "https://www.pdqvegas.com/",
+        "phone": "https://www.pdqvegas.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pdqri.com",
+      "name": "PDQ Graphics",
+      "website": "https://pdqri.com/",
+      "email": null,
+      "phone": "401-849-3820",
+      "source_url": "https://pdqri.com/",
+      "field_sources": {
+        "website": "https://pdqri.com/",
+        "phone": "https://pdqri.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printingspecialist.com",
+      "name": "Printing Specialist",
+      "website": "https://printingspecialist.com/political-campaigns/",
+      "email": "info@printingspecialist.com",
+      "phone": "410-768-3200",
+      "source_url": "https://printingspecialist.com/political-campaigns/",
+      "field_sources": {
+        "website": "https://printingspecialist.com/political-campaigns/",
+        "email": "https://printingspecialist.com/political-campaigns/",
+        "phone": "https://printingspecialist.com/political-campaigns/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:plsprint.com",
+      "name": "PLS Print",
+      "website": "https://plsprint.com/",
+      "email": "support@plsprint.com",
+      "phone": "727-573-1763",
+      "source_url": "https://plsprint.com/",
+      "field_sources": {
+        "website": "https://plsprint.com/",
+        "email": "https://plsprint.com/",
+        "phone": "https://plsprint.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mpressnow.com",
+      "name": "MPress",
+      "website": "https://mpressnow.com/who-we-work-with/",
+      "email": "info@mpressnow.com",
+      "phone": "504-524-8248",
+      "source_url": "https://mpressnow.com/who-we-work-with/",
+      "field_sources": {
+        "website": "https://mpressnow.com/who-we-work-with/",
+        "email": "https://mpressnow.com/who-we-work-with/",
+        "phone": "https://mpressnow.com/who-we-work-with/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:poweredbyprisma.com",
+      "name": "Prisma",
+      "website": "https://www.poweredbyprisma.com/solutions/political-mail/",
+      "email": null,
+      "phone": "602-243-5777",
+      "source_url": "https://www.poweredbyprisma.com/solutions/political-mail/",
+      "field_sources": {
+        "website": "https://www.poweredbyprisma.com/solutions/political-mail/",
+        "phone": "https://www.poweredbyprisma.com/solutions/political-mail/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mpuptown.com",
+      "name": "Minuteman Press Uptown",
+      "website": "https://www.mpuptown.com/products-services/union-printing.html",
+      "email": null,
+      "phone": "612-870-0777",
+      "source_url": "https://www.mpuptown.com/products-services/union-printing.html",
+      "field_sources": {
+        "website": "https://www.mpuptown.com/products-services/union-printing.html",
+        "phone": "https://www.mpuptown.com/products-services/union-printing.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
