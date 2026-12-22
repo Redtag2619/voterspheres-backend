@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:raffprinting.com",
+      "name": "Raff Printing",
+      "website": "https://raffprinting.com/audiences/political-communications/",
+      "email": "sales@raffprinting.com",
+      "phone": "412-431-4044",
+      "source_url": "https://raffprinting.com/audiences/political-communications/",
+      "field_sources": {
+        "website": "https://raffprinting.com/audiences/political-communications/",
+        "phone": "https://raffprinting.com/contact/",
+        "email": "https://raffprinting.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:paw-prints.com",
+      "name": "Paw Print & Mail",
+      "website": "https://paw-prints.com/servicecenter/political-campaign-production.html",
+      "email": "printcare@paw-prints.com",
+      "phone": "802-865-2872",
+      "source_url": "https://paw-prints.com/servicecenter/political-campaign-production.html",
+      "field_sources": {
+        "website": "https://paw-prints.com/servicecenter/political-campaign-production.html",
+        "phone": "https://paw-prints.com/servicecenter/political-campaign-production.html",
+        "email": "https://paw-prints.com/servicecenter/political-campaign-production.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:abcprintingink.com",
+      "name": "ABC Marketing",
+      "website": "https://abcprintingink.com/print-mail.php?id=political-mailings",
+      "email": null,
+      "phone": "203-468-1245",
+      "source_url": "https://abcprintingink.com/print-mail.php?id=political-mailings",
+      "field_sources": {
+        "website": "https://abcprintingink.com/print-mail.php?id=political-mailings",
+        "phone": "https://abcprintingink.com/?id=contact-us"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:directfxsolutions.com",
+      "name": "DirectFX Solutions",
+      "website": "https://directfxsolutions.com/direct-mail/",
+      "email": "sales@directfxsolutions.com",
+      "phone": "901-344-8169",
+      "source_url": "https://directfxsolutions.com/direct-mail/",
+      "field_sources": {
+        "website": "https://directfxsolutions.com/direct-mail/",
+        "phone": "https://directfxsolutions.com/contact/",
+        "email": "https://directfxsolutions.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:citypressllc.com",
+      "name": "City Press, LLC",
+      "website": "https://www.citypressllc.com/political-campaigns",
+      "email": "citypress@ezmailingllc.com",
+      "phone": "812-814-3013",
+      "source_url": "https://www.citypressllc.com/political-campaigns",
+      "field_sources": {
+        "website": "https://www.citypressllc.com/political-campaigns",
+        "phone": "https://www.citypressllc.com/request-quote",
+        "email": "https://www.citypressllc.com/request-quote"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:westernmailers.com",
+      "name": "Western Mailers",
+      "website": "https://westernmailers.com/",
+      "email": null,
+      "phone": "605-721-5779",
+      "source_url": "https://westernmailers.com/",
+      "field_sources": {
+        "website": "https://westernmailers.com/",
+        "phone": "https://westernmailers.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mastermailer.com",
+      "name": "Mastermailer, Inc.",
+      "website": "https://mastermailer.com/",
+      "email": "info@mastermailer.com",
+      "phone": "954-921-0000",
+      "source_url": "https://mastermailer.com/",
+      "field_sources": {
+        "website": "https://mastermailer.com/",
+        "phone": "https://mastermailer.com/",
+        "email": "https://mastermailer.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:turnheadsmarketing.com",
+      "name": "TurnHeads Marketing",
+      "website": "https://turnheadsmarketing.com/political-campaign-fulfillment-services/political-direct-mail/",
+      "email": null,
+      "phone": "770-771-5085",
+      "source_url": "https://turnheadsmarketing.com/political-campaign-fulfillment-services/political-direct-mail/",
+      "field_sources": {
+        "website": "https://turnheadsmarketing.com/political-campaign-fulfillment-services/political-direct-mail/",
+        "phone": "https://turnheadsmarketing.com/contact-turnheads-marketing/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
