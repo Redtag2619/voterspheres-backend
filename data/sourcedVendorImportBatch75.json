@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:advertisersprinting.com",
+      "name": "The Advertisers Printing Company",
+      "website": "https://advertisersprinting.com/commercials/political-campaign-direct-print-provider/",
+      "email": null,
+      "phone": "314-652-9924",
+      "source_url": "https://advertisersprinting.com/commercials/political-campaign-direct-print-provider/",
+      "field_sources": {
+        "website": "https://advertisersprinting.com/commercials/political-campaign-direct-print-provider/",
+        "phone": "https://advertisersprinting.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:compucolor.com",
+      "name": "Compucolor",
+      "website": "https://www.compucolor.com/directmail.html",
+      "email": "printing@compucolor.com",
+      "phone": "516-358-0000",
+      "source_url": "https://www.compucolor.com/directmail.html",
+      "field_sources": {
+        "website": "https://www.compucolor.com/directmail.html",
+        "phone": "https://www.compucolor.com/directmail.html",
+        "email": "https://www.compucolor.com/directmail.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:strategicfactory.com",
+      "name": "Strategic Factory",
+      "website": "https://strategicfactory.com/maryland-campaign-services/",
+      "email": "info@strategicfactory.com",
+      "phone": "443-548-3500",
+      "source_url": "https://strategicfactory.com/maryland-campaign-services/",
+      "field_sources": {
+        "website": "https://strategicfactory.com/maryland-campaign-services/",
+        "phone": "https://strategicfactory.com/contact/",
+        "email": "https://strategicfactory.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pf-solutions.com",
+      "name": "Print Farm Solutions",
+      "website": "https://www.pf-solutions.com/political-campaign-mail-printing-services/",
+      "email": "info@printfarm.com",
+      "phone": "305-592-2895",
+      "source_url": "https://www.pf-solutions.com/political-campaign-mail-printing-services/",
+      "field_sources": {
+        "website": "https://www.pf-solutions.com/political-campaign-mail-printing-services/",
+        "phone": "https://www.pf-solutions.com/contact/",
+        "email": "https://www.pf-solutions.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:acepm.com",
+      "name": "ACE Printing and Mailing",
+      "website": "https://acepm.com/content/DirectMail",
+      "email": "orders@acepm.com",
+      "phone": "410-641-3636",
+      "source_url": "https://acepm.com/content/DirectMail",
+      "field_sources": {
+        "website": "https://acepm.com/content/DirectMail",
+        "phone": "https://acepm.com/content/Contact-Us",
+        "email": "https://acepm.com/content/Contact-Us"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:uptownpress.com",
+      "name": "Uptown Press",
+      "website": "https://www.uptownpress.com/political.php",
+      "email": "contact@uptownpress.com",
+      "phone": "410-889-8686",
+      "source_url": "https://www.uptownpress.com/political.php",
+      "field_sources": {
+        "website": "https://www.uptownpress.com/political.php",
+        "phone": "https://www.uptownpress.com/contact.php",
+        "email": "https://www.uptownpress.com/contact.php"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:directoneinc.com",
+      "name": "Direct One",
+      "website": "https://www.directoneinc.com/political",
+      "email": "sales@directoneinc.com",
+      "phone": "407-673-4500",
+      "source_url": "https://www.directoneinc.com/political",
+      "field_sources": {
+        "website": "https://www.directoneinc.com/political",
+        "phone": "https://www.directoneinc.com/get-a-quote",
+        "email": "https://www.directoneinc.com/get-a-quote"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:harcourtpolitical.com",
+      "name": "Harcourt Political",
+      "website": "https://www.harcourtpolitical.com/",
+      "email": null,
+      "phone": "800-428-6584",
+      "source_url": "https://www.harcourtpolitical.com/",
+      "field_sources": {
+        "website": "https://www.harcourtpolitical.com/",
+        "phone": "https://www.harcourtpolitical.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
