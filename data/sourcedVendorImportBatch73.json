@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:emokc.com",
+      "name": "Postcards-Direct LLC",
+      "website": "https://emokc.com/",
+      "email": "info@emokc.com",
+      "phone": "405-524-4004",
+      "source_url": "https://emokc.com/",
+      "field_sources": {
+        "website": "https://emokc.com/",
+        "phone": "https://emokc.com/",
+        "email": "https://emokc.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:printingandmailinglv.com",
+      "name": "Printing & Mailing LV",
+      "website": "https://printingandmailinglv.com/",
+      "email": "info@printingandmailinglv.com",
+      "phone": "888-523-0165",
+      "source_url": "https://printingandmailinglv.com/",
+      "field_sources": {
+        "website": "https://printingandmailinglv.com/",
+        "phone": "https://printingandmailinglv.com/",
+        "email": "https://printingandmailinglv.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:burlingtonpress.com",
+      "name": "Burlington Press",
+      "website": "https://burlingtonpress.com/services/political-campaign-marketing/",
+      "email": "experts@burlingtonpress.com",
+      "phone": "609-387-0030",
+      "source_url": "https://burlingtonpress.com/services/political-campaign-marketing/",
+      "field_sources": {
+        "website": "https://burlingtonpress.com/services/political-campaign-marketing/",
+        "phone": "https://burlingtonpress.com/contact/",
+        "email": "https://burlingtonpress.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:compumail.net",
+      "name": "CompuMail Corporation",
+      "website": "https://www.compumail.net/index.html",
+      "email": null,
+      "phone": "860-628-2770",
+      "source_url": "https://www.compumail.net/index.html",
+      "field_sources": {
+        "website": "https://www.compumail.net/index.html",
+        "phone": "https://www.compumail.net/contact.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:minutemanbellerose.com",
+      "name": "Minuteman Press of Bellerose",
+      "website": "https://www.minutemanbellerose.com/products_services/product_pages/politicalcampaignmaterials.html",
+      "email": "info@minutemanbellerose.com",
+      "phone": "718-343-5440",
+      "source_url": "https://www.minutemanbellerose.com/products_services/product_pages/politicalcampaignmaterials.html",
+      "field_sources": {
+        "website": "https://www.minutemanbellerose.com/products_services/product_pages/politicalcampaignmaterials.html",
+        "phone": "https://www.minutemanbellerose.com/contact_and_location_info/locations.html",
+        "email": "https://www.minutemanbellerose.com/contact_and_location_info/locations.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:citymailusa.com",
+      "name": "CITYMAIL USA",
+      "website": "https://citymailusa.com/political-mail",
+      "email": "info@citymailusa.com",
+      "phone": "978-587-2051",
+      "source_url": "https://citymailusa.com/political-mail",
+      "field_sources": {
+        "website": "https://citymailusa.com/political-mail",
+        "phone": "https://citymailusa.com/contact",
+        "email": "https://citymailusa.com/design-services"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:woodsandassoc.com",
+      "name": "Woods & Associates",
+      "website": "https://www.woodsandassoc.com/about-us",
+      "email": null,
+      "phone": "978-230-1166",
+      "source_url": "https://www.woodsandassoc.com/about-us",
+      "field_sources": {
+        "website": "https://www.woodsandassoc.com/about-us",
+        "phone": "https://www.woodsandassoc.com/contact"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:reynoldsdewalt.com",
+      "name": "Reynolds DeWalt",
+      "website": "https://reynoldsdewalt.com/slide/",
+      "email": null,
+      "phone": "800-477-4681",
+      "source_url": "https://reynoldsdewalt.com/slide/",
+      "field_sources": {
+        "website": "https://reynoldsdewalt.com/slide/",
+        "phone": "https://reynoldsdewalt.com/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
