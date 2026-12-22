@@ -1,0 +1,38 @@
+[
+  {
+    "external_id": "directory:web:1-vision.com",
+    "field": "phone",
+    "value": "888-403-5980",
+    "source": "https://www.1-vision.com/get-in-touch/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Business inquiries"
+  },
+  {
+    "external_id": "directory:web:bouchardgold.com",
+    "field": "phone",
+    "value": "512-330-9599",
+    "source": "https://www.bouchardgold.com/philosophy",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Austin office footer"
+  },
+  {
+    "external_id": "directory:web:mailingcenter.net",
+    "field": "phone",
+    "value": "214-747-6244",
+    "source": "https://mailingcenter.net/get-a-quote/",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Quote line, fax excluded"
+  },
+  {
+    "external_id": "directory:web:monacogroup.com",
+    "field": "phone",
+    "value": "714-505-5180",
+    "source": "https://www.monacogroup.com/services-1",
+    "checked_on": "2026-12-22",
+    "purpose": "general_business",
+    "note": "Company phone under customer inquiries"
+  }
+]
