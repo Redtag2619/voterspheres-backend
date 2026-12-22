@@ -1,0 +1,490 @@
+{
+  "mail": [
+    {
+      "external_id": "directory:web:thelukenscompany.com",
+      "field": "email",
+      "value": "info@thelukenscompany.com",
+      "source": "https://thelukenscompany.com/the-latest/the-state-of-the-production-industry/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 production inquiries",
+      "phone": "703-845-8484"
+    },
+    {
+      "external_id": "directory:web:universalmailworks.com",
+      "field": "email",
+      "value": "info@universalmailworks.com",
+      "source": "https://www.universalmailworks.com/quote",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Indexed official page \u2014 quote requests",
+      "phone": "562-261-9100"
+    },
+    {
+      "external_id": "directory:web:mailprosusa.com",
+      "field": "email",
+      "value": "sales@mailprosusa.com",
+      "source": "https://mailprosusa.com/eddm-quote/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Indexed official page \u2014 quote requests",
+      "phone": "949-380-9500"
+    },
+    {
+      "external_id": "directory:web:printpolitical.net",
+      "field": "email",
+      "value": "info@printpolitical.net",
+      "source": "https://printpolitical.net/printing-services.html",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "850-509-1964"
+    },
+    {
+      "external_id": "directory:web:teamconceptprinting.com",
+      "field": "email",
+      "value": "sales@teamconceptprinting.com",
+      "source": "https://www.teamconceptprinting.com/tradeshow-displays",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "866-653-8326"
+    },
+    {
+      "external_id": "directory:web:valleypl.com",
+      "field": "email",
+      "value": "sales@valleypl.com",
+      "source": "https://valleypl.com/quote/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 quote requests",
+      "phone": "316-755-0061"
+    },
+    {
+      "external_id": "directory:web:burtonmayer.com",
+      "field": "email",
+      "value": "sales@burtonmayer.com",
+      "source": "https://www.burtonmayer.com/contact-us/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 quote requests",
+      "phone": "262-781-0770"
+    },
+    {
+      "external_id": "directory:web:creativeforms.com",
+      "field": "email",
+      "value": "sales@creativeforms.com",
+      "source": "https://www.creativeforms.com/contact-us",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "410-242-8300"
+    },
+    {
+      "external_id": "directory:web:printtech.com",
+      "field": "email",
+      "value": "info@printtech.com",
+      "source": "https://printtech.com/contact/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "412-963-1500"
+    },
+    {
+      "external_id": "directory:web:printmailpro.com",
+      "field": "email",
+      "value": "contact@printmailpro.com",
+      "source": "https://printmailpro.com/about-us/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Indexed official page \u2014 published contact",
+      "phone": "888-208-1749"
+    },
+    {
+      "external_id": "directory:web:visioncreativesolutions.com",
+      "field": "email",
+      "value": "info@visioncreativesolutions.com",
+      "source": "https://www.visioncreativesolutions.com/design-print/union-printer-political-printer",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "814-938-5864"
+    },
+    {
+      "external_id": "directory:web:1-vision.com",
+      "field": "email",
+      "value": "sales@1-vision.com",
+      "source": "https://www.1-vision.com/knowledge/what-is-direct-mail",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 direct mail sales",
+      "phone": "888-403-5980"
+    },
+    {
+      "external_id": "directory:web:sterlingprinting.com",
+      "field": "email",
+      "value": "sales@sterlingprinting.com",
+      "source": "https://www.sterlingprinting.com/aboutus/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "781-481-1234"
+    },
+    {
+      "external_id": "directory:web:graceprinting.com",
+      "field": "email",
+      "value": "info@graceprinting.com",
+      "source": "https://graceprinting.com/get-a-quote/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Indexed official page \u2014 quote requests",
+      "phone": "847-423-2100"
+    },
+    {
+      "external_id": "directory:web:printedimage.com",
+      "field": "email",
+      "value": "sales@printedimage.com",
+      "source": "https://printedimage.com/contact-us/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 sales",
+      "phone": "614-221-1412"
+    },
+    {
+      "external_id": "directory:web:hypedupmedia.com",
+      "field": "email",
+      "value": "info@hypedupmedia.com",
+      "source": "https://hypedupmedia.com/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Indexed official page \u2014 published contact",
+      "phone": "954-417-7113"
+    },
+    {
+      "external_id": "directory:web:politicalcampaignsuperstore.com",
+      "field": "email",
+      "value": "Info@PoliticalCampaignSuperstore.com",
+      "source": "https://politicalcampaignsuperstore.com/contact-us/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "202-271-0900"
+    }
+  ],
+  "consultants": [
+    {
+      "external_id": "directory:web:bluestate.co",
+      "field": "email",
+      "value": "hello@bluestate.co",
+      "source": "https://www.bluestate.co/report/new-research-heres-what-u-s-donors-are-telling-us-about-giving-in-2026/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 research inquiries",
+      "phone": "800-290-6826"
+    },
+    {
+      "external_id": "directory:web:cygn.al",
+      "field": "email",
+      "value": "info@cygn.al",
+      "source": "https://cygn.al/wp-content/uploads/2024/10/Cygnal-Election-2024-Focus-Group_Analysis.pdf#page=9",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 report footer",
+      "phone": "202-505-5314"
+    },
+    {
+      "external_id": "directory:web:gmmb.com",
+      "field": "email",
+      "value": "info@gmmb.com",
+      "source": "https://www.gmmb.com/news/generative-ai-engine-optimization-geo-warrants-your-immediate-attention/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Indexed official page \u2014 published contact",
+      "phone": "202-338-8700"
+    },
+    {
+      "external_id": "directory:web:victoryenterprises.com",
+      "field": "email",
+      "value": "info@victoryenterprises.com",
+      "source": "https://www.victoryenterprises.com/about/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Indexed official page \u2014 published contact",
+      "phone": "563-362-2255"
+    },
+    {
+      "external_id": "directory:web:campaignnow.com",
+      "field": "email",
+      "value": "info@campaignnow.com",
+      "source": "https://www.campaignnow.com/contact",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "512-582-3421"
+    },
+    {
+      "external_id": "directory:web:muelrathpublicaffairs.com",
+      "field": "email",
+      "value": "info@muelrathpublicaffairs.com",
+      "source": "https://www.muelrathpublicaffairs.com/contact/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "707-542-4078"
+    },
+    {
+      "external_id": "directory:web:madisonstrategiesllc.com",
+      "field": "email",
+      "value": "info@madisonstrategiesllc.com",
+      "source": "https://www.madisonstrategiesllc.com/contact/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "202-888-1764"
+    }
+  ],
+  "businesses": [
+    {
+      "external_id": "directory:web:aristotle.com",
+      "field": "email",
+      "value": "sales@aristotle.com",
+      "source": "https://www.aristotle.com/wp-content/uploads/2024/07/Improve-Call-Time-with-Aristotle-Campaign-Manager.pdf#page=1",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 sales",
+      "phone": "202-543-8345"
+    },
+    {
+      "external_id": "directory:web:catalist.us",
+      "field": "email",
+      "value": "info@catalist.us",
+      "source": "https://catalist.us/analytics-models/top/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 polling inquiries",
+      "phone": "202-962-7200"
+    },
+    {
+      "external_id": "directory:web:nationbuilder.com",
+      "field": "email",
+      "value": "info@nationbuilder.com",
+      "source": "https://nationbuilder.com/enterprise_contact",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Indexed official page \u2014 published contact",
+      "phone": "213-992-4809"
+    },
+    {
+      "external_id": "directory:web:signoutfitters.com",
+      "field": "email",
+      "value": "sales@signoutfitters.com",
+      "source": "https://www.signoutfitters.com/Design_Templates.html",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "800-513-1695"
+    },
+    {
+      "external_id": "directory:web:speedysignsusa.com",
+      "field": "email",
+      "value": "info@speedysignsusa.com",
+      "source": "https://www.speedysignsusa.com/contacts/index/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "386-466-0098"
+    },
+    {
+      "external_id": "directory:web:politicalcomms.com",
+      "field": "email",
+      "value": "hello@politicalcomms.com",
+      "source": "https://politicalcomms.com/contact",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "202-990-1127"
+    },
+    {
+      "external_id": "directory:web:electat.com",
+      "field": "email",
+      "value": "info@electat.com",
+      "source": "https://electat.com/contact.html",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "504-715-8281"
+    },
+    {
+      "external_id": "directory:web:eltoro.com",
+      "field": "email",
+      "value": "sales@eltoro.com",
+      "source": "https://eltoro.com/pmp-deals/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 sales",
+      "phone": "502-353-0390"
+    },
+    {
+      "external_id": "directory:web:advainc.com",
+      "field": "email",
+      "value": "info@advainc.com",
+      "source": "https://advainc.com/",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Indexed official page \u2014 published contact",
+      "phone": "703-524-1565"
+    },
+    {
+      "external_id": "directory:web:gulfpartyline.com",
+      "field": "email",
+      "value": "info@gulfpartyline.com",
+      "source": "https://www.gulfpartyline.com/company/contact",
+      "checked_on": "2026-12-22",
+      "purpose": "general_business",
+      "note": "Official publication \u2014 published contact",
+      "phone": "404-777-3921"
+    }
+  ],
+  "organizations": [
+    {
+      "external_id": "directory:organization:rga.org",
+      "field": "email",
+      "value": "info@rga.org",
+      "source": "https://www.rga.org/about/",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Official publication \u2014 published contact",
+      "phone": "202-662-4140"
+    },
+    {
+      "external_id": "directory:organization:texasgop.org",
+      "field": "email",
+      "value": "info@texasgop.org",
+      "source": "https://texasgop.org/republican-party-of-texas-announces-new-executive-director/",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Official publication \u2014 published contact",
+      "phone": "512-477-9821"
+    },
+    {
+      "external_id": "directory:organization:georgiademocrat.org",
+      "field": "email",
+      "value": "info@georgiademocrat.org",
+      "source": "https://georgiademocrat.org/team-directory/",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Official publication \u2014 team inquiries",
+      "phone": "404-889-6528"
+    },
+    {
+      "external_id": "directory:organization:aldemocrats.org",
+      "field": "email",
+      "value": "contact@aldemocrats.org",
+      "source": "https://aldemocrats.org/blog/qualifying-sd5-special-election",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Official publication \u2014 published contact",
+      "phone": "334-262-2221"
+    },
+    {
+      "external_id": "directory:organization:nvdems.com",
+      "field": "email",
+      "value": "info@nvdems.com",
+      "source": "https://nvdems.com/wp-content/uploads/2023/12/Como-ser-Delegado-presentacion.pdf#page=17",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Official publication \u2014 delegate guide",
+      "phone": "702-737-8683"
+    },
+    {
+      "external_id": "directory:organization:idgop.org",
+      "field": "email",
+      "value": "info@idgop.org",
+      "source": "https://idgop.org/wp-content/uploads/sites/4/2025/07/2025-Revised-Precinct-Leaders-Training-Manual.pdf#page=3",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Official publication \u2014 party training guide",
+      "phone": "208-343-6405"
+    },
+    {
+      "external_id": "directory:organization:wisdems.org",
+      "field": "email",
+      "value": "info@wisdems.org",
+      "source": "https://wisdems.org/noem-0226/",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Official publication \u2014 published contact",
+      "phone": "608-336-3217"
+    },
+    {
+      "external_id": "directory:organization:heritageaction.com",
+      "field": "email",
+      "value": "info@HeritageAction.com",
+      "source": "https://heritageaction.com/about/",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Indexed official page \u2014 published contact",
+      "phone": "202-548-5280"
+    },
+    {
+      "external_id": "directory:organization:sheshouldrun.org",
+      "field": "email",
+      "value": "INFO@SHESHOULDRUN.ORG",
+      "source": "https://www.sheshouldrun.org/wp-content/uploads/values-clarification-1.pdf#page=1",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Official publication \u2014 questions",
+      "phone": "202-796-8396"
+    },
+    {
+      "external_id": "directory:organization:issueone.org",
+      "field": "email",
+      "value": "info@issueone.org",
+      "source": "https://issueone.org/contact/",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Indexed official page \u2014 published contact",
+      "phone": "202-299-0265"
+    },
+    {
+      "external_id": "directory:organization:nam.org",
+      "field": "email",
+      "value": "info@nam.org",
+      "source": "https://nam.org/people/dante-vaccaro/",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Indexed official page \u2014 association contact footer",
+      "phone": "202-637-3000"
+    },
+    {
+      "external_id": "directory:organization:unidosus.org",
+      "field": "email",
+      "value": "info@unidosus.org",
+      "source": "https://unidosus.org/contact-us/",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Indexed official page \u2014 published contact",
+      "phone": "202-785-1670"
+    },
+    {
+      "external_id": "directory:organization:freedomhouse.org",
+      "field": "email",
+      "value": "info@freedomhouse.org",
+      "source": "https://freedomhouse.org/fa/node/8311",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Indexed official page \u2014 published contact",
+      "phone": "202-296-5101"
+    },
+    {
+      "external_id": "directory:organization:cbpp.org",
+      "field": "email",
+      "value": "info@cbpp.org",
+      "source": "https://www.cbpp.org/sites/default/files/9-18-23pr.pdf#page=1",
+      "checked_on": "2026-12-22",
+      "purpose": "public_organization_inquiries",
+      "note": "Official publication \u2014 organization letterhead",
+      "phone": "202-408-1080"
+    }
+  ]
+}
