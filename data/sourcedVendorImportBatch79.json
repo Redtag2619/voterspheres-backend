@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:trecmail.com",
+      "name": "TREC Printing & Mailing Services",
+      "website": "https://trecmail.com/political",
+      "email": null,
+      "phone": "732-244-6001",
+      "source_url": "https://trecmail.com/political",
+      "field_sources": {
+        "website": "https://trecmail.com/political",
+        "phone": "https://trecmail.com/contact"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bronxprinthouse.com",
+      "name": "Bronx Print House",
+      "website": "https://bronxprinthouse.com/directmail/",
+      "email": "info@bronxprinthouse.com",
+      "phone": "646-481-0170",
+      "source_url": "https://bronxprinthouse.com/directmail/",
+      "field_sources": {
+        "website": "https://bronxprinthouse.com/directmail/",
+        "phone": "https://bronxprinthouse.com/directmail/",
+        "email": "https://bronxprinthouse.com/directmail/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:graphiccomp.com",
+      "name": "Graphic Composition, Inc.",
+      "website": "https://www.graphiccomp.com/political-mailers",
+      "email": null,
+      "phone": "920-757-6977",
+      "source_url": "https://www.graphiccomp.com/political-mailers",
+      "field_sources": {
+        "website": "https://www.graphiccomp.com/political-mailers",
+        "phone": "https://www.graphiccomp.com/contato-1"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dg3.com",
+      "name": "DG3 (Diversified Global Graphics Group)",
+      "website": "https://dg3.com/about/industries/political-mailings/",
+      "email": null,
+      "phone": "201-793-5000",
+      "source_url": "https://dg3.com/about/industries/political-mailings/",
+      "field_sources": {
+        "website": "https://dg3.com/about/industries/political-mailings/",
+        "phone": "https://dg3.com/about/regions/united-states/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:nationalprintsolutions.com",
+      "name": "National Print and Business Solutions",
+      "website": "https://nationalprintsolutions.com/index.php/services/campaign-collateral/",
+      "email": "info@nationalprintsolutions.com",
+      "phone": "402-991-4422",
+      "source_url": "https://nationalprintsolutions.com/index.php/services/campaign-collateral/",
+      "field_sources": {
+        "website": "https://nationalprintsolutions.com/index.php/services/campaign-collateral/",
+        "phone": "https://nationalprintsolutions.com/index.php/contact-us/",
+        "email": "https://nationalprintsolutions.com/index.php/contact-us/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:theprintingexpress.com",
+      "name": "PXI (The Printing Express)",
+      "website": "https://theprintingexpress.com/political-campaign-print-services/",
+      "email": "orders@theprintingexpress.com",
+      "phone": "540-433-1237",
+      "source_url": "https://theprintingexpress.com/political-campaign-print-services/",
+      "field_sources": {
+        "website": "https://theprintingexpress.com/political-campaign-print-services/",
+        "phone": "https://theprintingexpress.com/political-campaign-print-services/",
+        "email": "https://theprintingexpress.com/political-campaign-print-services/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:benzpresswerks.com",
+      "name": "Benz Press Werks, LLC",
+      "website": "https://benzpresswerks.com/about-us",
+      "email": null,
+      "phone": "636-677-4500",
+      "source_url": "https://benzpresswerks.com/about-us",
+      "field_sources": {
+        "website": "https://benzpresswerks.com/about-us",
+        "phone": "https://benzpresswerks.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:putmanink.com",
+      "name": "PutmanInk!",
+      "website": "https://putmanink.com/service/print-and-mail-services/",
+      "email": null,
+      "phone": "806-281-3333",
+      "source_url": "https://putmanink.com/service/print-and-mail-services/",
+      "field_sources": {
+        "website": "https://putmanink.com/service/print-and-mail-services/",
+        "phone": "https://putmanink.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
