@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:qwestcomgraphics.com",
+      "name": "Qwestcom Graphics",
+      "website": "https://qwestcomgraphics.com/direct-mail",
+      "email": null,
+      "phone": "216-264-4840",
+      "source_url": "https://qwestcomgraphics.com/direct-mail",
+      "field_sources": {
+        "website": "https://qwestcomgraphics.com/direct-mail",
+        "phone": "https://qwestcomgraphics.com/contact"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:watkinsprinting.com",
+      "name": "The Watkins Printing Company",
+      "website": "https://www.watkinsprinting.com/printing",
+      "email": "info@watkinsprinting.com",
+      "phone": "614-297-8270",
+      "source_url": "https://www.watkinsprinting.com/printing",
+      "field_sources": {
+        "website": "https://www.watkinsprinting.com/printing",
+        "phone": "https://www.watkinsprinting.com/",
+        "email": "https://www.watkinsprinting.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:paunionprinter.com",
+      "name": "Rogers & DeTurck Printing",
+      "website": "https://paunionprinter.com/index.php/about/union-printer",
+      "email": "info@rdprinting467.com",
+      "phone": "412-828-8868",
+      "source_url": "https://paunionprinter.com/index.php/about/union-printer",
+      "field_sources": {
+        "website": "https://paunionprinter.com/index.php/about/union-printer",
+        "phone": "https://paunionprinter.com/index.php/about/about-us",
+        "email": "https://paunionprinter.com/index.php/about/about-us"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ajmailing.com",
+      "name": "AJ Mailing Company",
+      "website": "https://www.ajmailing.com/about",
+      "email": null,
+      "phone": "978-988-0090",
+      "source_url": "https://www.ajmailing.com/about",
+      "field_sources": {
+        "website": "https://www.ajmailing.com/about",
+        "phone": "https://www.ajmailing.com/contact"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:westmorelandprinters.com",
+      "name": "Westmoreland Printers, Inc.",
+      "website": "https://www.westmorelandprinters.com/political.html",
+      "email": "info@westmorelandprinters.com",
+      "phone": "704-482-9100",
+      "source_url": "https://www.westmorelandprinters.com/political.html",
+      "field_sources": {
+        "website": "https://www.westmorelandprinters.com/political.html",
+        "phone": "https://www.westmorelandprinters.com/aboutus/locations.html",
+        "email": "https://www.westmorelandprinters.com/aboutus/locations.html"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:eganprinting.com",
+      "name": "Egan Printing Company",
+      "website": "https://www.eganprinting.com/blank",
+      "email": "info@eganprinting.com",
+      "phone": "303-534-0171",
+      "source_url": "https://www.eganprinting.com/blank",
+      "field_sources": {
+        "website": "https://www.eganprinting.com/blank",
+        "phone": "https://www.eganprinting.com/",
+        "email": "https://www.eganprinting.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gaminoprinting.com",
+      "name": "Gamino Printing Company",
+      "website": "https://gaminoprinting.com/",
+      "email": "gaminoprinting@gaminoprinting.com",
+      "phone": "303-922-6458",
+      "source_url": "https://gaminoprinting.com/",
+      "field_sources": {
+        "website": "https://gaminoprinting.com/",
+        "phone": "https://gaminoprinting.com/campaign-printing/",
+        "email": "https://gaminoprinting.com/campaign-printing/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dearbornoffset.com",
+      "name": "Dearborn Offset Printing",
+      "website": "https://dearbornoffset.com/services/mailings/",
+      "email": "sales@dearbornoffset.com",
+      "phone": "313-561-1173",
+      "source_url": "https://dearbornoffset.com/services/mailings/",
+      "field_sources": {
+        "website": "https://dearbornoffset.com/services/mailings/",
+        "phone": "https://dearbornoffset.com/contact/",
+        "email": "https://dearbornoffset.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
