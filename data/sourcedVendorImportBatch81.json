@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:bluejstrategy.com",
+      "name": "Blue Jay Strategic Consulting Group",
+      "website": "https://www.bluejstrategy.com/",
+      "email": "info@bluejstrategy.com",
+      "phone": "717-576-7487",
+      "source_url": "https://www.bluejstrategy.com/",
+      "field_sources": {
+        "website": "https://www.bluejstrategy.com/",
+        "phone": "https://www.bluejstrategy.com/get-a-quote",
+        "email": "https://www.bluejstrategy.com/get-a-quote"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:striketeampolitical.com",
+      "name": "Strike Team Political Strategies",
+      "website": "https://www.striketeampolitical.com/",
+      "email": "info@striketeampolitical.com",
+      "phone": "631-268-4706",
+      "source_url": "https://www.striketeampolitical.com/",
+      "field_sources": {
+        "website": "https://www.striketeampolitical.com/",
+        "phone": "https://www.striketeampolitical.com/",
+        "email": "https://www.striketeampolitical.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:azhighground.com",
+      "name": "HighGround, Inc.",
+      "website": "https://azhighground.com/campaign-management/",
+      "email": "info@azhighground.com",
+      "phone": "602-528-3684",
+      "source_url": "https://azhighground.com/campaign-management/",
+      "field_sources": {
+        "website": "https://azhighground.com/campaign-management/",
+        "phone": "https://azhighground.com/campaign-management/",
+        "email": "https://azhighground.com/campaign-management/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:theparksidegroup.com",
+      "name": "The Parkside Group",
+      "website": "https://theparksidegroup.com/our-service/campaigns",
+      "email": null,
+      "phone": "212-571-7717",
+      "source_url": "https://theparksidegroup.com/our-service/campaigns",
+      "field_sources": {
+        "website": "https://theparksidegroup.com/our-service/campaigns",
+        "phone": "https://theparksidegroup.com/our-service/campaigns"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:americanpoliticalconsulting.com",
+      "name": "American Political Consulting",
+      "website": "https://americanpoliticalconsulting.com/services/",
+      "email": "contact@americanpoliticalconsulting.com",
+      "phone": "717-298-7072",
+      "source_url": "https://americanpoliticalconsulting.com/services/",
+      "field_sources": {
+        "website": "https://americanpoliticalconsulting.com/services/",
+        "phone": "https://americanpoliticalconsulting.com/contact/",
+        "email": "https://americanpoliticalconsulting.com/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:campaigngroup.tv",
+      "name": "The Campaign Group",
+      "website": "https://campaigngroup.tv/our-approach/",
+      "email": "info@campaigngroup.tv",
+      "phone": "215-732-8200",
+      "source_url": "https://campaigngroup.tv/our-approach/",
+      "field_sources": {
+        "website": "https://campaigngroup.tv/our-approach/",
+        "phone": "https://campaigngroup.tv/contact/",
+        "email": "https://campaigngroup.tv/contact/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:perrystrategies.com",
+      "name": "Perry Strategies LLC",
+      "website": "https://www.perrystrategies.com/",
+      "email": "info@perrystrategies.com",
+      "phone": "901-231-9267",
+      "source_url": "https://www.perrystrategies.com/",
+      "field_sources": {
+        "website": "https://www.perrystrategies.com/",
+        "phone": "https://www.perrystrategies.com/",
+        "email": "https://www.perrystrategies.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:altheastrategy.com",
+      "name": "Althea",
+      "website": "https://www.altheastrategy.com/",
+      "email": "info@altheastrategy.com",
+      "phone": "202-854-8443",
+      "source_url": "https://www.altheastrategy.com/",
+      "field_sources": {
+        "website": "https://www.altheastrategy.com/",
+        "phone": "https://www.altheastrategy.com/",
+        "email": "https://www.altheastrategy.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
