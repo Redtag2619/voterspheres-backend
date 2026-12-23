@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:kghnm.com",
+      "name": "KGH Strategies, LLC",
+      "website": "https://kghnm.com/contact/",
+      "email": "info@kghnm.com",
+      "phone": "505-366-3154",
+      "source_url": "https://kghnm.com/contact/",
+      "field_sources": {
+        "website": "https://kghnm.com/contact/",
+        "phone": "https://kghnm.com/contact/",
+        "email": "https://kghnm.com/contact/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:prodigyconsultinggroupllc.org",
+      "name": "Prodigy Consulting Group, LLC",
+      "website": "https://www.prodigyconsultinggroupllc.org/about",
+      "email": "info@prodigyconsultinggroupllc.org",
+      "phone": "202-849-7530",
+      "source_url": "https://www.prodigyconsultinggroupllc.org/about",
+      "field_sources": {
+        "website": "https://www.prodigyconsultinggroupllc.org/about",
+        "phone": "https://www.prodigyconsultinggroupllc.org/contact",
+        "email": "https://www.prodigyconsultinggroupllc.org/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sunrisecampaignstrategy.com",
+      "name": "Sunrise Campaign Strategy LLC",
+      "website": "https://sunrisecampaignstrategy.com/",
+      "email": "info@sunrisecampaignstrategy.com",
+      "phone": "505-720-0315",
+      "source_url": "https://sunrisecampaignstrategy.com/",
+      "field_sources": {
+        "website": "https://sunrisecampaignstrategy.com/",
+        "phone": "https://sunrisecampaignstrategy.com/contact",
+        "email": "https://sunrisecampaignstrategy.com/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:riverwoodstrategies.com",
+      "name": "Riverwood Strategies",
+      "website": "https://www.riverwoodstrategies.com/",
+      "email": "info@riverwoodstrategies.com",
+      "phone": "208-991-0439",
+      "source_url": "https://www.riverwoodstrategies.com/",
+      "field_sources": {
+        "website": "https://www.riverwoodstrategies.com/",
+        "phone": "https://www.riverwoodstrategies.com/",
+        "email": "https://www.riverwoodstrategies.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:opalstrategic.com",
+      "name": "Opal Strategic",
+      "website": "https://www.opalstrategic.com/about/",
+      "email": "info@opalstrategic.com",
+      "phone": "603-606-9819",
+      "source_url": "https://www.opalstrategic.com/about/",
+      "field_sources": {
+        "website": "https://www.opalstrategic.com/about/",
+        "phone": "https://www.opalstrategic.com/contact/",
+        "email": "https://www.opalstrategic.com/contact/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:dennehybouley.com",
+      "name": "Dennehy & Bouley",
+      "website": "https://www.dennehybouley.com/",
+      "email": "info@dennehybouley.com",
+      "phone": "603-228-1601",
+      "source_url": "https://www.dennehybouley.com/",
+      "field_sources": {
+        "website": "https://www.dennehybouley.com/",
+        "phone": "https://www.dennehybouley.com/contact",
+        "email": "https://www.dennehybouley.com/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:datafordonkeys.com",
+      "name": "Data for Donkeys",
+      "website": "https://www.datafordonkeys.com/about",
+      "email": "info@datafordonkeys.com",
+      "phone": "617-275-1192",
+      "source_url": "https://www.datafordonkeys.com/about",
+      "field_sources": {
+        "website": "https://www.datafordonkeys.com/about",
+        "phone": "https://www.datafordonkeys.com/about",
+        "email": "https://www.datafordonkeys.com/about"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:onlypoliticalwork.com",
+      "name": "Only Political Work LLC",
+      "website": "https://onlypoliticalwork.com/contact",
+      "email": "info@onlypoliticalwork.com",
+      "phone": "305-454-8531",
+      "source_url": "https://onlypoliticalwork.com/contact",
+      "field_sources": {
+        "website": "https://onlypoliticalwork.com/contact",
+        "phone": "https://onlypoliticalwork.com/contact",
+        "email": "https://onlypoliticalwork.com/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
