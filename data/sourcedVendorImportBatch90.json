@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:qeften.org",
+      "name": "Qeften Consulting",
+      "website": "https://www.qeften.org/",
+      "email": "contact@qeften.org",
+      "phone": "773-451-5340",
+      "source_url": "https://www.qeften.org/",
+      "field_sources": {
+        "website": "https://www.qeften.org/",
+        "phone": "https://www.qeften.org/",
+        "email": "https://www.qeften.org/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:southcliffstrategies.com",
+      "name": "Southcliff Strategies",
+      "website": "https://www.southcliffstrategies.com/services",
+      "email": "info@southcliffstrategies.com",
+      "phone": "804-214-6545",
+      "source_url": "https://www.southcliffstrategies.com/services",
+      "field_sources": {
+        "website": "https://www.southcliffstrategies.com/services",
+        "phone": "https://www.southcliffstrategies.com/services",
+        "email": "https://www.southcliffstrategies.com/services"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:commonwealthalliances.com",
+      "name": "Commonwealth Alliances",
+      "website": "https://commonwealthalliances.com/services",
+      "email": "info@commonwealthalliances.com",
+      "phone": "502-229-5998",
+      "source_url": "https://commonwealthalliances.com/services",
+      "field_sources": {
+        "website": "https://commonwealthalliances.com/services",
+        "phone": "https://commonwealthalliances.com/contact",
+        "email": "https://commonwealthalliances.com/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:govstrategies.com",
+      "name": "Government Strategies Group",
+      "website": "https://www.govstrategies.com/what-we-do/",
+      "email": "info@govstrategies.com",
+      "phone": "513-651-4100",
+      "source_url": "https://www.govstrategies.com/what-we-do/",
+      "field_sources": {
+        "website": "https://www.govstrategies.com/what-we-do/",
+        "phone": "https://www.govstrategies.com/contact/",
+        "email": "https://www.govstrategies.com/contact/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:resultrefinery.com",
+      "name": "Result Refinery",
+      "website": "https://www.resultrefinery.com/",
+      "email": "info@resultrefinery.com",
+      "phone": "804-513-6885",
+      "source_url": "https://www.resultrefinery.com/",
+      "field_sources": {
+        "website": "https://www.resultrefinery.com/",
+        "phone": "https://www.resultrefinery.com/",
+        "email": "https://www.resultrefinery.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:eleanorjoseph.com",
+      "name": "Eleanor Joseph & Associates, LLC",
+      "website": "https://www.eleanorjoseph.com/about-us",
+      "email": "info@eja-llc.com",
+      "phone": "404-636-5044",
+      "source_url": "https://www.eleanorjoseph.com/about-us",
+      "field_sources": {
+        "website": "https://www.eleanorjoseph.com/about-us",
+        "phone": "https://www.eleanorjoseph.com/about-us",
+        "email": "https://www.eleanorjoseph.com/about-us"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:brightonstrategy.com",
+      "name": "Brighton Strategy Group",
+      "website": "https://brightonstrategy.com/",
+      "email": "info@brightonstrategy.com",
+      "phone": "202-349-3662",
+      "source_url": "https://brightonstrategy.com/",
+      "field_sources": {
+        "website": "https://brightonstrategy.com/",
+        "phone": "https://brightonstrategy.com/",
+        "email": "https://brightonstrategy.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rosettastonecommunications.com",
+      "name": "Rosetta Stone Communications",
+      "website": "https://rosettastonecommunications.com/",
+      "email": "info@rosettastonecommunications.com",
+      "phone": "678-686-8470",
+      "source_url": "https://rosettastonecommunications.com/",
+      "field_sources": {
+        "website": "https://rosettastonecommunications.com/",
+        "phone": "https://rosettastonecommunications.com/",
+        "email": "https://rosettastonecommunications.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
