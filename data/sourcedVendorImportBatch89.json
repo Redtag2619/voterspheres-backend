@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:gothamcampaigns.com",
+      "name": "Gotham Campaigns",
+      "website": "https://gothamcampaigns.com/contact-us/",
+      "email": "info@gothamcampaigns.com",
+      "phone": "929-477-8889",
+      "source_url": "https://gothamcampaigns.com/contact-us/",
+      "field_sources": {
+        "website": "https://gothamcampaigns.com/contact-us/",
+        "phone": "https://gothamcampaigns.com/contact-us/",
+        "email": "https://gothamcampaigns.com/contact-us/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:nsstrategy.com",
+      "name": "North Shore Strategies",
+      "website": "https://www.nsstrategy.com/services",
+      "email": "info@nsstrategy.com",
+      "phone": "718-309-3582",
+      "source_url": "https://www.nsstrategy.com/services",
+      "field_sources": {
+        "website": "https://www.nsstrategy.com/services",
+        "phone": "https://www.nsstrategy.com/contact",
+        "email": "https://www.nsstrategy.com/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicsunitedmarketing.com",
+      "name": "Politics United Marketing",
+      "website": "https://www.politicsunitedmarketing.com/",
+      "email": "info@politicsunitedmarketing.com",
+      "phone": "214-494-9813",
+      "source_url": "https://www.politicsunitedmarketing.com/",
+      "field_sources": {
+        "website": "https://www.politicsunitedmarketing.com/",
+        "phone": "https://www.politicsunitedmarketing.com/",
+        "email": "https://www.politicsunitedmarketing.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:amoahconsulting.com",
+      "name": "Amoah Consulting Group",
+      "website": "https://amoahconsulting.com/",
+      "email": "info@amoahconsulting.com",
+      "phone": "312-767-0825",
+      "source_url": "https://amoahconsulting.com/",
+      "field_sources": {
+        "website": "https://amoahconsulting.com/",
+        "phone": "https://amoahconsulting.com/",
+        "email": "https://amoahconsulting.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:astrategicmove.com",
+      "name": "Strategic Resources & Consulting",
+      "website": "https://astrategicmove.com/about/",
+      "email": "info@astrategicmove.com",
+      "phone": "216-220-1546",
+      "source_url": "https://astrategicmove.com/about/",
+      "field_sources": {
+        "website": "https://astrategicmove.com/about/",
+        "phone": "https://astrategicmove.com/about/",
+        "email": "https://astrategicmove.com/about/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:capitol-strategies.com",
+      "name": "Capitol Strategies, LLC",
+      "website": "https://www.capitol-strategies.com/contact",
+      "email": "info@capitol-strategies.com",
+      "phone": "410-268-3099",
+      "source_url": "https://www.capitol-strategies.com/contact",
+      "field_sources": {
+        "website": "https://www.capitol-strategies.com/contact",
+        "phone": "https://www.capitol-strategies.com/contact",
+        "email": "https://www.capitol-strategies.com/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:seedallgroup.com",
+      "name": "Seedall International Group",
+      "website": "https://seedallgroup.com/",
+      "email": "info@seedallgroup.com",
+      "phone": "307-212-8025",
+      "source_url": "https://seedallgroup.com/",
+      "field_sources": {
+        "website": "https://seedallgroup.com/",
+        "phone": "https://seedallgroup.com/",
+        "email": "https://seedallgroup.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:winmattgroup.com",
+      "name": "The WinMatt Group",
+      "website": "https://winmattgroup.com/contact-us/",
+      "email": "info@winmattgroup.com",
+      "phone": "517-721-1441",
+      "source_url": "https://winmattgroup.com/contact-us/",
+      "field_sources": {
+        "website": "https://winmattgroup.com/contact-us/",
+        "phone": "https://winmattgroup.com/contact-us/",
+        "email": "https://winmattgroup.com/contact-us/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
