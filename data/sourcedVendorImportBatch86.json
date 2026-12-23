@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:jleestrategies.com",
+      "name": "JLee Strategies LLC",
+      "website": "https://jleestrategies.com/",
+      "email": "info@jleestrategies.com",
+      "phone": "321-209-0136",
+      "source_url": "https://jleestrategies.com/",
+      "field_sources": {
+        "website": "https://jleestrategies.com/",
+        "phone": "https://jleestrategies.com/contact-us",
+        "email": "https://jleestrategies.com/contact-us"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:brightsparkstrategies.com",
+      "name": "Bright Spark Strategies",
+      "website": "https://www.brightsparkstrategies.com/",
+      "email": "info@brightsparkstrategies.com",
+      "phone": "517-927-6602",
+      "source_url": "https://www.brightsparkstrategies.com/",
+      "field_sources": {
+        "website": "https://www.brightsparkstrategies.com/",
+        "phone": "https://www.brightsparkstrategies.com/contactus",
+        "email": "https://www.brightsparkstrategies.com/contactus"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:torres-ky.com",
+      "name": "Torres Consulting, L.L.C.",
+      "website": "https://www.torres-ky.com/",
+      "email": "info@torres-ky.com",
+      "phone": "859-667-2740",
+      "source_url": "https://www.torres-ky.com/",
+      "field_sources": {
+        "website": "https://www.torres-ky.com/",
+        "phone": "https://www.torres-ky.com/",
+        "email": "https://www.torres-ky.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:nwpconsulting.com",
+      "name": "NWP (Northwest Passage Consulting)",
+      "website": "https://www.nwpconsulting.com/",
+      "email": "info@nwpconsulting.com",
+      "phone": "206-282-1805",
+      "source_url": "https://www.nwpconsulting.com/",
+      "field_sources": {
+        "website": "https://www.nwpconsulting.com/",
+        "phone": "https://www.nwpconsulting.com/",
+        "email": "https://www.nwpconsulting.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:telegraphadvisors.com",
+      "name": "Telegraph Advisors",
+      "website": "https://telegraphadvisors.com/",
+      "email": "info@telegraphadvisors.com",
+      "phone": "202-643-3349",
+      "source_url": "https://telegraphadvisors.com/",
+      "field_sources": {
+        "website": "https://telegraphadvisors.com/",
+        "phone": "https://telegraphadvisors.com/contact/",
+        "email": "https://telegraphadvisors.com/contact/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:19thstar.com",
+      "name": "19th Star State Solutions",
+      "website": "https://www.19thstar.com/",
+      "email": "info@19thstar.com",
+      "phone": "317-490-9618",
+      "source_url": "https://www.19thstar.com/",
+      "field_sources": {
+        "website": "https://www.19thstar.com/",
+        "phone": "https://www.19thstar.com/legistlative-regulatory/",
+        "email": "https://www.19thstar.com/legistlative-regulatory/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicalbrandingassociates.com",
+      "name": "PoliticalBranding Associates",
+      "website": "https://politicalbrandingassociates.com/contact/",
+      "email": "info@politicalbrandingassociates.com",
+      "phone": "816-753-0200",
+      "source_url": "https://politicalbrandingassociates.com/contact/",
+      "field_sources": {
+        "website": "https://politicalbrandingassociates.com/contact/",
+        "phone": "https://politicalbrandingassociates.com/contact/",
+        "email": "https://politicalbrandingassociates.com/contact/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:jmcstrategygroup.com",
+      "name": "JMC Strategy Group",
+      "website": "https://jmcstrategygroup.com/",
+      "email": "info@jmcstrategygroup.com",
+      "phone": "214-532-0520",
+      "source_url": "https://jmcstrategygroup.com/",
+      "field_sources": {
+        "website": "https://jmcstrategygroup.com/",
+        "phone": "https://jmcstrategygroup.com/contact/",
+        "email": "https://jmcstrategygroup.com/contact/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
