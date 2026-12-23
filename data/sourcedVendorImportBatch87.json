@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:campaigncreativegroup.com",
+      "name": "Campaign Creative Group",
+      "website": "https://campaigncreativegroup.com/",
+      "email": "info@campaigncreativegroup.com",
+      "phone": "615-898-1496",
+      "source_url": "https://campaigncreativegroup.com/",
+      "field_sources": {
+        "website": "https://campaigncreativegroup.com/",
+        "phone": "https://campaigncreativegroup.com/contact-campaign-creative-group/",
+        "email": "https://campaigncreativegroup.com/contact-campaign-creative-group/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:confluence-strategies.com",
+      "name": "Confluence Strategies, Inc.",
+      "website": "https://www.confluence-strategies.com/services",
+      "email": "info@confluence-strategies.com",
+      "phone": "907-351-2524",
+      "source_url": "https://www.confluence-strategies.com/services",
+      "field_sources": {
+        "website": "https://www.confluence-strategies.com/services",
+        "phone": "https://www.confluence-strategies.com/contact",
+        "email": "https://www.confluence-strategies.com/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:thompsonandassociatesllc.com",
+      "name": "Thompson & Associates, LLC",
+      "website": "https://thompsonandassociatesllc.com/services/",
+      "email": "info@thompsonandassociatesllc.com",
+      "phone": "601-354-7969",
+      "source_url": "https://thompsonandassociatesllc.com/services/",
+      "field_sources": {
+        "website": "https://thompsonandassociatesllc.com/services/",
+        "phone": "https://thompsonandassociatesllc.com/services/",
+        "email": "https://thompsonandassociatesllc.com/services/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:steinerpr.com",
+      "name": "Steiner Public Relations",
+      "website": "https://steinerpr.com/our-work/",
+      "email": "info@steinerpr.com",
+      "phone": "614-824-3010",
+      "source_url": "https://steinerpr.com/our-work/",
+      "field_sources": {
+        "website": "https://steinerpr.com/our-work/",
+        "phone": "https://steinerpr.com/contact/",
+        "email": "https://steinerpr.com/contact/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:deaneandcompany.com",
+      "name": "Deane & Company",
+      "website": "https://deaneandcompany.com/about/",
+      "email": "info@deaneandcompany.com",
+      "phone": "916-285-5733",
+      "source_url": "https://deaneandcompany.com/about/",
+      "field_sources": {
+        "website": "https://deaneandcompany.com/about/",
+        "phone": "https://deaneandcompany.com/about/",
+        "email": "https://deaneandcompany.com/about/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:apcusa.com",
+      "name": "Arno Petition Consultants",
+      "website": "https://www.apcusa.com/",
+      "email": "info@apcusa.com",
+      "phone": "916-707-7127",
+      "source_url": "https://www.apcusa.com/",
+      "field_sources": {
+        "website": "https://www.apcusa.com/",
+        "phone": "https://www.apcusa.com/",
+        "email": "https://www.apcusa.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:calvertstreet.com",
+      "name": "Calvert Street Group",
+      "website": "https://calvertstreet.com/",
+      "email": "info@calvertstreet.com",
+      "phone": "855-946-8683",
+      "source_url": "https://calvertstreet.com/",
+      "field_sources": {
+        "website": "https://calvertstreet.com/",
+        "phone": "https://calvertstreet.com/get-in-touch",
+        "email": "https://calvertstreet.com/get-in-touch"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:capitolconsultingct.com",
+      "name": "Capitol Consulting LLC",
+      "website": "https://capitolconsultingct.com/",
+      "email": "info@capitolconsultingct.com",
+      "phone": "860-833-2198",
+      "source_url": "https://capitolconsultingct.com/",
+      "field_sources": {
+        "website": "https://capitolconsultingct.com/",
+        "phone": "https://capitolconsultingct.com/contact-us",
+        "email": "https://capitolconsultingct.com/contact-us"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
