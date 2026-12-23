@@ -1,0 +1,331 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:abcsigns.biz",
+      "name": "abcSigns.Biz",
+      "website": "https://abcsigns.biz/",
+      "email": "sales@abcsigns.biz",
+      "phone": "251-342-3429",
+      "source_url": "https://abcsigns.biz/",
+      "field_sources": {
+        "website": "https://abcsigns.biz/",
+        "phone": "https://abcsigns.biz/",
+        "email": "https://abcsigns.biz/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:yardsignwholesale.com",
+      "name": "Sign Depot Co.",
+      "website": "https://www.yardsignwholesale.com/mabout.php",
+      "email": "Designmysign@gmail.com",
+      "phone": "407-894-0090",
+      "source_url": "https://www.yardsignwholesale.com/mabout.php",
+      "field_sources": {
+        "website": "https://www.yardsignwholesale.com/mabout.php",
+        "phone": "https://www.yardsignwholesale.com/mabout.php",
+        "email": "https://www.yardsignwholesale.com/mabout.php"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:deliverysigns.com",
+      "name": "Delivery Signs, Inc.",
+      "website": "https://www.deliverysigns.com/",
+      "email": "signs@deliverysigns.com",
+      "phone": "321-206-5288",
+      "source_url": "https://www.deliverysigns.com/",
+      "field_sources": {
+        "website": "https://www.deliverysigns.com/",
+        "phone": "https://www.deliverysigns.com/",
+        "email": "https://www.deliverysigns.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:campaigngraphics.com",
+      "name": "Campaign Graphics",
+      "website": "https://campaigngraphics.com/about-us/",
+      "email": "sales@campaigngraphics.com",
+      "phone": "800-886-1707",
+      "source_url": "https://campaigngraphics.com/about-us/",
+      "field_sources": {
+        "website": "https://campaigngraphics.com/about-us/",
+        "phone": "https://campaigngraphics.com/about-us/",
+        "email": "https://campaigngraphics.com/about-us/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:pittalaw.com",
+      "name": "Pitta LLP",
+      "website": "https://www.pittalaw.com/political-campaign-compliance/",
+      "email": "info@pittalaw.com",
+      "phone": "212-257-3973",
+      "source_url": "https://www.pittalaw.com/political-campaign-compliance/",
+      "field_sources": {
+        "website": "https://www.pittalaw.com/political-campaign-compliance/",
+        "phone": "https://www.pittalaw.com/contact/",
+        "email": "https://www.pittalaw.com/contact/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:nyelectionlaw.com",
+      "name": "Law Office of Aaron S. Foldenauer",
+      "website": "https://nyelectionlaw.com/contact/",
+      "email": "info@nyelectionlaw.com",
+      "phone": "212-961-6505",
+      "source_url": "https://nyelectionlaw.com/contact/",
+      "field_sources": {
+        "website": "https://nyelectionlaw.com/contact/",
+        "phone": "https://nyelectionlaw.com/contact/",
+        "email": "https://nyelectionlaw.com/contact/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:incompliance.net",
+      "name": "In Compliance Inc.",
+      "website": "https://www.incompliance.net/about",
+      "email": "info@incompliance.net",
+      "phone": "702-259-5559",
+      "source_url": "https://www.incompliance.net/about",
+      "field_sources": {
+        "website": "https://www.incompliance.net/about",
+        "phone": "https://www.incompliance.net/about",
+        "email": "https://www.incompliance.net/about"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:absolute-print.com",
+      "name": "Absolute Solutions",
+      "website": "https://absolute-print.com/",
+      "email": "info@absolute-print.com",
+      "phone": "866-939-9901",
+      "source_url": "https://absolute-print.com/",
+      "field_sources": {
+        "website": "https://absolute-print.com/",
+        "phone": "https://absolute-print.com/",
+        "email": "https://absolute-print.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:ctpok.net",
+      "name": "Campaign Technology Professionals, LLC",
+      "website": "https://www.ctpok.net/",
+      "email": "info@ctpok.net",
+      "phone": "405-286-2686",
+      "source_url": "https://www.ctpok.net/",
+      "field_sources": {
+        "website": "https://www.ctpok.net/",
+        "phone": "https://www.ctpok.net/",
+        "email": "https://www.ctpok.net/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:imagepointe.com",
+      "name": "Image Pointe",
+      "website": "https://imagepointe.com/political-campaigns/",
+      "email": "sales@imagepointe.com",
+      "phone": "866-501-3485",
+      "source_url": "https://imagepointe.com/political-campaigns/",
+      "field_sources": {
+        "website": "https://imagepointe.com/political-campaigns/",
+        "phone": "https://imagepointe.com/contact-us/",
+        "email": "https://imagepointe.com/political-campaigns/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:electionsource.com",
+      "name": "ElectionSource",
+      "website": "https://electionsource.com/pages/union-elections",
+      "email": "info@electionsource.com",
+      "phone": "888-742-8037",
+      "source_url": "https://electionsource.com/pages/union-elections",
+      "field_sources": {
+        "website": "https://electionsource.com/pages/union-elections",
+        "phone": "https://electionsource.com/pages/faqs",
+        "email": "https://electionsource.com/pages/faqs"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:voterite.com",
+      "name": "VotRite",
+      "website": "https://voterite.com/our-company/",
+      "email": "info@votrite.com",
+      "phone": "516-414-1874",
+      "source_url": "https://voterite.com/our-company/",
+      "field_sources": {
+        "website": "https://voterite.com/our-company/",
+        "phone": "https://voterite.com/our-company/",
+        "email": "https://voterite.com/our-company/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicallawnsigns.com",
+      "name": "Political Lawn Signs",
+      "website": "https://politicallawnsigns.com/political-campaign-packages/",
+      "email": "sales@politicallawnsigns.com",
+      "phone": "888-414-1776",
+      "source_url": "https://politicallawnsigns.com/political-campaign-packages/",
+      "field_sources": {
+        "website": "https://politicallawnsigns.com/political-campaign-packages/",
+        "phone": "https://politicallawnsigns.com/political-campaign-packages/",
+        "email": "https://politicallawnsigns.com/political-campaign-packages/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:tbfus.com",
+      "name": "The Beanie Factory by Haakwear",
+      "website": "https://tbfus.com/pages/political-campaign-promotional-products",
+      "email": "sales@tbfus.com",
+      "phone": "216-634-9025",
+      "source_url": "https://tbfus.com/pages/political-campaign-promotional-products",
+      "field_sources": {
+        "website": "https://tbfus.com/pages/political-campaign-promotional-products",
+        "phone": "https://tbfus.com/pages/political-campaign-promotional-products",
+        "email": "https://tbfus.com/pages/political-campaign-promotional-products"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:promo.tigereyepromotions.com",
+      "name": "Tigereye Promotions",
+      "website": "https://promo.tigereyepromotions.com/",
+      "email": "info@tigereyepromotions.com",
+      "phone": "937-547-4800",
+      "source_url": "https://promo.tigereyepromotions.com/",
+      "field_sources": {
+        "website": "https://promo.tigereyepromotions.com/",
+        "phone": "https://promo.tigereyepromotions.com/",
+        "email": "https://promo.tigereyepromotions.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:yeselections.com",
+      "name": "YesElections",
+      "website": "https://www.yeselections.com/contact",
+      "email": "info@yeselections.com",
+      "phone": "866-514-2995",
+      "source_url": "https://www.yeselections.com/contact",
+      "field_sources": {
+        "website": "https://www.yeselections.com/contact",
+        "phone": "https://www.yeselections.com/contact",
+        "email": "https://www.yeselections.com/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:politicalsign.com",
+      "name": "PoliticalSign.com (Designer Graphics)",
+      "website": "https://www.politicalsign.com/about",
+      "email": "sales@politicalsign.com",
+      "phone": "903-581-0777",
+      "source_url": "https://www.politicalsign.com/about",
+      "field_sources": {
+        "website": "https://www.politicalsign.com/about",
+        "phone": "https://www.politicalsign.com/about",
+        "email": "https://www.politicalsign.com/about"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gbsvote.com",
+      "name": "Governmental Business Systems (GBS)",
+      "website": "https://www.gbsvote.com/contact",
+      "email": "sales@gbsvote.com",
+      "phone": "888-640-8683",
+      "source_url": "https://www.gbsvote.com/contact",
+      "field_sources": {
+        "website": "https://www.gbsvote.com/contact",
+        "phone": "https://www.gbsvote.com/contact",
+        "email": "https://www.gbsvote.com/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:tenexsolutions.com",
+      "name": "Tenex Software Solutions, Inc.",
+      "website": "https://www.tenexsolutions.com/about-us.html",
+      "email": "info@tenexsolutions.com",
+      "phone": "813-618-3639",
+      "source_url": "https://www.tenexsolutions.com/about-us.html",
+      "field_sources": {
+        "website": "https://www.tenexsolutions.com/about-us.html",
+        "phone": "https://www.tenexsolutions.com/about-us.html",
+        "email": "https://www.tenexsolutions.com/about-us.html"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
