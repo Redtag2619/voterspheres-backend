@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:princetonstrategies.com",
+      "name": "Princeton Strategies",
+      "website": "https://www.princetonstrategies.com/",
+      "email": "contact@princetonstrategies.com",
+      "phone": "215-402-7116",
+      "source_url": "https://www.princetonstrategies.com/",
+      "field_sources": {
+        "website": "https://www.princetonstrategies.com/",
+        "phone": "https://www.princetonstrategies.com/",
+        "email": "https://www.princetonstrategies.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sapphirestrategies.org",
+      "name": "Sapphire Strategies",
+      "website": "https://www.sapphirestrategies.org/contact",
+      "email": "info@sapphirestrategies.org",
+      "phone": "573-276-8149",
+      "source_url": "https://www.sapphirestrategies.org/contact",
+      "field_sources": {
+        "website": "https://www.sapphirestrategies.org/contact",
+        "phone": "https://www.sapphirestrategies.org/contact",
+        "email": "https://www.sapphirestrategies.org/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:onebootstrategies.com",
+      "name": "One Boot Strategies",
+      "website": "https://onebootstrategies.com/",
+      "email": "info@onebootstrategies.com",
+      "phone": "202-845-4505",
+      "source_url": "https://onebootstrategies.com/",
+      "field_sources": {
+        "website": "https://onebootstrategies.com/",
+        "phone": "https://onebootstrategies.com/",
+        "email": "https://onebootstrategies.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:txpublicaffairs.com",
+      "name": "T X Public Affairs",
+      "website": "https://www.txpublicaffairs.com/",
+      "email": "info@txpublicaffairs.com",
+      "phone": "512-344-9121",
+      "source_url": "https://www.txpublicaffairs.com/",
+      "field_sources": {
+        "website": "https://www.txpublicaffairs.com/",
+        "phone": "https://www.txpublicaffairs.com/",
+        "email": "https://www.txpublicaffairs.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:jtdstrategies.com",
+      "name": "JTD Strategies",
+      "website": "https://www.jtdstrategies.com/",
+      "email": "info@jtdstrategies.com",
+      "phone": "202-753-0007",
+      "source_url": "https://www.jtdstrategies.com/",
+      "field_sources": {
+        "website": "https://www.jtdstrategies.com/",
+        "phone": "https://www.jtdstrategies.com/",
+        "email": "https://www.jtdstrategies.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:taylorpublicaffairs.com",
+      "name": "Taylor Public Affairs Group",
+      "website": "https://taylorpublicaffairs.com/",
+      "email": "info@taylorpublicaffairs.com",
+      "phone": "603-496-6961",
+      "source_url": "https://taylorpublicaffairs.com/",
+      "field_sources": {
+        "website": "https://taylorpublicaffairs.com/",
+        "phone": "https://taylorpublicaffairs.com/",
+        "email": "https://taylorpublicaffairs.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:valcourllc.com",
+      "name": "Valcour LLC",
+      "website": "https://www.valcourllc.com/",
+      "email": "admin@valcourllc.com",
+      "phone": "202-600-7791",
+      "source_url": "https://www.valcourllc.com/",
+      "field_sources": {
+        "website": "https://www.valcourllc.com/",
+        "phone": "https://www.valcourllc.com/",
+        "email": "https://www.valcourllc.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:schrayer.com",
+      "name": "Schrayer & Associates, Inc.",
+      "website": "https://schrayer.com/",
+      "email": "info@schrayer.com",
+      "phone": "202-689-8900",
+      "source_url": "https://schrayer.com/",
+      "field_sources": {
+        "website": "https://schrayer.com/",
+        "phone": "https://schrayer.com/contact/",
+        "email": "https://schrayer.com/contact/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
