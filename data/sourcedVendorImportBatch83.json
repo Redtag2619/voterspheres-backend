@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:strategyinsightshq.com",
+      "name": "Strategy Insights",
+      "website": "https://strategyinsightshq.com/",
+      "email": "info@strategyinsightshq.com",
+      "phone": "916-539-0455",
+      "source_url": "https://strategyinsightshq.com/",
+      "field_sources": {
+        "website": "https://strategyinsightshq.com/",
+        "phone": "https://strategyinsightshq.com/",
+        "email": "https://strategyinsightshq.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:jckstrategies.com",
+      "name": "JCK Strategies LLC",
+      "website": "https://www.jckstrategies.com/",
+      "email": "JCK@jckstrategies.com",
+      "phone": "847-644-2670",
+      "source_url": "https://www.jckstrategies.com/",
+      "field_sources": {
+        "website": "https://www.jckstrategies.com/",
+        "phone": "https://www.jckstrategies.com/",
+        "email": "https://www.jckstrategies.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sweststrategies.com",
+      "name": "Southwest Strategies",
+      "website": "https://www.sweststrategies.com/services",
+      "email": "info@sweststrategies.com",
+      "phone": "239-351-5574",
+      "source_url": "https://www.sweststrategies.com/services",
+      "field_sources": {
+        "website": "https://www.sweststrategies.com/services",
+        "phone": "https://www.sweststrategies.com/services",
+        "email": "https://www.sweststrategies.com/services"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:thebiscaynegroup.com",
+      "name": "The Biscayne Group",
+      "website": "https://www.thebiscaynegroup.com/",
+      "email": "info@thebiscaynegroup.com",
+      "phone": "973-349-0862",
+      "source_url": "https://www.thebiscaynegroup.com/",
+      "field_sources": {
+        "website": "https://www.thebiscaynegroup.com/",
+        "phone": "https://www.thebiscaynegroup.com/",
+        "email": "https://www.thebiscaynegroup.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:lighthousepublic.com",
+      "name": "Lighthouse Public Affairs",
+      "website": "https://lighthousepublic.com/",
+      "email": "info@lighthousepublic.com",
+      "phone": "646-504-1776",
+      "source_url": "https://lighthousepublic.com/",
+      "field_sources": {
+        "website": "https://lighthousepublic.com/",
+        "phone": "https://lighthousepublic.com/",
+        "email": "https://lighthousepublic.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:alymediarelations.com",
+      "name": "ALY Media Relations, LLC",
+      "website": "https://www.alymediarelations.com/",
+      "email": "Info@AlyMediaRelations.com",
+      "phone": "504-416-2747",
+      "source_url": "https://www.alymediarelations.com/",
+      "field_sources": {
+        "website": "https://www.alymediarelations.com/",
+        "phone": "https://www.alymediarelations.com/",
+        "email": "https://www.alymediarelations.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rainmakersdc.com",
+      "name": "Rainmakers Strategy & Policy",
+      "website": "https://www.rainmakersdc.com/about",
+      "email": "Info@RainmakersDC.com",
+      "phone": "202-649-0102",
+      "source_url": "https://www.rainmakersdc.com/about",
+      "field_sources": {
+        "website": "https://www.rainmakersdc.com/about",
+        "phone": "https://www.rainmakersdc.com/about",
+        "email": "https://www.rainmakersdc.com/about"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:mattersofstatestrategies.com",
+      "name": "Matters of State Strategies",
+      "website": "https://www.mattersofstatestrategies.com/",
+      "email": "info@moss-az.com",
+      "phone": "480-945-2229",
+      "source_url": "https://www.mattersofstatestrategies.com/",
+      "field_sources": {
+        "website": "https://www.mattersofstatestrategies.com/",
+        "phone": "https://www.mattersofstatestrategies.com/",
+        "email": "https://www.mattersofstatestrategies.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
