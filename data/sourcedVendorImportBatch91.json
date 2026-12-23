@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:paladincg.com",
+      "name": "Paladin Consulting Group",
+      "website": "https://paladincg.com/government-relations/",
+      "email": "info@paladincg.com",
+      "phone": "608-467-7933",
+      "source_url": "https://paladincg.com/government-relations/",
+      "field_sources": {
+        "website": "https://paladincg.com/government-relations/",
+        "phone": "https://paladincg.com/contact-us/",
+        "email": "https://paladincg.com/contact-us/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:birchoo.com",
+      "name": "Birchoo LLC",
+      "website": "https://www.birchoo.com/",
+      "email": "info@birchoo.com",
+      "phone": "952-261-4731",
+      "source_url": "https://www.birchoo.com/",
+      "field_sources": {
+        "website": "https://www.birchoo.com/",
+        "phone": "https://www.birchoo.com/",
+        "email": "https://www.birchoo.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:friends-everywhere.com",
+      "name": "Friends Everywhere",
+      "website": "https://www.friends-everywhere.com/",
+      "email": "info@friends-everywhere.com",
+      "phone": "952-484-1370",
+      "source_url": "https://www.friends-everywhere.com/",
+      "field_sources": {
+        "website": "https://www.friends-everywhere.com/",
+        "phone": "https://www.friends-everywhere.com/",
+        "email": "https://www.friends-everywhere.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:golnikstrategies.com",
+      "name": "Golnik Strategies",
+      "website": "https://golnikstrategies.com/services/",
+      "email": "info@golnikstrategies.com",
+      "phone": "651-402-9445",
+      "source_url": "https://golnikstrategies.com/services/",
+      "field_sources": {
+        "website": "https://golnikstrategies.com/services/",
+        "phone": "https://golnikstrategies.com/services/",
+        "email": "https://golnikstrategies.com/services/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:littlegiantconsulting.com",
+      "name": "Little Giant Consulting",
+      "website": "https://www.littlegiantconsulting.com/",
+      "email": "info@littlegiantconsulting.com",
+      "phone": "918-221-8815",
+      "source_url": "https://www.littlegiantconsulting.com/",
+      "field_sources": {
+        "website": "https://www.littlegiantconsulting.com/",
+        "phone": "https://www.littlegiantconsulting.com/",
+        "email": "https://www.littlegiantconsulting.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:robin-associates.com",
+      "name": "Robin & Associates",
+      "website": "https://robin-associates.com/",
+      "email": "info@robin-associates.com",
+      "phone": "985-893-0906",
+      "source_url": "https://robin-associates.com/",
+      "field_sources": {
+        "website": "https://robin-associates.com/",
+        "phone": "https://robin-associates.com/contact/",
+        "email": "https://robin-associates.com/contact/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:gilmorestrategy.com",
+      "name": "Gilmore Davis Barker Group",
+      "website": "https://www.gilmorestrategy.com/",
+      "email": "info@gilmorestrategy.com",
+      "phone": "501-830-1495",
+      "source_url": "https://www.gilmorestrategy.com/",
+      "field_sources": {
+        "website": "https://www.gilmorestrategy.com/",
+        "phone": "https://www.gilmorestrategy.com/",
+        "email": "https://www.gilmorestrategy.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:guidepostsp.com",
+      "name": "Guidepost Strategic Partners",
+      "website": "https://www.guidepostsp.com/",
+      "email": "info@guidepostsp.com",
+      "phone": "512-477-3100",
+      "source_url": "https://www.guidepostsp.com/",
+      "field_sources": {
+        "website": "https://www.guidepostsp.com/",
+        "phone": "https://www.guidepostsp.com/",
+        "email": "https://www.guidepostsp.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
