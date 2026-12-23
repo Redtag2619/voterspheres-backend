@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:grconsultingil.com",
+      "name": "GR Consulting",
+      "website": "https://www.grconsultingil.com/campaign-consulting",
+      "email": "Info@GRConsultingIL.com",
+      "phone": "217-679-1767",
+      "source_url": "https://www.grconsultingil.com/campaign-consulting",
+      "field_sources": {
+        "website": "https://www.grconsultingil.com/campaign-consulting",
+        "phone": "https://www.grconsultingil.com/campaign-consulting",
+        "email": "https://www.grconsultingil.com/campaign-consulting"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:segostrategies.com",
+      "name": "Sego Strategies",
+      "website": "https://www.segostrategies.com/",
+      "email": "info@segostrategies.com",
+      "phone": "801-364-6302",
+      "source_url": "https://www.segostrategies.com/",
+      "field_sources": {
+        "website": "https://www.segostrategies.com/",
+        "phone": "https://www.segostrategies.com/",
+        "email": "https://www.segostrategies.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:rsadvisorsgroup.com",
+      "name": "RS Strategies",
+      "website": "https://rsadvisorsgroup.com/",
+      "email": "info@rs-strategies.com",
+      "phone": "312-488-9225",
+      "source_url": "https://rsadvisorsgroup.com/",
+      "field_sources": {
+        "website": "https://rsadvisorsgroup.com/",
+        "phone": "https://rsadvisorsgroup.com/",
+        "email": "https://rsadvisorsgroup.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:intraluxconsulting.com",
+      "name": "Intralux Consulting",
+      "website": "https://intraluxconsulting.com/contact-us-now/",
+      "email": "info@intraluxconsulting.com",
+      "phone": "515-259-3125",
+      "source_url": "https://intraluxconsulting.com/contact-us-now/",
+      "field_sources": {
+        "website": "https://intraluxconsulting.com/contact-us-now/",
+        "phone": "https://intraluxconsulting.com/contact-us-now/",
+        "email": "https://intraluxconsulting.com/contact-us-now/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:veritasadvisor.com",
+      "name": "Veritas Advisors, LLP",
+      "website": "https://www.veritasadvisor.com/about",
+      "email": "info@veritasadvisor.com",
+      "phone": "208-385-7070",
+      "source_url": "https://www.veritasadvisor.com/about",
+      "field_sources": {
+        "website": "https://www.veritasadvisor.com/about",
+        "phone": "https://www.veritasadvisor.com/about",
+        "email": "https://www.veritasadvisor.com/about"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:zeroweeksolutions.com",
+      "name": "Zero Week Solutions",
+      "website": "https://www.zeroweeksolutions.com/",
+      "email": "info@ZeroWeekSolutions.com",
+      "phone": "805-242-3307",
+      "source_url": "https://www.zeroweeksolutions.com/",
+      "field_sources": {
+        "website": "https://www.zeroweeksolutions.com/",
+        "phone": "https://www.zeroweeksolutions.com/",
+        "email": "https://www.zeroweeksolutions.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:4wardcanvassing.com",
+      "name": "4Ward Canvassing",
+      "website": "https://4wardcanvassing.com/",
+      "email": "Info@4wardcanvassing.com",
+      "phone": "202-209-3514",
+      "source_url": "https://4wardcanvassing.com/",
+      "field_sources": {
+        "website": "https://4wardcanvassing.com/",
+        "phone": "https://4wardcanvassing.com/",
+        "email": "https://4wardcanvassing.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:qualifynowllc.com",
+      "name": "Qualify Now LLC",
+      "website": "https://qualifynowllc.com/",
+      "email": "info@qualifynow.com",
+      "phone": "530-574-7132",
+      "source_url": "https://qualifynowllc.com/",
+      "field_sources": {
+        "website": "https://qualifynowllc.com/",
+        "phone": "https://qualifynowllc.com/",
+        "email": "https://qualifynowllc.com/"
+      },
+      "checked_on": "2026-12-22",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
