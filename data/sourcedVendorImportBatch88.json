@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "source": "sourced_company_directory",
+  "profile_scope": "canonical_business_profiles_only",
+  "fec_identity_status": "not_linked",
+  "profiles": [
+    {
+      "external_id": "directory:web:ggrgov.com",
+      "name": "Gmerek Government Relations, Inc.",
+      "website": "https://www.ggrgov.com/contact",
+      "email": "info@ggrgov.com",
+      "phone": "717-234-8525",
+      "source_url": "https://www.ggrgov.com/contact",
+      "field_sources": {
+        "website": "https://www.ggrgov.com/contact",
+        "phone": "https://www.ggrgov.com/contact",
+        "email": "https://www.ggrgov.com/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:bellevuestrategies.com",
+      "name": "Bellevue Strategies",
+      "website": "https://www.bellevuestrategies.com/",
+      "email": "info@bellevuestrategies.com",
+      "phone": "215-985-4900",
+      "source_url": "https://www.bellevuestrategies.com/",
+      "field_sources": {
+        "website": "https://www.bellevuestrategies.com/",
+        "phone": "https://www.bellevuestrategies.com/contact",
+        "email": "https://www.bellevuestrategies.com/contact"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:clearpointpa.com",
+      "name": "Clear Point Communications",
+      "website": "https://www.clearpointpa.com/",
+      "email": "info@clearpointpa.com",
+      "phone": "717-724-1681",
+      "source_url": "https://www.clearpointpa.com/",
+      "field_sources": {
+        "website": "https://www.clearpointpa.com/",
+        "phone": "https://www.clearpointpa.com/",
+        "email": "https://www.clearpointpa.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:hughesandcronin.com",
+      "name": "Hughes & Cronin Public Affairs Strategies, Inc.",
+      "website": "https://hughesandcronin.com/hc-services/",
+      "email": "info@hughesandcronin.com",
+      "phone": "860-347-9955",
+      "source_url": "https://hughesandcronin.com/hc-services/",
+      "field_sources": {
+        "website": "https://hughesandcronin.com/hc-services/",
+        "phone": "https://hughesandcronin.com/contact-us/",
+        "email": "https://hughesandcronin.com/contact-us/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:sprucestreetcomp.com",
+      "name": "Spruce Street Compliance",
+      "website": "https://www.sprucestreetcomp.com/",
+      "email": "info@sprucestreetcomp.com",
+      "phone": "202-320-1289",
+      "source_url": "https://www.sprucestreetcomp.com/",
+      "field_sources": {
+        "website": "https://www.sprucestreetcomp.com/",
+        "phone": "https://www.sprucestreetcomp.com/",
+        "email": "https://www.sprucestreetcomp.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:viewavegrp.com",
+      "name": "View Avenue Group, LLC",
+      "website": "https://www.viewavegrp.com/",
+      "email": "info@viewavegrp.com",
+      "phone": "628-899-6180",
+      "source_url": "https://www.viewavegrp.com/",
+      "field_sources": {
+        "website": "https://www.viewavegrp.com/",
+        "phone": "https://www.viewavegrp.com/",
+        "email": "https://www.viewavegrp.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:graffps.com",
+      "name": "Graff Public Solutions, LLC",
+      "website": "https://www.graffps.com/",
+      "email": "info@graffps.com",
+      "phone": "860-888-8075",
+      "source_url": "https://www.graffps.com/",
+      "field_sources": {
+        "website": "https://www.graffps.com/",
+        "phone": "https://www.graffps.com/",
+        "email": "https://www.graffps.com/"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    },
+    {
+      "external_id": "directory:web:baystatestrategies.com",
+      "name": "Bay State Strategies Group, LLC",
+      "website": "https://www.baystatestrategies.com/",
+      "email": "info@baystatestrategies.com",
+      "phone": "617-367-1004",
+      "source_url": "https://www.baystatestrategies.com/",
+      "field_sources": {
+        "website": "https://www.baystatestrategies.com/",
+        "phone": "https://www.baystatestrategies.com/copy-of-team",
+        "email": "https://www.baystatestrategies.com/copy-of-team"
+      },
+      "checked_on": "2026-12-23",
+      "fec_identity_status": "not_linked",
+      "entity_type": "business",
+      "category": "Political services"
+    }
+  ]
+}
