@@ -1,5 +1,5 @@
 import {readVendorLinkedEvidence} from "../services/vendorLinkedEvidence.js";
-import { vendorSpendReadSql } from "../services/vendorSpendRead.js";
+import { readVendorSpendOverview } from "../services/vendorSpendOverview.js";
 import { withVendorRead, vendorReadFailure } from "../services/vendorReadBudget.js";
 import { runResumableMoneyImports } from "../services/resumableMoneyImports.service.js";
 import { readMoneyImportCoverage } from "../services/moneyImportCoverage.js";
@@ -65,13 +65,13 @@ function inferVendorCategory(purpose = "", payee = "") {
   return "Campaign Operations";
 }
 
-function inferStatus(lastSpendDate) {
+function inferStatus(lastSpendDate, now = Date.now()) {
   if (!lastSpendDate) return "watch";
 
   const then = new Date(lastSpendDate).getTime();
   if (!Number.isFinite(then)) return "watch";
 
-  const days = (Date.now() - then) / 86400000;
+  const days = (now - then) / 86400000;
 
   if (days <= 120) return "active";
   if (days <= 365) return "watch";
@@ -356,22 +356,6 @@ async function legacysyncFecVendorSpend(req) {
   };
 }
 
-function getWhereSql() {
-  return `
-    WHERE
-      ($1 = '' OR COALESCE(state, '') = $1 OR COALESCE(payee_state, '') = $1)
-      AND ($2 = '' OR (
-        COALESCE(vendor_name, '') ILIKE '%' || $2 || '%'
-        OR COALESCE(payee_name, '') ILIKE '%' || $2 || '%'
-        OR COALESCE(committee_name, '') ILIKE '%' || $2 || '%'
-        OR COALESCE(purpose, '') ILIKE '%' || $2 || '%'
-        OR COALESCE(category, '') ILIKE '%' || $2 || '%'
-      ))
-      AND ($3 = '' OR COALESCE(category, '') = $3)
-      AND cycle = $4
-  `;
-}
-
 router.get("/health", async (_req, res) => {
   try {
     await ensureVendorFecTables();
@@ -435,81 +419,12 @@ router.get("/spend", async (req, res) => {
       safeLimit(limit, 100, 250),
     ];
 
-    const whereSql = getWhereSql();
-
-    const vendorResult = await db.query(
-      vendorSpendReadSql(`
-        SELECT
-          vendor_name,
-          MIN(payee_name) AS payee_name,
-          COALESCE(MAX(state), MAX(payee_state), 'National') AS state,
-          COALESCE(MAX(category), 'Campaign Operations') AS category,
-          COALESCE(SUM(amount), 0)::numeric AS contract_value,
-          COUNT(*)::int AS transaction_count,
-          COUNT(DISTINCT committee_id)::int AS committee_count,
-          COUNT(DISTINCT state)::int AS state_count,
-          MAX(disbursement_date) AS last_spend_date,
-          MAX(source_updated_at) AS source_updated_at,
-          'fec_schedule_b' AS source,
-          STRING_AGG(DISTINCT committee_name, ', ' ORDER BY committee_name) AS committee_clients,
-          STRING_AGG(DISTINCT purpose, '; ' ORDER BY purpose) AS services
-        FROM vendor_fec_spend_read
-        ${whereSql}
-        GROUP BY vendor_name
-        ORDER BY contract_value DESC, vendor_name ASC
-        LIMIT $5
-      `),
-      values
-    );
-
-    const categoryResult = await db.query(
-      vendorSpendReadSql(`
-        SELECT
-          COALESCE(category, 'Campaign Operations') AS category,
-          COUNT(DISTINCT vendor_name)::int AS vendor_count,
-          COUNT(*)::int AS transaction_count,
-          COALESCE(SUM(amount), 0)::numeric AS total_amount
-        FROM vendor_fec_spend_read
-        ${whereSql}
-        GROUP BY category
-        ORDER BY total_amount DESC
-        LIMIT 20
-      `),
-      values.slice(0, 4)
-    );
-
-    const stateResult = await db.query(
-      vendorSpendReadSql(`
-        SELECT
-          COALESCE(state, payee_state, 'National') AS state,
-          COUNT(DISTINCT vendor_name)::int AS vendor_count,
-          COUNT(*)::int AS transaction_count,
-          COALESCE(SUM(amount), 0)::numeric AS total_amount
-        FROM vendor_fec_spend_read
-        ${whereSql}
-        GROUP BY COALESCE(state, payee_state, 'National')
-        ORDER BY total_amount DESC
-        LIMIT 50
-      `),
-      values.slice(0, 4)
-    );
-
-    const committeeResult = await db.query(
-      vendorSpendReadSql(`
-        SELECT
-          committee_id,
-          COALESCE(committee_name, 'Unknown Committee') AS committee_name,
-          COUNT(DISTINCT vendor_name)::int AS vendor_count,
-          COUNT(*)::int AS transaction_count,
-          COALESCE(SUM(amount), 0)::numeric AS total_amount
-        FROM vendor_fec_spend_read
-        ${whereSql}
-        GROUP BY committee_id, committee_name
-        ORDER BY total_amount DESC
-        LIMIT 25
-      `),
-      values.slice(0, 4)
-    );
+    const now = Date.now();
+    const overview = await readVendorSpendOverview(db, values, { now });
+    const vendorResult = { rows: overview.vendors };
+    const categoryResult = { rows: overview.categories };
+    const stateResult = { rows: overview.states };
+    const committeeResult = { rows: overview.committees };
 
     const results = vendorResult.rows.map((row, index) => {
       const score = performanceFromSpend(
@@ -532,10 +447,10 @@ router.get("/spend", async (req, res) => {
         transaction_count: Number(row.transaction_count || 0),
         committee_count: Number(row.committee_count || 0),
         state_count: Number(row.state_count || 0),
-        last_spend_date: row.last_spend_date,
-        source_updated_at: row.source_updated_at,
+        last_spend_date: row.last_spend_date == null ? null : new Date(row.last_spend_date + "T00:00:00"),
+        source_updated_at: row.source_updated_at == null ? null : new Date(row.source_updated_at),
         source: row.source,
-        status: inferStatus(row.last_spend_date),
+        status: inferStatus(row.last_spend_date == null ? null : new Date(row.last_spend_date + "T00:00:00"), now),
         committee_clients: row.committee_clients,
         overall_score: score,
         on_time_score: Math.max(45, Math.min(98, score + 4)),
@@ -618,10 +533,10 @@ router.get("/spend", async (req, res) => {
 
       intel: {
         summary: {
-          total_vendors: results.length,
-          active_vendors: results.filter((row) => row.status === "active").length,
-          states_covered: stateResult.rows.length,
-          categories_covered: categoryResult.rows.length,
+          total_vendors: overview.total_vendors,
+          active_vendors: overview.active_vendors,
+          states_covered: overview.states_covered,
+          categories_covered: overview.categories_covered,
           high_gap_states: highSpendStates,
           medium_gap_states: mediumSpendStates,
           resolved_gap_states: 0,
@@ -632,18 +547,20 @@ router.get("/spend", async (req, res) => {
       },
 
       summary: {
-        total_vendors: results.length,
-        active_vendors: results.filter((row) => row.status === "active").length,
-        states_covered: stateResult.rows.length,
-        categories_covered: categoryResult.rows.length,
-        total_spend: results.reduce(
-          (sum, row) => sum + Number(row.contract_value || 0),
-          0
-        ),
+        total_vendors: overview.total_vendors,
+        active_vendors: overview.active_vendors,
+        states_covered: overview.states_covered,
+        categories_covered: overview.categories_covered,
+        total_spend: Number(overview.total_spend),
+        returned_vendor_count: results.length,
+        total_spend_scope: "matching_visible_imported_records",
+        national_completeness_certified: false,
         source: "FEC Schedule B operating expenditures",
       },
 
       _live_fec: true,
+      performance_scope: "returned_vendor_rows",
+      data_status: overview.total_vendors ? "available" : "no_visible_imported_records",
     };
     });
     res.json(payload);

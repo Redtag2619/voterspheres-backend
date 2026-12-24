@@ -1,12 +1,12 @@
 // Select publication winners once per distinct cycle/committee, not per receipt.
 // Keep the deployed function as the authority for cutoff/time/scope precedence.
-export function vendorSpendReadCte() {
+export function vendorSpendReadCte({ cycleScoped = false } = {}) {
   return `WITH vendor_committee_cycles AS MATERIALIZED (
-    SELECT DISTINCT b.cycle,b.committee_id FROM public.money_vendor_baseline b
+    SELECT DISTINCT b.cycle,b.committee_id FROM public.money_vendor_baseline b${cycleScoped ? " WHERE b.cycle=$4" : ""}
     UNION
     SELECT DISTINCT s.cycle,v.committee_id FROM public.money_vendor_snapshots v
     JOIN public.money_import_scans s ON s.id=v.scan_id
-    WHERE EXISTS (SELECT 1 FROM public.money_import_checkpoints c WHERE c.published_scan_id=v.scan_id)
+    WHERE ${cycleScoped ? "s.cycle=$4 AND " : ""}EXISTS (SELECT 1 FROM public.money_import_checkpoints c WHERE c.published_scan_id=v.scan_id)
   ), vendor_winners AS MATERIALIZED (
     SELECT cycle,committee_id,public.money_published_scan('vendors',cycle,committee_id) AS scan_id
     FROM vendor_committee_cycles
