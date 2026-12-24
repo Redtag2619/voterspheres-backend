@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
 
 import axios from "axios";
+import { requestVoteHubPolls } from "./votehubPollingTransport.service.mjs";
 
 import { pool } from "../db/pool.js";
 
@@ -665,77 +666,9 @@ export async function ensureUnifiedPollingSchema() {
 
  
 
-export async function fetchVoteHubPolls({
-
-  pollType = "",
-
-  subject = "",
-
-  pollster = "",
-
-  fromDate = "",
-
-  limit = 500,
-
-} = {}) {
-
-  const endpoint =
-
-    process.env.VOTEHUB_POLLING_API_URL ||
-
-    "https://api.votehub.com/polls";
-
- 
-
-  const response = await axios.get(endpoint, {
-
-    params: {
-
-      ...(pollType ? { poll_type: pollType } : {}),
-
-      ...(subject ? { subject } : {}),
-
-      ...(pollster ? { pollster } : {}),
-
-      ...(fromDate ? { from_date: fromDate } : {}),
-
-      ...(limit ? { limit } : {}),
-
-    },
-
-    timeout: Number(process.env.VOTEHUB_TIMEOUT_MS || 30000),
-
-    headers: {
-
-      Accept: "application/json",
-
-      "User-Agent": process.env.VOTEHUB_USER_AGENT || "VoterSpheres/5.7",
-
-    },
-
-  });
-
- 
-
-  const payload = response?.data;
-
- 
-
-  if (Array.isArray(payload)) return payload;
-
-  if (Array.isArray(payload?.polls)) return payload.polls;
-
-  if (Array.isArray(payload?.results)) return payload.results;
-
-  if (Array.isArray(payload?.data)) return payload.data;
-
-  if (Array.isArray(payload?.items)) return payload.items;
-
-  return [];
-
+export async function fetchVoteHubPolls(options = {}) {
+  return requestVoteHubPolls(options, { http: axios });
 }
-
- 
 
 export function normalizeVoteHubPoll(item = {}, context = {}) {
 
@@ -1377,7 +1310,7 @@ export async function ingestPollingSignals(options = {}) {
 
     success: storedCount > 0 || quarantinedPollCount > 0,
 
-    build: "5.7.0",
+    build: "5.7.1",
 
     source: "votehub_polling",
 
