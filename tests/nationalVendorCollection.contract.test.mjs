@@ -16,7 +16,11 @@ test('fair ordering prioritizes cycles with no scan then persisted oldest progre
 });
 test('actual HTTP attempts include retries and cannot exceed the global budget',async()=>{
  const t=fakeTime();let attempts=0;const r=createNationalVendorRequest({requests:1,...t,fetchImpl:async()=>{attempts++;return new Response('',{status:503});}});
- await assert.rejects(r.request(url(2026)),{code:'VENDOR_REQUEST_BUDGET_EXHAUSTED'});assert.equal(attempts,1);assert.equal(r.used(),1);
+ await assert.rejects(r.request(url(2026)),{code:'FEC_REQUEST_FAILED',providerStatus:503,attempts:1,retryStopReason:'request_budget'});
+ assert.equal(attempts,1);assert.equal(r.used(),1);assert.equal(r.remaining(),0);assert.equal(t.time(),0);
+ // A new page that was never attempted is still a normal budget stop.
+ await assert.rejects(r.request(url(2028)),{code:'VENDOR_REQUEST_BUDGET_EXHAUSTED'});
+ assert.equal(attempts,1);assert.equal(r.used(),1);assert.equal(r.remaining(),0);
 });
 test('an actual error on the last permitted attempt is not misreported as a normal pause',async()=>{
  const t=fakeTime();const r=createNationalVendorRequest({requests:1,...t,fetchImpl:async()=>new Response('',{status:403})});

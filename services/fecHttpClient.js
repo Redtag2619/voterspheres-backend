@@ -1,8 +1,9 @@
 // Requests are serialized within this process; other workers share the provider quota.
-export function createFecHttpClient({ fetchImpl = globalThis.fetch, sleep = ms => new Promise(resolve => setTimeout(resolve, ms)), now = Date.now, intervalMs = 4000, timeoutMs = 30000, retries = 3, maxDelayMs = 60000, decodeResponse = response => response.json(), classifyErrorResponse = null } = {}) {
-  for (const [name, value] of Object.entries({ intervalMs, timeoutMs, retries, maxDelayMs })) {
+export function createFecHttpClient({ fetchImpl = globalThis.fetch, sleep = ms => new Promise(resolve => setTimeout(resolve, ms)), now = Date.now, intervalMs = 4000, timeoutMs = 30000, retries = 3, maxDelayMs = 60000, decodeResponse = response => response.json(), classifyErrorResponse = null, retryBaseMs = 1000, retryJitterMs = 0, random = Math.random, hasRetryBudget = null } = {}) {
+  for (const [name, value] of Object.entries({ intervalMs, timeoutMs, retries, maxDelayMs, retryBaseMs, retryJitterMs })) {
     if (!Number.isFinite(value) || value < 0 || (name === 'retries' && !Number.isInteger(value)) || (name === 'timeoutMs' && value === 0)) throw new Error(`Invalid FEC ${name}`);
   }
+  if (typeof random !== 'function' || (hasRetryBudget !== null && typeof hasRetryBudget !== 'function')) throw new Error('Invalid FEC retry configuration');
   let tail = Promise.resolve(), lastStart = null;
   async function request(url) {
     for (let attempt = 0; ; attempt++) {
@@ -30,7 +31,13 @@ export function createFecHttpClient({ fetchImpl = globalThis.fetch, sleep = ms =
       const failure = () => Object.assign(new Error(status ? `FEC API request failed (${status}); credentials and provider body omitted.` : 'FEC API request failed or timed out; credentials omitted.'), { statusCode: 502, providerStatus: status, code: status === 429 ? 'FEC_RATE_LIMIT' : 'FEC_REQUEST_FAILED', attempts: attempt + 1 });
       if (!retryable || attempt >= retries) throw failure();
       const header = response?.headers?.get('retry-after');
-      let delay = 1000 * 2 ** attempt;
+      let delay = retryBaseMs * 2 ** attempt;
+      // Opt-in jitter is capped without shortening Retry-After or legacy delays.
+      if (retryJitterMs > 0 && delay <= maxDelayMs) {
+        const sample = random();
+        if (!Number.isFinite(sample) || sample < 0 || sample >= 1) throw new Error('Invalid FEC retry jitter sample');
+        delay += Math.min(maxDelayMs - delay, Math.floor(sample * (retryJitterMs + 1)));
+      }
       if (header !== null && header !== undefined) {
         const seconds = Number(header);
         const requested = String(header).trim() !== '' && Number.isFinite(seconds) ? seconds * 1000 : Date.parse(header) - now();
@@ -38,6 +45,10 @@ export function createFecHttpClient({ fetchImpl = globalThis.fetch, sleep = ms =
       }
       // Never retry earlier than an explicit Retry-After longer than our bounded wait.
       if (delay > maxDelayMs) throw failure();
+      // Never convert a real failed provider attempt into a synthetic budget error.
+      // The caller can decline a retry before it sleeps or starts another request.
+      if (hasRetryBudget && !hasRetryBudget())
+        throw Object.assign(failure(), {retryStopReason:'request_budget'});
       await sleep(delay);
     }
   }

@@ -208,11 +208,23 @@ test('actual resumable score rebuild borrows the lock client without releasing i
 test('actual Dark Money profile passes the selected future cycle to evidence',async()=>{
  const source=fs.readFileSync(new URL('../services/darkMoneyExposure.service.js',import.meta.url),'utf8');
  const start=source.indexOf('export async function getDarkMoneyExposureProfile('),end=source.indexOf('\nexport default',start);
- let passed;
- const ctx=vm.createContext({ensureDarkMoneyExposureSchema:async()=>{},clean:String,financeElectionCycle:Number,pool:{query:async()=>({rows:[]})},evidenceByCommittee:async()=>new Map([['C00547349',{political_money_organization_id:1}]]),getPoliticalMoneyEvidenceProfile:async(_id,options)=>{passed=options;return {};},POLITICAL_MONEY_BUILD:'test'});
+ assert.ok(start>=0&&end>start,'profile source must be present');
+ let passed,organization;const queries=[],committeeCycles=[];
+ // Isolated VM evaluates the production function, not its imports. These are
+ // synthetic fixtures for the imported CTE and disclosure, not executable SQL.
+ const cte='WITH evidence_rows AS (SELECT 1 AS fixture_marker)',note='synthetic evidence review note';
+ const ctx=vm.createContext({ensureDarkMoneyExposureSchema:async()=>{},clean:String,financeElectionCycle:Number,
+  COMMITTEE_EVIDENCE_CTE:cte,EVIDENCE_REVIEW_NOTE:note,
+  pool:{query:async(sql,values)=>{queries.push({sql,values});return {rows:[]};}},
+  evidenceByCommittee:async cycle=>{committeeCycles.push(cycle);return new Map([['C00547349',{political_money_organization_id:1}]]);},
+  getPoliticalMoneyEvidenceProfile:async(id,options)=>{organization=id;passed=options;return {};},POLITICAL_MONEY_BUILD:'test'});
  vm.runInContext(source.slice(start,end).replace('export ',''),ctx);
  const result=await ctx.getDarkMoneyExposureProfile('C00547349',{cycle:2030});
- assert.equal(passed.cycle,2030);assert.equal(result.cycle,2030);
+ assert.equal(passed.cycle,2030);assert.equal(result.cycle,2030);assert.equal(organization,1);
+ assert.deepEqual(committeeCycles,[2030]);assert.equal(queries.length,1);
+ assert.ok(queries[0].sql.startsWith(cte));assert.match(queries[0].sql,/WHERE r\.cycle = \$1/);
+ assert.deepEqual(Array.from(queries[0].values),[2030,'C00547349']);
+ assert.equal(result.evidence_review_note,note);assert.equal(result.evidence_review_required,false);
 });
 test('actual CLI preview validates scope and budgets without connecting or requesting',async()=>{
  const service=fs.readFileSync(new URL('../services/resumableMoneyImports.service.js',import.meta.url),'utf8');

@@ -21,22 +21,36 @@ export function fairVendorCycleOrder(cycles,states){
  const stamp=cycle=>{const value=states.find(s=>Number(s.cycle)===cycle)?.last_progress;return Number.isFinite(Date.parse(value))?Date.parse(value):0;};
  return [...cycles].sort((a,b)=>stamp(a)-stamp(b)||a-b);
 }
-export function createNationalVendorRequest({requests,fetchImpl=globalThis.fetch,sleep,now,intervalMs=4000}={}){
+function validateNationalEndpoint(url){
+ let u;try{u=new URL(url);}catch{throw fail('INVALID_NATIONAL_VENDOR_ENDPOINT');}
+ if(u.origin!=='https://api.open.fec.gov'||u.pathname!=='/v1/schedules/schedule_b/'||u.username||u.password||u.hash||!u.searchParams.has('two_year_transaction_period')||u.searchParams.has('committee_id')||u.searchParams.has('recipient_name'))throw fail('INVALID_NATIONAL_VENDOR_ENDPOINT');
+ return u.toString();
+}
+export function createNationalVendorRequest({requests,fetchImpl=globalThis.fetch,sleep,now,random,intervalMs=4000}={}){
  if(!Number.isInteger(requests)||requests<1||requests>40)throw fail('INVALID_VENDOR_REQUEST_BUDGET');
- let used=0,budgetDenied=false;
- const http=createFecHttpClient({intervalMs:Math.max(4000,intervalMs),timeoutMs:30000,retries:1,maxDelayMs:60000,...(sleep?{sleep}:{}),...(now?{now}:{}),classifyErrorResponse:classifyFecPeriodResponse,
+ let used=0,tail=Promise.resolve();
+ // Up to four attempts per page, inside the original execution-wide ceiling.
+ // Base retry waits of 4/8/16s add up to 1s jitter; Retry-After can extend them up to 60s.
+ const http=createFecHttpClient({intervalMs:Math.max(4000,intervalMs),timeoutMs:30000,retries:3,maxDelayMs:60000,retryBaseMs:4000,retryJitterMs:1000,
+  hasRetryBudget:()=>used<requests,...(sleep?{sleep}:{}),...(now?{now}:{}),...(random?{random}:{}),classifyErrorResponse:classifyFecPeriodResponse,
   decodeResponse:async response=>{
    const reader=response.body?.getReader();if(!reader)throw fail('FEC_BODY_UNREADABLE');let bytes=0;const chunks=[];
    try{for(;;){const {done,value}=await reader.read();if(done)break;bytes+=value.byteLength;if(bytes>4*1024*1024)throw fail('FEC_BODY_TOO_LARGE');chunks.push(value);}}
    finally{await reader.cancel().catch(()=>{});reader.releaseLock();}
    return parseFecMoneyJson(Buffer.concat(chunks).toString('utf8'));
   },fetchImpl:async(url,opts)=>{
-   const u=new URL(url);if(u.origin!=='https://api.open.fec.gov'||u.pathname!=='/v1/schedules/schedule_b/'||!u.searchParams.has('two_year_transaction_period')||u.searchParams.has('committee_id')||u.searchParams.has('recipient_name'))throw fail('INVALID_NATIONAL_VENDOR_ENDPOINT');
-   if(used>=requests){budgetDenied=true;throw fail('VENDOR_REQUEST_BUDGET_EXHAUSTED');}used++;
+   // Defense in depth. The outer queue makes the precheck and all attempts serial.
+   // The retry budget callback prevents reaching this guard on a retry.
+   if(used>=requests)throw fail('VENDOR_REQUEST_BUDGET_EXHAUSTED');
+   used++;
    return fetchImpl(url,{...opts,redirect:'error'});
   }});
- return {used:()=>used,remaining:()=>requests-used,request:async url=>{
-  if(used>=requests)throw fail('VENDOR_REQUEST_BUDGET_EXHAUSTED');budgetDenied=false;
-  try{return await http(url);}catch(e){if(budgetDenied)throw fail('VENDOR_REQUEST_BUDGET_EXHAUSTED');throw e;}
+ return {used:()=>used,remaining:()=>requests-used,request: url=>{
+  const next=tail.then(()=>{
+   if(used>=requests)throw fail('VENDOR_REQUEST_BUDGET_EXHAUSTED');
+   return http(validateNationalEndpoint(url));
+  });
+  tail=next.catch(()=>{});
+  return next;
  }};
 }

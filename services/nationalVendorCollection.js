@@ -69,7 +69,13 @@ export async function collectNationalVendorCycles({client,config,apiKey,requestB
    results.push(result);onProgress(result);
   }catch(error){
    if(error.code==='VENDOR_REQUEST_BUDGET_EXHAUSTED'){exhausted=true;results.push({cycle,status:'paused_request_budget',published:false});continue;}
-   errors.push({cycle,code:/^[A-Z_0-9]+$/.test(error.code||'')?error.code:'VENDOR_COLLECTION_FAILED',provider_status:error.providerStatus||null});
+   // Exhausting the request budget during a real provider failure is still an error.
+   // Only a page that was never requested is a neutral work-budget pause.
+   if(requestBudget.remaining()<=0)exhausted=true;
+   errors.push({cycle,code:/^[A-Z_0-9]{2,96}$/.test(error.code||'')?error.code:'VENDOR_COLLECTION_FAILED',
+    provider_status:Number.isInteger(error.providerStatus)&&error.providerStatus>=100&&error.providerStatus<=599?error.providerStatus:null,
+    ...(Number.isInteger(error.attempts)&&error.attempts>=1&&error.attempts<=4?{attempts:error.attempts}:{}),
+    ...(error.retryStopReason==='request_budget'?{retry_stop_reason:'request_budget'}:{})});
    // Provider/network/storage failures stop this run rather than multiplying requests across cycles.
    break;
   }
