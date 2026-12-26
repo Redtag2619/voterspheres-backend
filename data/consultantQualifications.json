@@ -1,0 +1,329 @@
+{
+  "schema": "cm3-reviewed-qualification-evidence-v1",
+  "records": [
+    {
+      "id": "25df9e4f87ed754c43cc569234e1b42ec6c94f2b4b512397dc0d0180262d49b0",
+      "claim": {
+        "directory_key": "directory:web:tarrance.com",
+        "firm_name": "The Tarrance Group",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://tarrance.com/what-we-do/",
+        "source_publisher": "The Tarrance Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes focus group and interview research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "2a7b3c228901cd99b0952d734750c3ee09554f050f6efd781a210e1170b86f83",
+      "claim": {
+        "directory_key": "directory:web:lakeresearch.com",
+        "firm_name": "Lake Research Partners",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.lakeresearch.com/our-approach",
+        "source_publisher": "Lake Research Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The research approach describes moderated qualitative research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "2fc0aeede86c17d5c0f7c2d0a3e26842d7b7517aaac75ab3ef8507a421ae04e9",
+      "claim": {
+        "directory_key": "directory:web:campaigngroup.tv",
+        "firm_name": "The Campaign Group",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://campaigngroup.tv/our-approach/",
+        "source_publisher": "The Campaign Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes in-house video, audio and editing production services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "3435e25f8660c4711fd74cbe697e34ca735a86a43f5a8384bdbb33b0ff4298ef",
+      "claim": {
+        "directory_key": "directory:web:lakeresearch.com",
+        "firm_name": "Lake Research Partners",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.lakeresearch.com/our-approach",
+        "source_publisher": "Lake Research Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes quantitative public opinion research methods.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "3e2689fbf01b8dfc56f401867e04c41743eb3dc704525fea5eb8fd5522d0292c",
+      "claim": {
+        "directory_key": "directory:web:ssrs.com",
+        "firm_name": "SSRS",
+        "kind": "service",
+        "value": "research_methodology",
+        "source_kind": "firm_published",
+        "source_url": "https://ssrs.com/ssrs-centers-for-innovation/survey-methods/",
+        "source_publisher": "SSRS",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes a center dedicated to survey methodological research and transparency.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5c6b13538ab01280741c149fc252c75fdab7631da0d177dfeb485553c5c6b7c0",
+      "claim": {
+        "directory_key": "directory:web:tarrance.com",
+        "firm_name": "The Tarrance Group",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://tarrance.com/what-we-do/",
+        "source_publisher": "The Tarrance Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The services page describes survey-based quantitative opinion research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6a1512b4597ec6f6d73d1a3d1f50fa0bcefc1d13c9c49f449c1160c5be74daa9",
+      "claim": {
+        "directory_key": "directory:web:pos.org",
+        "firm_name": "Public Opinion Strategies",
+        "kind": "founded_year",
+        "value": "1991",
+        "source_kind": "firm_published",
+        "source_url": "https://pos.org/about-us/",
+        "source_publisher": "Public Opinion Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm reports a founding year of 1991.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7a47e77911685e4ca96f9108a691c2943ec86f543a39007ac4202ae1e016b71c",
+      "claim": {
+        "directory_key": "directory:web:pos.org",
+        "firm_name": "Public Opinion Strategies",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://pos.org/services/",
+        "source_publisher": "Public Opinion Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists focus groups and expert interviews.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9deca37f702b8e29935d9869c780de9d6e212fbb2461d3bc1a36519dec37638a",
+      "claim": {
+        "directory_key": "directory:web:ssrs.com",
+        "firm_name": "SSRS",
+        "kind": "membership",
+        "value": "AAPOR Transparency Initiative — firm-reported charter membership",
+        "source_kind": "firm_published",
+        "source_url": "https://ssrs.com/news/ssrs-delivers-trustworthy-opinion-research-in-changing-times/",
+        "source_publisher": "SSRS",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "An August 2026 firm statement reports charter membership; current status is not independently established.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ab909fae4fb6eba8b2ae161a05a6b9f46fefd6149805af3f5540aa476610cea0",
+      "claim": {
+        "directory_key": "directory:web:globalstrategygroup.com",
+        "firm_name": "Global Strategy Group",
+        "kind": "award",
+        "value": "PRovoke Media — 2023 North America Public Affairs Agency of the Year",
+        "source_kind": "issuer_published",
+        "source_url": "https://www.provokemedia.com/article/allison-prosek-partners-lead-2023-north-american-agency-of-the-year-winners/",
+        "source_publisher": "PRovoke Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The award organizer lists Global Strategy Group as the 2023 public affairs category winner. This is historical recognition, not a current quality ranking.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "afae928d4eb65ed5dc246d515be79e6dfb24c9b610be019b0214581a09963359",
+      "claim": {
+        "directory_key": "directory:web:ssrs.com",
+        "firm_name": "SSRS",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://ssrs.com/about/",
+        "source_publisher": "SSRS",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes its survey-based research practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b0f14608bb3b28525e34ce7628ef9249404af7511373fc93b2c60cef12d76ec5",
+      "claim": {
+        "directory_key": "directory:web:globalstrategygroup.com",
+        "firm_name": "Global Strategy Group",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://globalstrategygroup.com/about/",
+        "source_publisher": "Global Strategy Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes a public affairs practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b6af40ff3c2779a6054662daa8359537e00eb2e51660fadc0ba5d6510fa11cca",
+      "claim": {
+        "directory_key": "directory:web:azhighground.com",
+        "firm_name": "HighGround, Inc.",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://azhighground.com/public-relations/",
+        "source_publisher": "HighGround, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The public relations page describes communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b70ae14eb500f47e758cc371bc862ca758c2cfd808e57c529b3bb40a332ac7bd",
+      "claim": {
+        "directory_key": "directory:web:azhighground.com",
+        "firm_name": "HighGround, Inc.",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://azhighground.com/public-relations/",
+        "source_publisher": "HighGround, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The same page describes survey research for public clients.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "bd260d18df9ebf252de1f9c36e94169c4e773ba4dfd170b53d83cab8ba824967",
+      "claim": {
+        "directory_key": "directory:web:globalstrategygroup.com",
+        "firm_name": "Global Strategy Group",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://globalstrategygroup.com/about/",
+        "source_publisher": "Global Strategy Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The organization describes its research and polling background and current research services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "bd56b54d8c7814f3b4e485e44d275ae0f0d4b33d06d6b53c29ecc0c02bc95d24",
+      "claim": {
+        "directory_key": "directory:web:pos.org",
+        "firm_name": "Public Opinion Strategies",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://pos.org/services/",
+        "source_publisher": "Public Opinion Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The services page describes questionnaire-based survey research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c74a6917e6480a7b26eed56e4d47892e8da2d179ff5de09db36029b253c30789",
+      "claim": {
+        "directory_key": "directory:web:lakeresearch.com",
+        "firm_name": "Lake Research Partners",
+        "kind": "founded_year",
+        "value": "1995",
+        "source_kind": "firm_published",
+        "source_url": "https://www.lakeresearch.com/",
+        "source_publisher": "Lake Research Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm reports a founding year of 1995.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d6f184a225e8beec9a9445be7f093670ef7c8f56681bdb0df252efd2138e0cde",
+      "claim": {
+        "directory_key": "directory:web:globalstrategygroup.com",
+        "firm_name": "Global Strategy Group",
+        "kind": "founded_year",
+        "value": "1995",
+        "source_kind": "firm_published",
+        "source_url": "https://globalstrategygroup.com/about/",
+        "source_publisher": "Global Strategy Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm reports a founding year of 1995.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e972e38a407d3cd468783c05399e5046246eea5ad0e78c6219d8e446b7c13fe7",
+      "claim": {
+        "directory_key": "directory:web:globalstrategygroup.com",
+        "firm_name": "Global Strategy Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://globalstrategygroup.com/about/",
+        "source_publisher": "Global Strategy Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The organization identifies communications services as a core practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    }
+  ],
+  "content_sha256": "6d642bfddc7b526308e30ba3946ca857b94fd92547637b134c408bf63f4b0799"
+}
