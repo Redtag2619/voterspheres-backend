@@ -323,7 +323,313 @@
       },
       "reviewed_on": "2026-12-26",
       "reviewer": "mark stephens"
+    },
+    {
+      "id": "119c6a955b19a89e4ab5c38da345df972df88e272d9b37549f4190dbaee53508",
+      "claim": {
+        "directory_key": "directory:web:fireflypartners.com",
+        "firm_name": "Firefly Partners",
+        "kind": "founded_year",
+        "value": "2007",
+        "source_kind": "firm_published",
+        "source_url": "https://fireflypartners.com/about/",
+        "source_publisher": "Firefly Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The founder biography dates the creation of Firefly to 2007.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "39fb38d611ca8c1a2f9b30c4b14ee375ed85b542a1dc07e52e6a4b5a76046d11",
+      "claim": {
+        "directory_key": "directory:web:changeresearch.com",
+        "firm_name": "Change Research",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://changeresearch.com/services/custom-polls",
+        "source_publisher": "Change Research",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The custom polling service page describes designing and conducting surveys to measure public opinion.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4bb1ff88ae3378d1a4709c562bf9bd2661fb989a03547046b928baeeba5892df",
+      "claim": {
+        "directory_key": "directory:web:sprucestreetcomp.com",
+        "firm_name": "Spruce Street Compliance",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://www.sprucestreetcomp.com/services",
+        "source_publisher": "Spruce Street Compliance",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists compliance reporting, bookkeeping and administrative support. Its site identifies the registered business as Spruce Street Consulting, LLC, DBA Spruce Street Compliance.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "511879a99aa6842b833e507a186f3e1717807c584395b78268fa1a7fda6237fb",
+      "claim": {
+        "directory_key": "directory:web:impactresearch.com",
+        "firm_name": "Impact Research",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://impactresearch.com/services/",
+        "source_publisher": "Impact Research",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The services page describes polling using telephone and web-based interview modes.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5651be44b70931de789b526cf0d52a301dcc755c47053993c20315a199dc24c7",
+      "claim": {
+        "directory_key": "directory:web:remingtonresearchgroup.com",
+        "firm_name": "Remington Research Group",
+        "kind": "service",
+        "value": "research_methodology",
+        "source_kind": "firm_published",
+        "source_url": "https://remingtonresearchgroup.com/about/",
+        "source_publisher": "Remington Research Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm publishes a research methods memo covering survey instruments and weighting procedures.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5aee48660542528c852cd5d4210aae51a307df2d11d33b5b8609d30ad71f8640",
+      "claim": {
+        "directory_key": "directory:web:remingtonresearchgroup.com",
+        "firm_name": "Remington Research Group",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://remingtonresearchgroup.com/services/",
+        "source_publisher": "Remington Research Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The services page lists survey research options.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5c38dd446e0cb6d1ba5cf19ad6ecc491358a290e736ba0aadab61808714e20d7",
+      "claim": {
+        "directory_key": "directory:web:steinerpr.com",
+        "firm_name": "Steiner Public Relations",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://steinerpr.com/our-services/",
+        "source_publisher": "Steiner Public Relations",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service list includes media relations, reputation management and crisis communications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6ac32b2b7fbfe1852a63ae1b2ddbedb7b79f672d26e0a624cbd432cd9643b2cd",
+      "claim": {
+        "directory_key": "directory:web:changeresearch.com",
+        "firm_name": "Change Research",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://changeresearch.com/services/custom-polls",
+        "source_publisher": "Change Research",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes analyst briefings, survey tables and cross-tabulated results delivered through its data portal.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "913405e59cb187b8d238d1a1783f1eef518c5607374442565161e209c3d070d4",
+      "claim": {
+        "directory_key": "directory:web:changeresearch.com",
+        "firm_name": "Change Research",
+        "kind": "founded_year",
+        "value": "2017",
+        "source_kind": "firm_published",
+        "source_url": "https://changeresearch.com/company",
+        "source_publisher": "Change Research",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company history explicitly lists 2017 as the founding year.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "995142cce09b091298322953bc0ae0cfc8c6339b8faf89e35615f008f9a9adb7",
+      "claim": {
+        "directory_key": "directory:web:fireflypartners.com",
+        "firm_name": "Firefly Partners",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://fireflypartners.com/project/a-website-that-the-ms-community-can-rely-on/",
+        "source_publisher": "Firefly Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "A firm-published portfolio entry identifies web development and user experience design services for a nonprofit website.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "bfeb9c53fb5ec46e25b286dd0a03ef4907678535d200df3f492303e1ecaf026e",
+      "claim": {
+        "directory_key": "directory:web:remingtonresearchgroup.com",
+        "firm_name": "Remington Research Group",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://remingtonresearchgroup.com/services/",
+        "source_publisher": "Remington Research Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The services page offers online focus group recruitment, facilitation and analysis.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "bff3840f57bec33036820f639aec6d81e4a477462c9934cfec57f961e29b2720",
+      "claim": {
+        "directory_key": "directory:web:fireflypartners.com",
+        "firm_name": "Firefly Partners",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://fireflypartners.com/project/a-website-that-the-ms-community-can-rely-on/",
+        "source_publisher": "Firefly Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The same portfolio entry identifies analytics integration and data analysis services; no performance metric is claimed here.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c103ebd1b4e114f6394e29da61830e0b766c6215c0e549ffb467e611a96d39f4",
+      "claim": {
+        "directory_key": "directory:web:alymediarelations.com",
+        "firm_name": "ALY Media Relations, LLC",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.alymediarelations.com/",
+        "source_publisher": "ALY Media Relations, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes communications and community relations services on its homepage.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "cb58cfd992d9651fa870589eead3f37183b11057ef694d61a0fb15526efd4eab",
+      "claim": {
+        "directory_key": "directory:web:changeresearch.com",
+        "firm_name": "Change Research",
+        "kind": "service",
+        "value": "research_methodology",
+        "source_kind": "firm_published",
+        "source_url": "https://changeresearch.com/services/custom-polls",
+        "source_publisher": "Change Research",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The page identifies Dynamic Online Sampling as its survey recruitment approach.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d1c44c75e23aa6762526f55b931b800cc48a4bc0c5f7d8bad88f225e880d82a8",
+      "claim": {
+        "directory_key": "directory:web:besomeoneconsulting.com",
+        "firm_name": "Be Someone Consulting",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.besomeoneconsulting.com/mail",
+        "source_publisher": "Be Someone Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes mail design, coordinating printing and scheduling mailing services; ownership of printing facilities is not claimed.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d8146f3eafa3528c8900d2ecde25fb9fdac20fdaa01cfa2dc671751b77facc16",
+      "claim": {
+        "directory_key": "directory:web:steinerpr.com",
+        "firm_name": "Steiner Public Relations",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://steinerpr.com/our-services/",
+        "source_publisher": "Steiner Public Relations",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes its public affairs practice and lists government relations and issue management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "db24d796b19c628e5c34ac739261047bbbac890b8629a5779e8dfc5c141a029e",
+      "claim": {
+        "directory_key": "directory:web:impactresearch.com",
+        "firm_name": "Impact Research",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://impactresearch.com/services/",
+        "source_publisher": "Impact Research",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes offering qualitative as well as quantitative research methods.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ff0db5791cec1240f1cf41c0a117ceb3467050268c133b5a77e212430f30ab4b",
+      "claim": {
+        "directory_key": "directory:web:sprucestreetcomp.com",
+        "firm_name": "Spruce Street Compliance",
+        "kind": "membership",
+        "value": "Firm-reported AAPC membership",
+        "source_kind": "firm_published",
+        "source_url": "https://www.sprucestreetcomp.com/",
+        "source_publisher": "Spruce Street Compliance",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes itself as a member of the American Association of Political Consultants; current standing has not been independently established.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
     }
   ],
-  "content_sha256": "6d642bfddc7b526308e30ba3946ca857b94fd92547637b134c408bf63f4b0799"
+  "content_sha256": "a4d694dfcb312624617f3bf2ced468451678c72b1f15adfec9d13fecf44a9df6"
 }
