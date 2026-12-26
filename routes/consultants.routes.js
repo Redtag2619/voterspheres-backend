@@ -1,3 +1,4 @@
+import { getCanonicalConsultantDirectory } from "../services/consultantDirectory/service.mjs";
 import {getSharedConsultantEvidence,getSharedEvidenceDirectory} from "../services/sharedConsultantEvidence.service.js";
 import {getDirectMailPageEvidence} from "../services/directMailPageEvidence.service.js";
 import {getVendorLedgerCoverage,getVendorLedgerTransactions} from "../services/vendorLedgerRead.service.js";
@@ -214,6 +215,21 @@ router.get("/", async (req, res) => {
     });
   } catch (error) {
     res.status(500).json({ error: error.message || "Failed to load consultants" });
+  }
+});
+
+// Canonical directory: no legacy schema creation, demo seed, or consultant-table read.
+router.get("/directory", async (req, res) => {
+  if (!req.user?.id) return res.status(401).json({ok:false,code:"AUTH_REQUIRED",error:"Authentication required."});
+  try {
+    res.set?.("Cache-Control", "private, no-store");
+    return res.json(await getCanonicalConsultantDirectory(pool, req.query || {}));
+  } catch (error) {
+    const invalid = error?.statusCode === 400;
+    return res.status(invalid ? 400 : 503).json({
+      ok:false, code:invalid ? "INVALID_DIRECTORY_FILTER" : "CONSULTANT_DIRECTORY_UNAVAILABLE",
+      error:invalid ? "Invalid directory filters." : "Consultant directory is unavailable. Please retry shortly."
+    });
   }
 });
 
