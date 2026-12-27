@@ -629,7 +629,347 @@
       },
       "reviewed_on": "2026-12-26",
       "reviewer": "mark stephens"
+    },
+    {
+      "id": "08436364c5a6ac22c2a021081232ce4ea4959bb80409f35806b332e05bbe87ae",
+      "claim": {
+        "directory_key": "directory:web:campaignfinancial.com",
+        "firm_name": "Campaign Financial Services",
+        "kind": "service",
+        "value": "fundraising_administration",
+        "source_kind": "firm_published",
+        "source_url": "https://www.campaignfinancial.com/services/",
+        "source_publisher": "Campaign Financial Services",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The financial services page describes administering contributions and deposits and providing updates on funds received. This is administrative support, not a fundraising performance claim.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0bef1af85365c06a3168602b0aa9fbb90a90f41ae737ce6fbc369e431d468e8f",
+      "claim": {
+        "directory_key": "directory:web:lighthousepublic.com",
+        "firm_name": "Lighthouse Public Affairs",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://lighthousepublic.com/",
+        "source_publisher": "Lighthouse Public Affairs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes public policy work and identifies public affairs as an area of its practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1fcdaa40fcc4d9ee0bbb1453f53170009ed0f6b2c655d30283af0867f247e780",
+      "claim": {
+        "directory_key": "directory:web:blueprintinteractive.com",
+        "firm_name": "Blueprint Interactive",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://blueprintinteractive.com/services/",
+        "source_publisher": "Blueprint Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service listing includes analytical reporting as a client service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "48d0983d4692ba7d1727af34d4313c64329efb985c5fa8e679fb7209a5c1362d",
+      "claim": {
+        "directory_key": "directory:web:campaignfinancial.com",
+        "firm_name": "Campaign Financial Services",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://www.campaignfinancial.com/services/",
+        "source_publisher": "Campaign Financial Services",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists financial disclosure preparation, compliance review, payroll and federal and state filing support.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4b60e77eeecccf20fa70092f662df85b714d67d23878ea3fe2e660aeafce8fee",
+      "claim": {
+        "directory_key": "directory:web:deaneandcompany.com",
+        "firm_name": "Deane & Company",
+        "kind": "service",
+        "value": "fundraising_administration",
+        "source_kind": "firm_published",
+        "source_url": "https://deaneandcompany.com/services/",
+        "source_publisher": "Deane & Company",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes reviewing deposits, maintaining reconciled financial registers and preparing financial updates for clients. This finding is limited to receipt administration.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "548f7c9dd4d1172d93febc889b627ab7468a29740c5b91f5a72694ce3b14d256",
+      "claim": {
+        "directory_key": "directory:web:lillyandcompany.com",
+        "firm_name": "Lilly & Company",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://lillyandcompany.com/services/",
+        "source_publisher": "Lilly & Company",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The digital media section describes creating and improving online platforms and providing social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5c1f426a238ec1de739c82f8c356214be2da424ce463bdf97eaee9befe99b4fe",
+      "claim": {
+        "directory_key": "directory:web:lighthousepublic.com",
+        "firm_name": "Lighthouse Public Affairs",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://lighthousepublic.com/",
+        "source_publisher": "Lighthouse Public Affairs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists press relations and communications support in crisis situations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "614ef44dfb8f3ecb391c38939a87e937ed6e6452e5e9df65fec61c89083576cd",
+      "claim": {
+        "directory_key": "directory:web:americantarget.com",
+        "firm_name": "American Target Advertising, Inc.",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.americantarget.com/02-services",
+        "source_publisher": "American Target Advertising, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The services page describes coordinating physical mail projects from initial concept through mailing.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6b966361e518deb229a048085ca37f672aaf06aa362079bb20cfc0763bc6a273",
+      "claim": {
+        "directory_key": "directory:web:bluelabs.com",
+        "firm_name": "BlueLabs",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://bluelabs.com/bluelabs-promotes-joy-wilke-to-vice-president-of-polling/",
+        "source_publisher": "BlueLabs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The announcement lists qualitative research as a firm specialty.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "70b9c3b67f054a4be1b709df3d4488b8c7dbfc47f16847457f0b7050cc3c25a7",
+      "claim": {
+        "directory_key": "directory:web:americantarget.com",
+        "firm_name": "American Target Advertising, Inc.",
+        "kind": "founded_year",
+        "value": "1965",
+        "source_kind": "firm_published",
+        "source_url": "https://www.americantarget.com/03-about",
+        "source_publisher": "American Target Advertising, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company history identifies 1965 as the year the firm was founded.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "71b698365fbb9a50743c779ca24b809c8be1b3c58025a043085d9e1395dd0d6e",
+      "claim": {
+        "directory_key": "directory:web:blueprintinteractive.com",
+        "firm_name": "Blueprint Interactive",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://blueprintinteractive.com/services/",
+        "source_publisher": "Blueprint Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service listing explicitly includes management of client social media projects; this does not establish broader project management certification.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7f2057b212be77acf90ca03096d71e4dad560a5c843e14a7a445433e3c841594",
+      "claim": {
+        "directory_key": "directory:web:hgcreative.com",
+        "firm_name": "HGCreative",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.hgcreative.com/about/",
+        "source_publisher": "HGCreative",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes advertisement creation for television and includes a production function.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "968db24743c772df833b533c05a7f6f6cc53f90ef24e1e07a533ef65b902a1a8",
+      "claim": {
+        "directory_key": "directory:web:blueprintinteractive.com",
+        "firm_name": "Blueprint Interactive",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://blueprintinteractive.com/services/",
+        "source_publisher": "Blueprint Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The studio section describes filming, editing and graphic design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ae0893ae5c444365deef6ed2925b0c0b369ff68e3bd3f078d50f57b261fd9bf3",
+      "claim": {
+        "directory_key": "directory:web:bluelabs.com",
+        "firm_name": "BlueLabs",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://bluelabs.com/bluelabs-promotes-joy-wilke-to-vice-president-of-polling/",
+        "source_publisher": "BlueLabs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "A firm announcement identifies its practice for polling and survey research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b63b809b0ab3dd37828618a534575f6ecc77645f2f18f2833e1c8ecbbce508e6",
+      "claim": {
+        "directory_key": "directory:web:blueprintinteractive.com",
+        "firm_name": "Blueprint Interactive",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://blueprintinteractive.com/services/",
+        "source_publisher": "Blueprint Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The web development section describes building websites and web applications, and managing integrations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b9091a3d929085f2916459181868c914d181ea3d3289a3ade87cc4d6b480c3dd",
+      "claim": {
+        "directory_key": "directory:web:hgcreative.com",
+        "firm_name": "HGCreative",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.hgcreative.com/about/",
+        "source_publisher": "HGCreative",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes its digital agency work alongside traditional media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b9bec78aa0447820aa9ec322fdbaed0f681fb87671718ca5d74db1680a693b82",
+      "claim": {
+        "directory_key": "directory:web:lillyandcompany.com",
+        "firm_name": "Lilly & Company",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://lillyandcompany.com/services/",
+        "source_publisher": "Lilly & Company",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists an internal graphic design team as part of its digital media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ccf00c629f3f615a6ab81de6e87f2129688d5a1a5b63621611695c523f43d7ca",
+      "claim": {
+        "directory_key": "directory:web:americantarget.com",
+        "firm_name": "American Target Advertising, Inc.",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.americantarget.com/02-services",
+        "source_publisher": "American Target Advertising, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists professional video creation among its services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d2ad35621019978ac5c10d2eb1b193c058cf36452cdaad5c29e4b871d269aaba",
+      "claim": {
+        "directory_key": "directory:web:deaneandcompany.com",
+        "firm_name": "Deane & Company",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://deaneandcompany.com/services/",
+        "source_publisher": "Deane & Company",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The treasury services page describes filing campaign disclosures and applying financial compliance controls.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d8bfeec6c60b8abd5dde37d68e696b31fbbff38bd48459b12e94791d37d2d95c",
+      "claim": {
+        "directory_key": "directory:web:bluelabs.com",
+        "firm_name": "BlueLabs",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://bluelabs.com/who-we-are/about-us/",
+        "source_publisher": "BlueLabs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes analytics consulting and reporting technology as part of its business.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
     }
   ],
-  "content_sha256": "a4d694dfcb312624617f3bf2ced468451678c72b1f15adfec9d13fecf44a9df6"
+  "content_sha256": "766f92af608946afd38c95fff6f3e13db47f4b093cec85f1f279d1c95855581e"
 }
