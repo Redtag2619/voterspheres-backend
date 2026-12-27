@@ -20,7 +20,7 @@ function fake(inventory=rows()){
 }
 const reader=layer=>createDirectoryReader({load:async()=>({prior,deps}),loadQualifications:()=>layer});
 test('actual canonical index reconciles all 305 identities; initial installed manifest intentionally contains zero approvals',()=>{
- assert.equal(index.size,305);const d=loadQualificationLayer(root,prior,deps,today);assert.equal(d.status,'available');
+ assert.equal(index.size,305);const d=loadQualificationLayer(root,prior,deps);assert.equal(d.status,'available');
  // The initial release is empty; later manually reviewed manifests may legitimately add claims.
  assert(Array.isArray(d.records));
 });

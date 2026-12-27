@@ -5474,7 +5474,2268 @@
       },
       "reviewed_on": "2026-12-26",
       "reviewer": "mark stephens"
+    },
+    {
+      "id": "02d0f315b333814a3c6e20d26466730a80b2a32e172fe9d55bb03b2a54739ae0",
+      "claim": {
+        "directory_key": "directory:web:newmedianw.com",
+        "firm_name": "New Media Northwest",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://newmedianw.com/",
+        "source_publisher": "New Media Northwest",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists video production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "033b1b52b258c6323c5d8729eeec6d01a5059ade6766fc52bbffee763f8d1080",
+      "claim": {
+        "directory_key": "directory:web:intraluxconsulting.com",
+        "firm_name": "Intralux Consulting",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://intraluxconsulting.com/services/",
+        "source_publisher": "Intralux Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "061b2a93e7d5ceb080716aaf4c23961d55cd0352ab26ca9aded6b465e6ae2454",
+      "claim": {
+        "directory_key": "directory:web:littlegiantconsulting.com",
+        "firm_name": "Little Giant Consulting",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.littlegiantconsulting.com/services",
+        "source_publisher": "Little Giant Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes print and mail production and delivery.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0cf0e02be0e257a5a7bdf072120d7acc644bc69082291f0459f7ff11df98dd47",
+      "claim": {
+        "directory_key": "directory:web:doubleeaglestrategies.org",
+        "firm_name": "Double Eagle Strategies",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://doubleeaglestrategies.org/",
+        "source_publisher": "Double Eagle Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists analytics.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0e3d72c77e7bef7e8af4fbfb3d7b508d50cc81f2427d3d595cb3823e5e97939e",
+      "claim": {
+        "directory_key": "directory:web:millerconsultingservicesllc.com",
+        "firm_name": "Miller Consulting Services, LLC",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://www.millerconsultingservicesllc.com/",
+        "source_publisher": "Miller Consulting Services, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists data analysis.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0edea0d489ecc4804f416ef66dc66cda445c38482068e295eeacc075aa73ab26",
+      "claim": {
+        "directory_key": "directory:web:enwrightrimes.com",
+        "firm_name": "Enwright Rimes",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://enwrightrimes.com/",
+        "source_publisher": "Enwright Rimes",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0fa8573ef4526ae2772ccc3c15f894d4a7a9af81402f4764432f82398d47b8c3",
+      "claim": {
+        "directory_key": "directory:web:kmm-strategies.com",
+        "firm_name": "KMM Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://kmm-strategies.com/services/",
+        "source_publisher": "KMM Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes mail production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "113efdf5d21001b155803b2fbfbb9f771870c2d02727125b96d7c3ccc9f2d6d1",
+      "claim": {
+        "directory_key": "directory:web:mattersofstatestrategies.com",
+        "firm_name": "Matters of State Strategies",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.mattersofstatestrategies.com/about",
+        "source_publisher": "Matters of State Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "12d2d63965f74d94136808597fe170c366f60fe0858a47912abafa15e6d1597d",
+      "claim": {
+        "directory_key": "directory:web:mediaplacepartners.com",
+        "firm_name": "Media Place Partners",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://mediaplacepartners.com/",
+        "source_publisher": "Media Place Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes reporting through its analytics platform.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "136b995dd6ac8cd56b312c9992e1aa1070141155e775535007211cacdd58cccd",
+      "claim": {
+        "directory_key": "directory:web:newmedianw.com",
+        "firm_name": "New Media Northwest",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://newmedianw.com/",
+        "source_publisher": "New Media Northwest",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists mail and print services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "13b62225762dc118cd64dce6653608c7cc1094b9f66c0841573a31491456059e",
+      "claim": {
+        "directory_key": "directory:web:dumondgroup.com",
+        "firm_name": "Dumond Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.dumondgroup.com/home",
+        "source_publisher": "Dumond Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "19712ab78c06bf63dd05f0ad7adf0b75fed670b29a2e0f7d286b0f0a12a903e0",
+      "claim": {
+        "directory_key": "directory:web:landmarkcommunications.net",
+        "firm_name": "Landmark Communications, Inc.",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://landmarkcommunications.net/what-we-do/",
+        "source_publisher": "Landmark Communications, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital advertising.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1a0285a15a644274e1d15802db86c571736f03e53c4f94f9043307ca1a4a8be0",
+      "claim": {
+        "directory_key": "directory:web:growthpolitical.com",
+        "firm_name": "Growth Political Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.growthpolitical.com/services",
+        "source_publisher": "Growth Political Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1a3da121013b986259502fae8544303ff72f6f09efcbf6b3f3e9809045bc0b5f",
+      "claim": {
+        "directory_key": "directory:web:intraluxconsulting.com",
+        "firm_name": "Intralux Consulting",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://intraluxconsulting.com/services/",
+        "source_publisher": "Intralux Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1b4347c629cc103d6f6c5285ad43e2ba18e2abf6b1bb3be258ce9bfe11444d8d",
+      "claim": {
+        "directory_key": "directory:web:mediaplacepartners.com",
+        "firm_name": "Media Place Partners",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://mediaplacepartners.com/",
+        "source_publisher": "Media Place Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes digital media buying.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1de7a29fc188a2015c57c29bbd7495b5eac7e7c88824aa7a11404a1dca2a4a88",
+      "claim": {
+        "directory_key": "directory:web:landmarkcommunications.net",
+        "firm_name": "Landmark Communications, Inc.",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://landmarkcommunications.net/what-we-do/",
+        "source_publisher": "Landmark Communications, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1df9597f582b83a54ad8d3a5eadb066c7caa91e66ad346d2dd013c1ec941c1df",
+      "claim": {
+        "directory_key": "directory:web:engage-strategies.com",
+        "firm_name": "Engage Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.engage-strategies.com/",
+        "source_publisher": "Engage Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes direct mail work.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "211bba13bd80d03dc0c751de381089111515f5b1faac786ef6a74fd0137065a7",
+      "claim": {
+        "directory_key": "directory:web:mattersofstatestrategies.com",
+        "firm_name": "Matters of State Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.mattersofstatestrategies.com/about",
+        "source_publisher": "Matters of State Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes public relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "215021141c7c44a4b0edcb1d5b1fc21ef7ffe15f1b5a13f601abacbd25a87b3d",
+      "claim": {
+        "directory_key": "directory:web:newmedianw.com",
+        "firm_name": "New Media Northwest",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://newmedianw.com/",
+        "source_publisher": "New Media Northwest",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists web services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "219cf6780e023e66c516fe423cbce213978c618d1521c8b530e9205a64a44db2",
+      "claim": {
+        "directory_key": "directory:web:gorightstrategies.com",
+        "firm_name": "Go Right Strategies",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://gorightstrategies.com/campaign-consulting/",
+        "source_publisher": "Go Right Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes schedule and budget management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "223ca678f6600f3d19a2b3108cd1863f60b735f673b39b32130700bf7bff27df",
+      "claim": {
+        "directory_key": "directory:web:585mediapartners.com",
+        "firm_name": "585 Media Partners",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://585mediapartners.com/our-services/",
+        "source_publisher": "585 Media Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The services page describes media scripting, production and post-production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "29424d0b57fb44303b01ed715edc138f5f04b40f0b5392ac3c64a95ba6d84e2d",
+      "claim": {
+        "directory_key": "directory:web:gilmorestrategy.com",
+        "firm_name": "Gilmore Davis Barker Group",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.gilmorestrategy.com/services",
+        "source_publisher": "Gilmore Davis Barker Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists opinion research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "2b4f9089ba473d3db668446f8c8a51d16e63a9779811d227a1af45bed2613598",
+      "claim": {
+        "directory_key": "directory:web:dumondgroup.com",
+        "firm_name": "Dumond Group",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.dumondgroup.com/home",
+        "source_publisher": "Dumond Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists lobbying.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "2c01710bfaf7487e46ca7f61ac3633c1fcf57f44e487d44a6705dc0c50a4e551",
+      "claim": {
+        "directory_key": "directory:web:birchoo.com",
+        "firm_name": "Birchoo LLC",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://www.birchoo.com/services-1",
+        "source_publisher": "Birchoo LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The services page describes campaign finance reporting and consolidation.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "2cc47f1f61b89911dff9f592b6d21d3d6e9e942c6e6248e132d521f201ecddb9",
+      "claim": {
+        "directory_key": "directory:web:democracypartners.com",
+        "firm_name": "Democracy Partners",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.democracypartners.com/",
+        "source_publisher": "Democracy Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "301219a9fc0e60f00bacfe2dab3d77093a0e23b895327b9cbe3804a54a1b4bc3",
+      "claim": {
+        "directory_key": "directory:web:knicommunications.com",
+        "firm_name": "KNI Communications",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://knicommunications.com/services.html",
+        "source_publisher": "KNI Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists media relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "319e0beb3843ddc59ac1b28477dde3c123c989fa0910084a8945797afc4af819",
+      "claim": {
+        "directory_key": "directory:web:knicommunications.com",
+        "firm_name": "KNI Communications",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://knicommunications.com/services.html",
+        "source_publisher": "KNI Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "326ddd6d32fa653090ac9b79e41a76c2114c8d9fa6e5fb45a0d3258320077860",
+      "claim": {
+        "directory_key": "directory:web:millerconsultingservicesllc.com",
+        "firm_name": "Miller Consulting Services, LLC",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.millerconsultingservicesllc.com/",
+        "source_publisher": "Miller Consulting Services, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes static advertisement design and scriptwriting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "344001a70c273cd0cd81eabd279396d19714c2c9764cbe591229860ce2896df9",
+      "claim": {
+        "directory_key": "directory:web:executivetargeting.com",
+        "firm_name": "Executive Targeting and Consulting LLC",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://executivetargeting.com/executivetargetingandconsulting",
+        "source_publisher": "Executive Targeting and Consulting LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "3596b7a9bb60cb95ce0385b6eb8ec05151168976e5e0764325fd19b055912556",
+      "claim": {
+        "directory_key": "directory:web:millerconsultingservicesllc.com",
+        "firm_name": "Miller Consulting Services, LLC",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.millerconsultingservicesllc.com/",
+        "source_publisher": "Miller Consulting Services, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "37f43dc9b8bd6ae0d0db28c82d17d3f2f4b8851d89380201657cc242f4249136",
+      "claim": {
+        "directory_key": "directory:web:dumondgroup.com",
+        "firm_name": "Dumond Group",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.dumondgroup.com/home",
+        "source_publisher": "Dumond Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes day-to-day campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "393b9d39370cad23af39812e49200e00ba47677672caec34e1b0205d13656710",
+      "claim": {
+        "directory_key": "directory:web:585mediapartners.com",
+        "firm_name": "585 Media Partners",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://585mediapartners.com/our-services/",
+        "source_publisher": "585 Media Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public opinion research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "42ecf2971e4ce448309c0f649bdb46f699cf475d0a4a2a76ef552b8f8e6728d9",
+      "claim": {
+        "directory_key": "directory:web:hayesdent.com",
+        "firm_name": "Hayes Dent Public Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.hayesdent.com/creative-services",
+        "source_publisher": "Hayes Dent Public Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes graphic design, layout and collateral design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "48275087262a01ce34613a530732823f7233095be8d97abe8c4e080aa5d8a06e",
+      "claim": {
+        "directory_key": "directory:web:capitol-strategies.com",
+        "firm_name": "Capitol Strategies, LLC",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.capitol-strategies.com/about/",
+        "source_publisher": "Capitol Strategies, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes government affairs representation.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "49546a463ec135700d8e71931043bb4b3bc4736618e564b18964c5983aee6d7f",
+      "claim": {
+        "directory_key": "directory:web:camppolitical.com",
+        "firm_name": "CAMP",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://camppolitical.com/services/",
+        "source_publisher": "CAMP",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail among its services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4a90b28f9706a5b4547d49f397797513d213fa3bc3e964a2a3760750ce346dbc",
+      "claim": {
+        "directory_key": "directory:web:ignite-strategies.com",
+        "firm_name": "Ignite Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://ignite-strategies.com/",
+        "source_publisher": "Ignite Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes content for television, radio and digital media.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4bcfa4b21f9c5adaa241eb6d779bd611f611b571e968bd55db54b5ba1a790b87",
+      "claim": {
+        "directory_key": "directory:web:jfhstrategies.com",
+        "firm_name": "JFH Strategies",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.jfhstrategies.com/",
+        "source_publisher": "JFH Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes full-service campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4c745a10f20742e1ba3f84f3d3c76ba15f273cc2b3d2791a919b8525b7961dc6",
+      "claim": {
+        "directory_key": "directory:web:midwestcommunicationsgroup.com",
+        "firm_name": "Midwest Communications Group",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://midwestcommunicationsgroup.com/",
+        "source_publisher": "Midwest Communications Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists polling and surveys.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4e002eed46913c46cd8e9e4ea529174345fe6b2c3d9e7cb0b4a30b74f7d9da35",
+      "claim": {
+        "directory_key": "directory:web:hamiltoncn.com",
+        "firm_name": "Hamilton Campaign Network",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.hamiltoncn.com/expertise",
+        "source_publisher": "Hamilton Campaign Network",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes campaign management, staffing and budget oversight.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4e527c15e3e56351ad66e0f449e03fb9d69038415d9255547e7c012774557b22",
+      "claim": {
+        "directory_key": "directory:web:growthpolitical.com",
+        "firm_name": "Growth Political Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.growthpolitical.com/services",
+        "source_publisher": "Growth Political Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "50fe289dea1170be645cf3bdf193980a1456298cfad9651b00f3803b3e16898f",
+      "claim": {
+        "directory_key": "directory:web:kcstrategies.com",
+        "firm_name": "KC Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://kcstrategies.com/",
+        "source_publisher": "KC Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital advertising.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "539e83a1f0dfe010cccb7f19836d4ade09b1412a3b12db85f91a2d735de249b6",
+      "claim": {
+        "directory_key": "directory:web:gtbpartners.com",
+        "firm_name": "GTB Partners",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.gtbpartners.com/about/",
+        "source_publisher": "GTB Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes lobbying and government affairs services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "545b8db5de309f164f131cfd81f42e3fb1e9628a3a555d34dc4611f93c2d2955",
+      "claim": {
+        "directory_key": "directory:web:blueravencampaigns.com",
+        "firm_name": "Blue Raven Campaigns",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://www.blueravencampaigns.com/",
+        "source_publisher": "Blue Raven Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists campaign compliance services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "58126a1fb2153e622d61363bea883c97ca4dbb403e021ed25d8b608eed5101a4",
+      "claim": {
+        "directory_key": "directory:web:engage-strategies.com",
+        "firm_name": "Engage Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.engage-strategies.com/",
+        "source_publisher": "Engage Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "58305531a52a0218cb0aabe47c59e0a40cc873711412b04b4c28ddce736f0181",
+      "claim": {
+        "directory_key": "directory:web:mcleodconsult.com",
+        "firm_name": "McLeod Consulting",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.mcleodconsult.com/services",
+        "source_publisher": "McLeod Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes website content and social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5a89a21134775ff23a4d22f21950a787f658fb2aaae15e3b93ba409e4f7c0d30",
+      "claim": {
+        "directory_key": "directory:web:guidepostsp.com",
+        "firm_name": "Guidepost Strategic Partners",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://www.guidepostsp.com/services",
+        "source_publisher": "Guidepost Strategic Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists data analytics.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5c6cd9e40bf3cdfade35c5d89a3dfc942ee80865a729e1c799d53495b16ba3fd",
+      "claim": {
+        "directory_key": "directory:web:knicommunications.com",
+        "firm_name": "KNI Communications",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://knicommunications.com/services.html",
+        "source_publisher": "KNI Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5cced58d6122fde9b92a085af8c28020885c91a6598c5c285edac269c3feb3c2",
+      "claim": {
+        "directory_key": "directory:web:midwestcommunicationsgroup.com",
+        "firm_name": "Midwest Communications Group",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://midwestcommunicationsgroup.com/",
+        "source_publisher": "Midwest Communications Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes direct mail services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5d7b5e6f165efa0736b5b8dc72d91ee9034b11fb9c96ab0f2d5f71d574939082",
+      "claim": {
+        "directory_key": "directory:web:knicommunications.com",
+        "firm_name": "KNI Communications",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://knicommunications.com/services.html",
+        "source_publisher": "KNI Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists print design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5d89b3c3e034477cdc539710f29a013de1a8bca6912a12782d43601fbc397682",
+      "claim": {
+        "directory_key": "directory:web:muelrathpublicaffairs.com",
+        "firm_name": "Muelrath Public Affairs",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.muelrathpublicaffairs.com/digital-strategies/",
+        "source_publisher": "Muelrath Public Affairs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes website development and social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5ee56d188a8eaf9c5348100472e66ed8860f70243704180fabf335861db12dd1",
+      "claim": {
+        "directory_key": "directory:web:growthpolitical.com",
+        "firm_name": "Growth Political Strategies",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.growthpolitical.com/services",
+        "source_publisher": "Growth Political Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists management services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "62064de89d4f6b9ad93438b038c76277cd2570a3e7070fd85cfd9715afdfaec1",
+      "claim": {
+        "directory_key": "directory:web:michaelcookconsulting.com",
+        "firm_name": "Cook Consulting",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://michaelcookconsulting.com/about-us",
+        "source_publisher": "Cook Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists media relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "627e7fe39e8daca684e7158018017c34d968ca6616db7ca2ffb5ac70493c0265",
+      "claim": {
+        "directory_key": "directory:web:executivetargeting.com",
+        "firm_name": "Executive Targeting and Consulting LLC",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://executivetargeting.com/executivetargetingandconsulting",
+        "source_publisher": "Executive Targeting and Consulting LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists legislative advocacy and government guidance.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "65858ee03bba909f0e5d53011198f125e5ed32edd825c5afa3756aef9bcee78b",
+      "claim": {
+        "directory_key": "directory:web:michaelcookconsulting.com",
+        "firm_name": "Cook Consulting",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://michaelcookconsulting.com/about-us",
+        "source_publisher": "Cook Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6678e35fbbf041aeb15abc05a130e3a1d58be3990ba9a48d6c2e416285f0f6e5",
+      "claim": {
+        "directory_key": "directory:web:midwestcommunicationsgroup.com",
+        "firm_name": "Midwest Communications Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://midwestcommunicationsgroup.com/",
+        "source_publisher": "Midwest Communications Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists communications consulting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "69345274f5e5af77797ad2a4331e919bb43cbe2dba596f5f9b021f3312d03c9c",
+      "claim": {
+        "directory_key": "directory:web:blueravencampaigns.com",
+        "firm_name": "Blue Raven Campaigns",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.blueravencampaigns.com/",
+        "source_publisher": "Blue Raven Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6c4de02eeef081a27d9a21ad02dbff671fde875a130d19c3890912d4c1a166e4",
+      "claim": {
+        "directory_key": "directory:web:doubleeaglestrategies.org",
+        "firm_name": "Double Eagle Strategies",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://doubleeaglestrategies.org/",
+        "source_publisher": "Double Eagle Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public policy analysis.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6cb22a5c1bf04cd801bce169989f0f895962c1e3e7c291818f8e79ab28ad9786",
+      "claim": {
+        "directory_key": "directory:web:danshomon.com",
+        "firm_name": "Dan Shomon Inc.",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.danshomon.com/public-relations-social-media",
+        "source_publisher": "Dan Shomon Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes social media management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6df2829c4e1997d0f3bd1f2ea0fa7d7ad9c14b3952fed8406e72d713e96c1fe7",
+      "claim": {
+        "directory_key": "directory:web:datafordonkeys.com",
+        "firm_name": "Data for Donkeys",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.datafordonkeys.com/services",
+        "source_publisher": "Data for Donkeys",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes digital media buying across multiple digital formats.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "722d0868d7076a9da143c2953a6af0e8432b60f6f98881b1af2c93be2d6fe1a9",
+      "claim": {
+        "directory_key": "directory:web:newmedianw.com",
+        "firm_name": "New Media Northwest",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://newmedianw.com/",
+        "source_publisher": "New Media Northwest",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes survey work.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "73d0e59f135c93a3dba94711281f679b071f7ce2fa942010b272e07eae801b75",
+      "claim": {
+        "directory_key": "directory:web:griffinstrategies.net",
+        "firm_name": "Griffin Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.griffinstrategies.net/",
+        "source_publisher": "Griffin Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists web media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "746be295c8feca88493a49694c9c5ebdd0eb0c9675d1697e29e4885295a65b1c",
+      "claim": {
+        "directory_key": "directory:web:doubleeaglestrategies.org",
+        "firm_name": "Double Eagle Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://doubleeaglestrategies.org/",
+        "source_publisher": "Double Eagle Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "763890defb40fbd066f0e4b70ea1d575d736798b164096054ff501bb9152fa3d",
+      "claim": {
+        "directory_key": "directory:web:hamiltoncn.com",
+        "firm_name": "Hamilton Campaign Network",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.hamiltoncn.com/expertise",
+        "source_publisher": "Hamilton Campaign Network",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes communications across media formats.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7648ea6bd0019d567357c86b69015f99ccb42df409816b6cf51cb3edcd5d4804",
+      "claim": {
+        "directory_key": "directory:web:eleanorjoseph.com",
+        "firm_name": "Eleanor Joseph & Associates, LLC",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://www.eleanorjoseph.com/about-us",
+        "source_publisher": "Eleanor Joseph & Associates, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes contribution reporting and lobbying compliance services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7b69cbba072be0617f1f1120f29dca5acaabdfaa3e3bd492d3e2e65fb6fec248",
+      "claim": {
+        "directory_key": "directory:web:dumondgroup.com",
+        "firm_name": "Dumond Group",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.dumondgroup.com/home",
+        "source_publisher": "Dumond Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail among its service areas.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7bb29faa9212737d5024091c87f5c00548027af6423229479712185e22cbbe44",
+      "claim": {
+        "directory_key": "directory:web:585mediapartners.com",
+        "firm_name": "585 Media Partners",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://585mediapartners.com/our-services/",
+        "source_publisher": "585 Media Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The services page lists data analytics and reporting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7d8f56c37ca7f776e8b7cbf923662eb9d05d7a2800837d6d8060104fad95ebaf",
+      "claim": {
+        "directory_key": "directory:web:ignite-strategies.com",
+        "firm_name": "Ignite Strategies",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://ignite-strategies.com/",
+        "source_publisher": "Ignite Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists campaign management and event planning.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7e31bc4bb1bac1be1109f84c40cdecf47d48692deb5ddf0a0500a9d07dcfb505",
+      "claim": {
+        "directory_key": "directory:web:graffps.com",
+        "firm_name": "Graff Public Solutions, LLC",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.graffps.com/",
+        "source_publisher": "Graff Public Solutions, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists government relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7f072a7163c6e4469a2fc04c05e197ea240d6bb91bf1ecaad76ab30888ffe583",
+      "claim": {
+        "directory_key": "directory:web:gilmorestrategy.com",
+        "firm_name": "Gilmore Davis Barker Group",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.gilmorestrategy.com/services",
+        "source_publisher": "Gilmore Davis Barker Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists government relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "808382fad5f7e4f8b6103aeee3be9fa57b9d4677e62ed5097bfd9ef19c6955b3",
+      "claim": {
+        "directory_key": "directory:web:newmedianw.com",
+        "firm_name": "New Media Northwest",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://newmedianw.com/",
+        "source_publisher": "New Media Northwest",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "86daff41bd752238de5f88aad0fe48c3f81b43bf798c17eec87f296917af17d5",
+      "claim": {
+        "directory_key": "directory:web:eliostrategies.com",
+        "firm_name": "Elio Strategies",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://eliostrategies.com/",
+        "source_publisher": "Elio Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists project and event management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "914e8995fcc973c165367c22480690a0abd88c06ddf07e5bd978a7b16854844d",
+      "claim": {
+        "directory_key": "directory:web:apcusa.com",
+        "firm_name": "Arno Petition Consultants",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.apcusa.com/",
+        "source_publisher": "Arno Petition Consultants",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes initiative and referendum management services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "91891bddb675c98b555f86b04d5f3c1c6bc29f5c123c7aa6f98c3a1bea3cc3bd",
+      "claim": {
+        "directory_key": "directory:web:guidepostsp.com",
+        "firm_name": "Guidepost Strategic Partners",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.guidepostsp.com/services",
+        "source_publisher": "Guidepost Strategic Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists polling and survey research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9286a15ba2b96c43fd47acaee9561449c45359f98dd69e81b2424bea4250079e",
+      "claim": {
+        "directory_key": "directory:web:democracypartners.com",
+        "firm_name": "Democracy Partners",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.democracypartners.com/",
+        "source_publisher": "Democracy Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists website development and digital advertising.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "94633b214dcb32eb9c7fe6f0c9fcad8f99ccd55d138b2acdb4178dc2fc487578",
+      "claim": {
+        "directory_key": "directory:web:intraluxconsulting.com",
+        "firm_name": "Intralux Consulting",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://intraluxconsulting.com/services/",
+        "source_publisher": "Intralux Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists government affairs.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "951c53556cbf8e723fec2b183afc0c392face427a35819ac8460be3bb27f673d",
+      "claim": {
+        "directory_key": "directory:web:grconsultingil.com",
+        "firm_name": "GR Consulting",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.grconsultingil.com/public-affairs",
+        "source_publisher": "GR Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists media relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "956472e8a1063dff142e1b9731417329539f4b37a986670cc1e6abc6dfc10d2a",
+      "claim": {
+        "directory_key": "directory:web:knicommunications.com",
+        "firm_name": "KNI Communications",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://knicommunications.com/services.html",
+        "source_publisher": "KNI Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists government affairs.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "98ee18b39c651a95e0715f68d976372595eae3305f6e90ca08551861aaa705b1",
+      "claim": {
+        "directory_key": "directory:web:grconsultingil.com",
+        "firm_name": "GR Consulting",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.grconsultingil.com/public-affairs",
+        "source_publisher": "GR Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes a public affairs practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9942b279cecc72d5227d620e7ae8a3e76092b1160d34b6320f3b4485c8fadd10",
+      "claim": {
+        "directory_key": "directory:web:democracypartners.com",
+        "firm_name": "Democracy Partners",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.democracypartners.com/",
+        "source_publisher": "Democracy Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9c9dc8b28edbfe64a685acfd8555e361b7676febccb4efe11606c4f1e8b4e42e",
+      "claim": {
+        "directory_key": "directory:web:landmarkcommunications.net",
+        "firm_name": "Landmark Communications, Inc.",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://landmarkcommunications.net/what-we-do/",
+        "source_publisher": "Landmark Communications, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes public opinion surveys.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9d7b8c7773fc02bbb79c2a308de756f9e85cec8efa80b6b7d7f440b146dad55f",
+      "claim": {
+        "directory_key": "directory:web:mcleodconsult.com",
+        "firm_name": "McLeod Consulting",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.mcleodconsult.com/services",
+        "source_publisher": "McLeod Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes communication materials and interview preparation.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a046936eac16ad575c0dc0a7471ae7c2a68e31574a1c4ce176b028ebf3cd7fb5",
+      "claim": {
+        "directory_key": "directory:web:ignite-strategies.com",
+        "firm_name": "Ignite Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://ignite-strategies.com/",
+        "source_publisher": "Ignite Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a107bd55a66f6c8176b6a1919e1f9043298698dd94637e479b49293cce20152a",
+      "claim": {
+        "directory_key": "directory:web:intraluxconsulting.com",
+        "firm_name": "Intralux Consulting",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://intraluxconsulting.com/services/",
+        "source_publisher": "Intralux Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes television and digital advertisement production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a40baf67c36214fae1c3718323e2dececa15503ca81422fcedd9a65f0c5b3075",
+      "claim": {
+        "directory_key": "directory:web:ignite-strategies.com",
+        "firm_name": "Ignite Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://ignite-strategies.com/",
+        "source_publisher": "Ignite Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes communications and media relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a40d9a723644bb9f3f0a7c25bd69413eac75f17c690a87db21385159cc99c7c4",
+      "claim": {
+        "directory_key": "directory:web:gencostrategies.com",
+        "firm_name": "Genco Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://gencostrategies.com/",
+        "source_publisher": "Genco Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes branding materials.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a4fd5859fe26ac79507b048409aba5ae86f68832c94904fcae8cd0253e7525a1",
+      "claim": {
+        "directory_key": "directory:web:jckstrategies.com",
+        "firm_name": "JCK Strategies LLC",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.jckstrategies.com/",
+        "source_publisher": "JCK Strategies LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes press management and crisis communications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a5937665c3260cc9238cc51c254bc4af51dce64360257fa8b87d06f5662102a4",
+      "claim": {
+        "directory_key": "directory:web:gencostrategies.com",
+        "firm_name": "Genco Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://gencostrategies.com/",
+        "source_publisher": "Genco Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes communications consulting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a5b2c170ccb6d4d91433427e864375eba0465ebe13a4740237714bad8a10c490",
+      "claim": {
+        "directory_key": "directory:web:nxstrategy.com",
+        "firm_name": "Nexus Strategy Group",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.nxstrategy.com/area-of-practice",
+        "source_publisher": "Nexus Strategy Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes event planning and implementation.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a83b51232d9709fc5341673e221fc47e6652899ec19371da44d0e5887db75a83",
+      "claim": {
+        "directory_key": "directory:web:mcleodconsult.com",
+        "firm_name": "McLeod Consulting",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.mcleodconsult.com/services",
+        "source_publisher": "McLeod Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes video production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a8ebaa14606e6e843327c8a6b6fd1b26130e5147df485cc0cc76ca4602a9a11b",
+      "claim": {
+        "directory_key": "directory:web:4wardcanvassing.com",
+        "firm_name": "4Ward Canvassing",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://4wardcanvassing.com/",
+        "source_publisher": "4Ward Canvassing",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists initiative management and operational support.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a9af11d18268e42f520d29c41dd3ec49f150dc1e132931ddffe507ee3db406dd",
+      "claim": {
+        "directory_key": "directory:web:michaelcookconsulting.com",
+        "firm_name": "Cook Consulting",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://michaelcookconsulting.com/about-us",
+        "source_publisher": "Cook Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists polling.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "aa2c2aea21f37980635b0042e3676b1c06952572d6adcee7152dc633614bde82",
+      "claim": {
+        "directory_key": "directory:web:grconsultingil.com",
+        "firm_name": "GR Consulting",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.grconsultingil.com/public-affairs",
+        "source_publisher": "GR Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes event planning.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "aa4effba5cbb3383c4daf58d28afa3582965cc393b9267905d92c128cea13f5a",
+      "claim": {
+        "directory_key": "directory:web:kcstrategies.com",
+        "firm_name": "KC Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://kcstrategies.com/",
+        "source_publisher": "KC Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "aa998b2ae11adcc590fbb9d17d7dd88ad80d229eb964ec4d8f71b5ff6a55549f",
+      "claim": {
+        "directory_key": "directory:web:grconsultingil.com",
+        "firm_name": "GR Consulting",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.grconsultingil.com/public-affairs",
+        "source_publisher": "GR Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b45bfa70ed15539d658764fdbf3f31c44c5ab7ef8364acf707bdcd7b5277ab03",
+      "claim": {
+        "directory_key": "directory:web:engage-strategies.com",
+        "firm_name": "Engage Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.engage-strategies.com/",
+        "source_publisher": "Engage Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b54ca82ebdcbc80d68fb6bb4ab2c7cdc33da05470d76cf3c2d8f93a172099198",
+      "claim": {
+        "directory_key": "directory:web:chrisjonesconsulting.net",
+        "firm_name": "Christopher Jones Consulting",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://chrisjonesconsulting.net/client-services/",
+        "source_publisher": "Christopher Jones Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b57841466f0fb1e01b52fdedea07db8b6cc7a641c48e5011b58a44f9832c1064",
+      "claim": {
+        "directory_key": "directory:web:kghnm.com",
+        "firm_name": "KGH Strategies, LLC",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://kghnm.com/project-management/",
+        "source_publisher": "KGH Strategies, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes lobbyist reporting and campaign compliance.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b57ba1949762f0328f0a07aaabb395b5f416c67f47b50eb83f74c1a4557acd17",
+      "claim": {
+        "directory_key": "directory:web:gencostrategies.com",
+        "firm_name": "Genco Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://gencostrategies.com/",
+        "source_publisher": "Genco Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists web design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b596591a58e97a6d5bc88afc399bc87144a902e9b4bf19ce431d348a711b7516",
+      "claim": {
+        "directory_key": "directory:web:jleestrategies.com",
+        "firm_name": "JLee Strategies LLC",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://jleestrategies.com/about",
+        "source_publisher": "JLee Strategies LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b59f2e84144bfe662fe4c95fd9c4c98dc6f37952c53f0b55bc683b06597d4f88",
+      "claim": {
+        "directory_key": "directory:web:millerconsultingservicesllc.com",
+        "firm_name": "Miller Consulting Services, LLC",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.millerconsultingservicesllc.com/",
+        "source_publisher": "Miller Consulting Services, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists focus groups and in-depth interviews.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b5ffe0d42309734ffe17aa776ed9e18f8001194d890eabc80cabfc5e272d1d7d",
+      "claim": {
+        "directory_key": "directory:web:blueravencampaigns.com",
+        "firm_name": "Blue Raven Campaigns",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.blueravencampaigns.com/",
+        "source_publisher": "Blue Raven Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes social media and search engine services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b6ccd6579ba417426da1787279c01c7366b19e605f5f01bc6971c4d1237460ea",
+      "claim": {
+        "directory_key": "directory:web:michaelcookconsulting.com",
+        "firm_name": "Cook Consulting",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://michaelcookconsulting.com/about-us",
+        "source_publisher": "Cook Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes digital advertising and website construction.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b792d5f9ed40c7c9ccb863768e359e2c2e8976d6fc8880daab5a0ba2dcac4724",
+      "claim": {
+        "directory_key": "directory:web:doubleeaglestrategies.org",
+        "firm_name": "Double Eagle Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://doubleeaglestrategies.org/",
+        "source_publisher": "Double Eagle Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes custom design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "bad0e7954431b96bf8a4c5c202136ca613f300dd827a042b8cab37c53e8b3ef4",
+      "claim": {
+        "directory_key": "directory:web:newmedianw.com",
+        "firm_name": "New Media Northwest",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://newmedianw.com/",
+        "source_publisher": "New Media Northwest",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists data analytics.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "bafc182068627e57c810fe0e24fde5d95e61a5a720c943a795fcb928b813f2e0",
+      "claim": {
+        "directory_key": "directory:web:knicommunications.com",
+        "firm_name": "KNI Communications",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://knicommunications.com/services.html",
+        "source_publisher": "KNI Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists websites and social media.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "bb0d90799e4ff65b82ddecf34046b4d4dbdca9dc73fcfa3810c6ea4f685a401c",
+      "claim": {
+        "directory_key": "directory:web:doubleeaglestrategies.org",
+        "firm_name": "Double Eagle Strategies",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://doubleeaglestrategies.org/",
+        "source_publisher": "Double Eagle Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists polling.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "bdd427a1891b128ef39b0ba9fa2d04b1c4250a5fc306bbb7aae9db13fa248d77",
+      "claim": {
+        "directory_key": "directory:web:ignite-strategies.com",
+        "firm_name": "Ignite Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://ignite-strategies.com/",
+        "source_publisher": "Ignite Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital and social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "bfbd4150a5ffe89d02914f2cbe95aad4a0a1c064edff459b267ce034b35a0d90",
+      "claim": {
+        "directory_key": "directory:web:millerconsultingservicesllc.com",
+        "firm_name": "Miller Consulting Services, LLC",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.millerconsultingservicesllc.com/",
+        "source_publisher": "Miller Consulting Services, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists polling.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c1b62648e399326e5ec05715fbf1599b238fc5e1c87ca21cd829c0112a85e63e",
+      "claim": {
+        "directory_key": "directory:web:kmm-strategies.com",
+        "firm_name": "KMM Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://kmm-strategies.com/services/",
+        "source_publisher": "KMM Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes video production and mail design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c5c29ce0e18608624bda291fc89fc1503fcfc5f1ba1072dd38fe5c675386f4f7",
+      "claim": {
+        "directory_key": "directory:web:doubleeaglestrategies.org",
+        "firm_name": "Double Eagle Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://doubleeaglestrategies.org/",
+        "source_publisher": "Double Eagle Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes crisis communications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c7eaecfe2d5d9201f38e61767202ccff969834cef471f4deb768ab4f7fb5a538",
+      "claim": {
+        "directory_key": "directory:web:nxstrategy.com",
+        "firm_name": "Nexus Strategy Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.nxstrategy.com/area-of-practice",
+        "source_publisher": "Nexus Strategy Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists crisis management and media relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c9315ced7305786b99d588acb2e00e12d342f1be55cb816142dbb4f44cb058cf",
+      "claim": {
+        "directory_key": "directory:web:littlegiantconsulting.com",
+        "firm_name": "Little Giant Consulting",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.littlegiantconsulting.com/services",
+        "source_publisher": "Little Giant Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes graphic design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c93d3bb4bdcf323af8502020874e6d135f8bd1e4ab2763301fadd54ed1a3cd81",
+      "claim": {
+        "directory_key": "directory:web:enwrightrimes.com",
+        "firm_name": "Enwright Rimes",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://enwrightrimes.com/",
+        "source_publisher": "Enwright Rimes",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists web and social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "cce3fc6891223010d07a0ca02907c59f276113641fec743584cf23e19b10aaac",
+      "claim": {
+        "directory_key": "directory:web:enwrightrimes.com",
+        "firm_name": "Enwright Rimes",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://enwrightrimes.com/",
+        "source_publisher": "Enwright Rimes",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes government affairs services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d0eb07f6cd3786942ea365638bda10249c56c644c18b2651e84598211390a5c0",
+      "claim": {
+        "directory_key": "directory:web:gilmorestrategy.com",
+        "firm_name": "Gilmore Davis Barker Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.gilmorestrategy.com/services",
+        "source_publisher": "Gilmore Davis Barker Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes strategic communications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d35562e3a57289f470411d2dde59d1d84d0f187d25af20cd700649650d2e5c82",
+      "claim": {
+        "directory_key": "directory:web:blueravencampaigns.com",
+        "firm_name": "Blue Raven Campaigns",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.blueravencampaigns.com/",
+        "source_publisher": "Blue Raven Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d5395e98d9286a73f05927245d40fe6787ca73726cdbfa43c41265f5ec1f3a62",
+      "claim": {
+        "directory_key": "directory:web:chrisjonesconsulting.net",
+        "firm_name": "Christopher Jones Consulting",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://chrisjonesconsulting.net/client-services/",
+        "source_publisher": "Christopher Jones Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital advertising and social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d580877eb711565afd9dd3d5821c7a0af1c56759a959455944c7d1856603e26d",
+      "claim": {
+        "directory_key": "directory:web:michaelcookconsulting.com",
+        "firm_name": "Cook Consulting",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://michaelcookconsulting.com/about-us",
+        "source_publisher": "Cook Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists television and radio advertisement production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "dbb9c70273f68f571de97ebaf36f9b7563d337becf58da5af41bb6a84c147ff1",
+      "claim": {
+        "directory_key": "directory:web:gorightstrategies.com",
+        "firm_name": "Go Right Strategies",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://gorightstrategies.com/campaign-consulting/",
+        "source_publisher": "Go Right Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists polling services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e7edee908f4918ee4eb69b8395a1e2ebf8e3a2af37c37ffc4f890306dbaebc94",
+      "claim": {
+        "directory_key": "directory:web:jleestrategies.com",
+        "firm_name": "JLee Strategies LLC",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://jleestrategies.com/about",
+        "source_publisher": "JLee Strategies LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public affairs.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "eb95a1a599ea85ea7046a2f763302c3e70d9ce4baf59ffc194095874e94ad1fe",
+      "claim": {
+        "directory_key": "directory:web:littlegiantconsulting.com",
+        "firm_name": "Little Giant Consulting",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.littlegiantconsulting.com/services",
+        "source_publisher": "Little Giant Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes website services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ebb39971f7a537c4ce781be517ca501c1d68872cc4e461737b299d37f28ed809",
+      "claim": {
+        "directory_key": "directory:web:griffinstrategies.net",
+        "firm_name": "Griffin Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.griffinstrategies.net/",
+        "source_publisher": "Griffin Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ecee898f97c239248c6acd8737591220268f8a1f413b3d88dda372cac8dee869",
+      "claim": {
+        "directory_key": "directory:web:585mediapartners.com",
+        "firm_name": "585 Media Partners",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://585mediapartners.com/our-services/",
+        "source_publisher": "585 Media Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The services page includes direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "efb21d702cbbff88e9061c25ffcf0f6649c2386333efd3f1544b5e4da8321891",
+      "claim": {
+        "directory_key": "directory:web:axmediateam.com",
+        "firm_name": "AxMedia",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://axmediateam.com/home/what-we-do/",
+        "source_publisher": "AxMedia",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes media reporting and post-placement analysis.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f0363a6bcf90154f7ae3a5c4864beb50ff94e3647a2194c782af33c8d7479536",
+      "claim": {
+        "directory_key": "directory:web:kcstrategies.com",
+        "firm_name": "KC Strategies",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://kcstrategies.com/",
+        "source_publisher": "KC Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists polling.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f11439d6916fbe62c9e3648eb2fdd3888780d4b2ca4679df87d1967a2435f685",
+      "claim": {
+        "directory_key": "directory:web:enwrightrimes.com",
+        "firm_name": "Enwright Rimes",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://enwrightrimes.com/",
+        "source_publisher": "Enwright Rimes",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes branding and design services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f2cfa5d027307ffe5956e11258d1ad69300f11ef125c6a7f165149cb67e436e1",
+      "claim": {
+        "directory_key": "directory:web:midwestcommunicationsgroup.com",
+        "firm_name": "Midwest Communications Group",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://midwestcommunicationsgroup.com/",
+        "source_publisher": "Midwest Communications Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital marketing.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f6269fad9910b70604636f1293782d5049e14f6a644b6ee904b3b278a2d6ab60",
+      "claim": {
+        "directory_key": "directory:web:mattersofstatestrategies.com",
+        "firm_name": "Matters of State Strategies",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.mattersofstatestrategies.com/about",
+        "source_publisher": "Matters of State Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists government affairs.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fa720e4dfb30a424403df9ed1ccb9f0a0e06734118e464ac58c3384546c5c77b",
+      "claim": {
+        "directory_key": "directory:web:nxstrategy.com",
+        "firm_name": "Nexus Strategy Group",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.nxstrategy.com/area-of-practice",
+        "source_publisher": "Nexus Strategy Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public issue management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fa8189193f1c39eaecbd764d68e57c83c22ab7ce74431a95e2c2ab5c8a3b1cc5",
+      "claim": {
+        "directory_key": "directory:web:danshomon.com",
+        "firm_name": "Dan Shomon Inc.",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.danshomon.com/public-relations-social-media",
+        "source_publisher": "Dan Shomon Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes public relations services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fd1f671a8262a357a844fe47a53f4b4f992734ae775dc2451c805944cfa9dca3",
+      "claim": {
+        "directory_key": "directory:web:landmarkcommunications.net",
+        "firm_name": "Landmark Communications, Inc.",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://landmarkcommunications.net/what-we-do/",
+        "source_publisher": "Landmark Communications, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes budgeting and timeline management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fdd9e8d176f3fa59034c004f406ed5ba0f7624d16689ca2598415b04e85d248d",
+      "claim": {
+        "directory_key": "directory:web:democracypartners.com",
+        "firm_name": "Democracy Partners",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.democracypartners.com/",
+        "source_publisher": "Democracy Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fedafcda1cc457f256097aeb5f89df594d27715085c8843bb936723e61c7a24d",
+      "claim": {
+        "directory_key": "directory:web:nxstrategy.com",
+        "firm_name": "Nexus Strategy Group",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.nxstrategy.com/area-of-practice",
+        "source_publisher": "Nexus Strategy Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
     }
   ],
-  "content_sha256": "5693323096ee9daf0bda42e6d49acdb23a72b8e7084e17a4ec42641b86274bc4"
+  "content_sha256": "f29c4af145db3184a394991f9601a5c6c0ade86e4bef520a79ec699c80443dbc"
 }
