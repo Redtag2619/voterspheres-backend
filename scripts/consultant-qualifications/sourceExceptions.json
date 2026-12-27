@@ -1,0 +1,70 @@
+{
+  "schema": "cm52-closed-research-exceptions-v1",
+  "baseline_manifest_sha256": "eef6dbc3754e391c458328b8c073468c23a8d1aaf383f13432c328cc29ba7868",
+  "cm49_reconciliation_sha256": "7c535efbc521eb39df4f9b0721b14c78e7f023d285dc99627245cd1d00189d31",
+  "exceptions": [
+    {
+      "directory_key": "directory:web:breaksomething.net",
+      "firm_name": "Break Something",
+      "source_url": "https://breaksomething.net/",
+      "status": "withheld_source_exception",
+      "next_review_requirement": "Locate a firm-published service description that identifies a concrete digital service or other taxonomy deliverable, not a job post or payment record."
+    },
+    {
+      "directory_key": "directory:web:brightlinecomms.com",
+      "firm_name": "BrightLine Communications",
+      "source_url": "https://www.brightlinecomms.com/",
+      "status": "withheld_source_exception",
+      "next_review_requirement": "Obtain a current firm service page or firm-level statement explicitly describing the offered delivery."
+    },
+    {
+      "directory_key": "directory:web:doylestrategiesllc.com",
+      "firm_name": "Doyle Strategies",
+      "source_url": "https://www.doylestrategiesllc.com/",
+      "status": "withheld_source_exception",
+      "next_review_requirement": "Locate a current firm service page identifying the production, media placement or operational service actually offered."
+    },
+    {
+      "directory_key": "directory:web:jtdstrategies.com",
+      "firm_name": "JTD Strategies",
+      "source_url": "https://www.jtdstrategies.com/",
+      "status": "withheld_source_exception",
+      "next_review_requirement": "Obtain a current JTD service description separating its own service delivery from vendors and the separate advisory brand."
+    },
+    {
+      "directory_key": "directory:web:mhbmedia.com",
+      "firm_name": "MHB Media",
+      "source_url": "https://www.mhbmedia.com/",
+      "status": "withheld_source_exception",
+      "next_review_requirement": "Locate a firm-published service description specifying digital placement, analysis or another supported deliverable."
+    },
+    {
+      "directory_key": "directory:web:screenstrategiesmedia.com",
+      "firm_name": "Screen Strategies Media",
+      "source_url": "https://www.screenstrategiesmedia.com/",
+      "status": "withheld_source_exception",
+      "next_review_requirement": "Recheck after the website renovation for a current firm-published services page; do not approve from recruitment or third-party directories."
+    },
+    {
+      "directory_key": "directory:web:somethingelse.com",
+      "firm_name": "Something Else Strategies",
+      "source_url": "https://somethingelse.com/what-we-do/",
+      "status": "withheld_source_exception",
+      "next_review_requirement": "Obtain a current firm service description that distinguishes offered production or creative deliverables from the historical portfolio."
+    },
+    {
+      "directory_key": "directory:web:sweeneycampaigns.com",
+      "firm_name": "Sweeney Campaigns",
+      "source_url": "https://sweeneycampaigns.com/",
+      "status": "withheld_source_exception",
+      "next_review_requirement": "Recheck an accessible, finalized official page with explicit service descriptions and without editorial placeholders."
+    },
+    {
+      "directory_key": "directory:web:torres-ky.com",
+      "firm_name": "Torres Consulting, L.L.C.",
+      "source_url": "https://www.torres-ky.com/",
+      "status": "withheld_source_exception",
+      "next_review_requirement": "Obtain an explicit current firm service statement identifying finance administration, operational management or a particular supported category."
+    }
+  ]
+}
