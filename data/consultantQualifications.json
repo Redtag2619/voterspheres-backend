@@ -12172,7 +12172,279 @@
       },
       "reviewed_on": "2026-12-27",
       "reviewer": "mark stephens"
+    },
+    {
+      "id": "0cd08db60a534dfc00ce9bd98d22e7c65db36a68156daa97e29e3058c0b103c3",
+      "claim": {
+        "directory_key": "directory:web:rdpstrategies.com",
+        "firm_name": "RDP Strategies",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.rdpstrategies.com/",
+        "source_publisher": "RDP Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The site's labeled Services section lists qualitative and quantitative research and describes focus-group moderation expertise. Only its stated qualitative research service category is documented.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "25cef823cc1bcde7d93dbe92e3a7b4f7d252c17814a25773b57421a03290b60f",
+      "claim": {
+        "directory_key": "directory:web:jmcstrategygroup.com",
+        "firm_name": "JMC Strategy Group",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://jmcstrategygroup.com/services/",
+        "source_publisher": "JMC Strategy Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes digital and social media services, including planning and development of online content.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "45a34881769b27af87526e35c40c6aa7f2a4ea7344c1990d22a47b5422a1d9bc",
+      "claim": {
+        "directory_key": "directory:web:thebiscaynegroup.com",
+        "firm_name": "The Biscayne Group",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.thebiscaynegroup.com/",
+        "source_publisher": "The Biscayne Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists polling and research among its service offerings.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "66476a192df87e11513c5417ce23b8cdacc5e651132bbb42d6035b390b8a0ee1",
+      "claim": {
+        "directory_key": "directory:web:axiomstrategies.com",
+        "firm_name": "Axiom Strategies",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://axiomstrategies.com/axiom-experience/",
+        "source_publisher": "Axiom Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes its general consultants leading client engagements and lists day-to-day campaign operations under campaign direction. No separate affiliated-brand specialties are attributed.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6b8a3e816d32a9c82d7c04ae2b5e63182ba9db8a0d735692d111c58bbef7d796",
+      "claim": {
+        "directory_key": "directory:web:thebiscaynegroup.com",
+        "firm_name": "The Biscayne Group",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.thebiscaynegroup.com/",
+        "source_publisher": "The Biscayne Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists logo, packaging and graphic design services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "85de5ddf3c48263885611169f9b4ee8fb89e84ba3d03efbcacd3404f0106fb2e",
+      "claim": {
+        "directory_key": "directory:web:rmcstrategy.com",
+        "firm_name": "Revolutionizing Microtargeted Campaigns",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://rmcstrategy.com/websites/",
+        "source_publisher": "Revolutionizing Microtargeted Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "RMC offers website development for campaigns, businesses and organizations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "89c2be7d0c997f77b9c9ac479a2e59fccc32f55b27cd10d01e10fd4ec7567352",
+      "claim": {
+        "directory_key": "directory:web:delcielomedia.com",
+        "firm_name": "Del Cielo Media",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://delcielomedia.com/",
+        "source_publisher": "Del Cielo Media",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes planning and purchasing media across online and television channels, including digital placement.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "8b60bbe36a91e95a1c3221061b3f5794b76f3c9548fb7b6fe1f04d24134ceca8",
+      "claim": {
+        "directory_key": "directory:web:jmcstrategygroup.com",
+        "firm_name": "JMC Strategy Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://jmcstrategygroup.com/services/",
+        "source_publisher": "JMC Strategy Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm offers strategic communications, including messaging, writing, editing and preparation of communications materials.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "8b97ca07172a9807004d7aae13431ac365361912a9b7e5a2fc71a54d015fdd11",
+      "claim": {
+        "directory_key": "directory:web:rmcstrategy.com",
+        "firm_name": "Revolutionizing Microtargeted Campaigns",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://rmcstrategy.com/video-production/",
+        "source_publisher": "Revolutionizing Microtargeted Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "RMC describes filming, editing and producing video advertisements for organizations and businesses.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "8cca3cc0fb75e746362c9c802ebf362fef72113f310250c79b7be3c6bae434c0",
+      "claim": {
+        "directory_key": "directory:web:apollomessagingandmedia.com",
+        "firm_name": "Apollo Messaging & Media",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.apollomessagingandmedia.com/",
+        "source_publisher": "Apollo Messaging & Media",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes creative services and paid media; its current staff profile specifies management of client production from initial concept through final placement.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "8d8796e6581b3f248613671baf9c34ed6ca3e763c3a8c99ae290f9376d93aa2b",
+      "claim": {
+        "directory_key": "directory:web:thebiscaynegroup.com",
+        "firm_name": "The Biscayne Group",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.thebiscaynegroup.com/",
+        "source_publisher": "The Biscayne Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists website design, social media management and digital advertising services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a9ebfb58ec01173df82a04e6468cbecfc4d5fedae26a3251c3fd30914637e0bb",
+      "claim": {
+        "directory_key": "directory:web:thebiscaynegroup.com",
+        "firm_name": "The Biscayne Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.thebiscaynegroup.com/",
+        "source_publisher": "The Biscayne Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists public relations, crisis communications, media relations and strategic communications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "aefa0c4bfc1c60a3cb1ead5990cd54ea52f8b853fabb5388625bdbf560962820",
+      "claim": {
+        "directory_key": "directory:web:rmcstrategy.com",
+        "firm_name": "Revolutionizing Microtargeted Campaigns",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://rmcstrategy.com/corporate-marketing/",
+        "source_publisher": "Revolutionizing Microtargeted Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "RMC lists crisis communications in its corporate marketing services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "da09031b4e14a9265a7b5b3b397d99b75a56a0fd8ffa9d9b62cc441427d71967",
+      "claim": {
+        "directory_key": "directory:web:rmcstrategy.com",
+        "firm_name": "Revolutionizing Microtargeted Campaigns",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://rmcstrategy.com/corporate-marketing/",
+        "source_publisher": "Revolutionizing Microtargeted Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "RMC lists public affairs in its corporate marketing services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "dfd9b8c8da49659beb8c7713db38fd7066025096d748c2e6d41bdee516f3a8d0",
+      "claim": {
+        "directory_key": "directory:web:strategicperceptioninc.com",
+        "firm_name": "Strategic Perception Inc.",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://strategicperceptioninc.com/corporate/",
+        "source_publisher": "Strategic Perception Inc.",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes its commercial advertising and political commercial production work and states that it continues to do both types of advertising. No present production capacity is independently verified.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e0126816024d9f55129a5309237445e1ab43f57d49170e4a34a42250ba0fac04",
+      "claim": {
+        "directory_key": "directory:web:thebiscaynegroup.com",
+        "firm_name": "The Biscayne Group",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.thebiscaynegroup.com/",
+        "source_publisher": "The Biscayne Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists direct mail and printed marketing collateral services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
     }
   ],
-  "content_sha256": "e83de1b166d8c8ce0dc8eeec2ddb2e5952df2944528f6302909ffc0ba6ec1b39"
+  "content_sha256": "eef6dbc3754e391c458328b8c073468c23a8d1aaf383f13432c328cc29ba7868"
 }
