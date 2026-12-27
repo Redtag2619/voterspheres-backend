@@ -3281,7 +3281,2200 @@
       },
       "reviewed_on": "2026-12-26",
       "reviewer": "mark stephens"
+    },
+    {
+      "id": "05d6ad6534c1506070c27ddfdf8c62c52161ee323b08f96ae259ad0bb9bd63e4",
+      "claim": {
+        "directory_key": "directory:web:nsstrategy.com",
+        "firm_name": "North Shore Strategies",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://www.nsstrategy.com/",
+        "source_publisher": "North Shore Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists data analytics.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "06f5c41d11c1e8fb8a6328e4fef1636ce550d82be4c1f670b8ffa1c158fcebbd",
+      "claim": {
+        "directory_key": "directory:web:brightonstrategy.com",
+        "firm_name": "Brighton Strategy Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://brightonstrategy.com/",
+        "source_publisher": "Brighton Strategy Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes reputation-related communications counsel and issues management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0b1bc1b9958465510d999a838dfc06557adf9227e6c4811a4b81a2466af1f6e1",
+      "claim": {
+        "directory_key": "directory:web:risingtideinteractive.com",
+        "firm_name": "Rising Tide Interactive",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.risingtideinteractive.com/what-we-do/",
+        "source_publisher": "Rising Tide Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company identifies itself as a full-service digital agency.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "10bb994451fcac36f292cfbfe3502c8ed37027697d87ca7a2618fcd9fc8049be",
+      "claim": {
+        "directory_key": "directory:web:grassrootsmediallc.com",
+        "firm_name": "Grassroots Media LLC",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://grassrootsmediallc.com/our-services/",
+        "source_publisher": "Grassroots Media LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes media planning and placement including digital channels.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "119dd15784708283d9b503b78d06f4be0bfb5d71d3dc828e86aabaecbf4cdbb3",
+      "claim": {
+        "directory_key": "directory:web:americanpoliticalconsulting.com",
+        "firm_name": "American Political Consulting",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://americanpoliticalconsulting.com/",
+        "source_publisher": "American Political Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists logo and brand design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "12e98dec45047d2542e3665c5d36705d244c96ea9d962d83dfae01fc3eac7483",
+      "claim": {
+        "directory_key": "directory:web:schrayer.com",
+        "firm_name": "Schrayer & Associates, Inc.",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://schrayer.com/services/",
+        "source_publisher": "Schrayer & Associates, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists strategic communications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "13114942141299e6c4284bedecec709871986921819b6d50b363c7f8a8c17d89",
+      "claim": {
+        "directory_key": "directory:web:nsstrategy.com",
+        "firm_name": "North Shore Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.nsstrategy.com/",
+        "source_publisher": "North Shore Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists mail production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "16e47418f2714987586f0564bd62773363adae5843f58b35eb40f51158e025f1",
+      "claim": {
+        "directory_key": "directory:web:checkmatewins.com",
+        "firm_name": "Checkmate Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.checkmatewins.com/services/",
+        "source_publisher": "Checkmate Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists crisis communications and media training.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "18f53ff3eebd54acf722890c50b639d48ff15adc8a56a60e10bf2b68e00c6fe3",
+      "claim": {
+        "directory_key": "directory:web:prospergroupcorp.com",
+        "firm_name": "The Prosper Group",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.prospergroupcorp.com/",
+        "source_publisher": "The Prosper Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists graphic and video design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1b3b2b3ed7265a93e7d0861b3f034af83449394e53366ea1eacd77eabbbca9ed",
+      "claim": {
+        "directory_key": "directory:web:assembletheagency.com",
+        "firm_name": "Assemble",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://assembletheagency.com/what-we-do/",
+        "source_publisher": "Assemble",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists video production and digital content creation.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1b8d5a806101f1969826bc2e6351da56525efd1ad0f8ffcb2355460877500b12",
+      "claim": {
+        "directory_key": "directory:web:authentic.org",
+        "firm_name": "Authentic",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://authentic.org/",
+        "source_publisher": "Authentic",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists digital media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1c20ebe1e88b5d2e5c8cd1a78a88c9610da50438fcf559c8be087c2925a95c37",
+      "claim": {
+        "directory_key": "directory:web:storefrontpolitical.com",
+        "firm_name": "Storefront Political Media",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://storefrontpolitical.com/",
+        "source_publisher": "Storefront Political Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers websites and digital advertising.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "24a08bf739149fbe0fac47ef7481ed3784e0287ba1abf053ee1c6efb27cc66f0",
+      "claim": {
+        "directory_key": "directory:web:redmaverickmedia.com",
+        "firm_name": "Red Maverick Media",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.redmaverickmedia.com/services/",
+        "source_publisher": "Red Maverick Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "257401f4f858d50275499e14db26d1a7598f2fb5ba3e4be8469e696c4118db99",
+      "claim": {
+        "directory_key": "directory:web:assembletheagency.com",
+        "firm_name": "Assemble",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://assembletheagency.com/what-we-do/",
+        "source_publisher": "Assemble",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes a public affairs consulting practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "26b1151506d5bc79e595544dda6638241d33ef0ae84a35a65334d42dd1aab5af",
+      "claim": {
+        "directory_key": "directory:web:ascendaction.com",
+        "firm_name": "Ascend Action",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.ascendaction.com/",
+        "source_publisher": "Ascend Action",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists digital marketing.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "29105ea658fde1121e0c8fc484aae0e94d9a0637bda008721a02f3576a3170b0",
+      "claim": {
+        "directory_key": "directory:web:brabendercox.com",
+        "firm_name": "BrabenderCox",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.brabendercox.com/services",
+        "source_publisher": "BrabenderCox",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers creative media services and operates a content studio.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "2efe6c8eb0b8f308d11551d3513a5240043128d2b54e0f7122790d244de1ef2e",
+      "claim": {
+        "directory_key": "directory:web:victoryenterprises.com",
+        "firm_name": "Victory Enterprises, Inc.",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.victoryenterprises.com/services/media/digital/",
+        "source_publisher": "Victory Enterprises, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers website and social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "307ab7508fd0e5429a2690ccd34854d4283ee973d3c2d909a3eb09d824dd00e6",
+      "claim": {
+        "directory_key": "directory:web:trilogyinteractive.com",
+        "firm_name": "Trilogy Interactive",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.trilogyinteractive.com/about-us",
+        "source_publisher": "Trilogy Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes design and video editing services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "30a1d35940633fc422c5aab0c5c8a5fca956928663c840946ab914c0677e97ae",
+      "claim": {
+        "directory_key": "directory:web:convergencemedia.us",
+        "firm_name": "Convergence Media",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.convergencemedia.us/our-services/",
+        "source_publisher": "Convergence Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists public affairs services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "3261a8fb2179d28f5e27f67fbce674378e2bc1077e224e52b5654acf14bf9691",
+      "claim": {
+        "directory_key": "directory:web:campaign-impact.com",
+        "firm_name": "Campaign Impact",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.campaign-impact.com/",
+        "source_publisher": "Campaign Impact",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists political polling.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "327c57f6d475e681142caeeeb36b94f656fe33ab8bc5263de6430ba1a3f0e36f",
+      "claim": {
+        "directory_key": "directory:web:flexpointmedia.com",
+        "firm_name": "FlexPoint Media",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://flexpointmedia.com/services/",
+        "source_publisher": "FlexPoint Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers analytics dashboards and reporting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "369c107aa1561687d89db183340822ba037ebd3485f0f9945c870c12b7891eb6",
+      "claim": {
+        "directory_key": "directory:web:missionwired.com",
+        "firm_name": "MissionWired",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://missionwired.com/services/full-service-agency/",
+        "source_publisher": "MissionWired",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists digital fundraising and marketing services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "3e96a378ba1560b15b6d46308b0af6977e12eadcc4b454c99a77f560e1a82b08",
+      "claim": {
+        "directory_key": "directory:web:storefrontpolitical.com",
+        "firm_name": "Storefront Political Media",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://storefrontpolitical.com/",
+        "source_publisher": "Storefront Political Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers television and radio content production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "422cd9cb78927330033928863c34bf16ef6a4d0540bca35da8c43850b21ff527",
+      "claim": {
+        "directory_key": "directory:web:baskdigital.com",
+        "firm_name": "BASK Digital Media",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://baskdigital.com/",
+        "source_publisher": "BASK Digital Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes a data and analytics offering.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "430fe6223ce9bcfb59a87bcb3a290800c052b8a5da95c244907b189b789e51ff",
+      "claim": {
+        "directory_key": "directory:web:grassrootslab.com",
+        "firm_name": "GrassrootsLab",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.grassrootslab.com/services",
+        "source_publisher": "GrassrootsLab",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes public information work including press and media relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "43bbd3065d25012e2f7485b9beb515c0c8e4055d4a2de7b9540654fdb6213c8e",
+      "claim": {
+        "directory_key": "directory:web:casitasmedia.com",
+        "firm_name": "Casitas Media",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.casitasmedia.com/about",
+        "source_publisher": "Casitas Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes multilingual mail services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4978eeb1eee75454a3823d4268dcbbf0d7991147d7275ef27e8aa708c9574831",
+      "claim": {
+        "directory_key": "directory:web:campaign-impact.com",
+        "firm_name": "Campaign Impact",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.campaign-impact.com/",
+        "source_publisher": "Campaign Impact",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm's service list includes campaign printing.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4a3e220195d04c0d0ea8d9efd2b59a9c954707d9d0de0e62146b0857b7e3067b",
+      "claim": {
+        "directory_key": "directory:web:impactcampaigns.com",
+        "firm_name": "Impact Campaigns",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.impactcampaigns.com/services/",
+        "source_publisher": "Impact Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers graphic design and copywriting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4af1104fea2883941ee2d9851a45c6599860176e108d5e9909a19582eb385b48",
+      "claim": {
+        "directory_key": "directory:web:gpsimpact.com",
+        "firm_name": "GPS Impact",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://gpsimpact.com/what-we-do/",
+        "source_publisher": "GPS Impact",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes creating websites and custom applications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4d5ae3ccb3e2ff2ccb0b2d8bd94f85ede5f81807a08dc26f23dfc1210d268dcb",
+      "claim": {
+        "directory_key": "directory:web:targetedvictory.com",
+        "firm_name": "Targeted Victory",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://targetedvictory.com/public-affairs/",
+        "source_publisher": "Targeted Victory",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes a public affairs practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4e3d985529a2ee82f942f0ca058be1954e7628bc49e161a5993ece980a33add3",
+      "claim": {
+        "directory_key": "directory:web:flagshipcampaigns.com",
+        "firm_name": "Flagship Campaigns LLC",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://flagshipcampaigns.com/",
+        "source_publisher": "Flagship Campaigns LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists digital advertising.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "559544db6218d69cfe9d4f1c12e341981e68a1d6487766e556911f0143ef3e17",
+      "claim": {
+        "directory_key": "directory:web:grassrootslab.com",
+        "firm_name": "GrassrootsLab",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.grassrootslab.com/services",
+        "source_publisher": "GrassrootsLab",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers social media management for public agencies.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "55da2c11476b3b12ea4af5854415eba0598c08a9a4fe4d99011272341b1cce8c",
+      "claim": {
+        "directory_key": "directory:web:solidaritystrategies.com",
+        "firm_name": "Solidarity Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.solidaritystrategies.com/services",
+        "source_publisher": "Solidarity Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "55e7318cf837fc5adcd8633ae43b9ae3d73f156b641b985f97d556ee46c8adf2",
+      "claim": {
+        "directory_key": "directory:web:bpigroup.com",
+        "firm_name": "Bully Pulpit International",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://bpigroup.com/",
+        "source_publisher": "Bully Pulpit International",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists creative development and production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "57183686ed2c6fe181736ff251c5e0073c42a3a162af0b73ce2e1a8eca31bf25",
+      "claim": {
+        "directory_key": "directory:web:grassrootsmediallc.com",
+        "firm_name": "Grassroots Media LLC",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://grassrootsmediallc.com/our-services/",
+        "source_publisher": "Grassroots Media LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists data analytics as a service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "579c08ac358b1a724df0d577eada1b997cdb83c27634693fcc23fea16a40e7fc",
+      "claim": {
+        "directory_key": "directory:web:convergencemedia.us",
+        "firm_name": "Convergence Media",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.convergencemedia.us/our-services/",
+        "source_publisher": "Convergence Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes its creative work and Atlanta production house.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "58c8bf95499f2267c3bba12ab4f69e38ef455094e556b49704167e01e1d1c3fd",
+      "claim": {
+        "directory_key": "directory:web:checkmatewins.com",
+        "firm_name": "Checkmate Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.checkmatewins.com/services/",
+        "source_publisher": "Checkmate Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail design and production coordination.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5a7855bf7dca222fa692beb3b9638d462cc1745e6d3018baf9ac398b185537be",
+      "claim": {
+        "directory_key": "directory:web:impactcampaigns.com",
+        "firm_name": "Impact Campaigns",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.impactcampaigns.com/services/",
+        "source_publisher": "Impact Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company offers public relations, media outreach and training.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5b902f99b22aa4223f2b98d45b1b9fcf0767c323e46fb17723ac2b58fb05e08a",
+      "claim": {
+        "directory_key": "directory:web:victoryenterprises.com",
+        "firm_name": "Victory Enterprises, Inc.",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.victoryenterprises.com/services/media/digital/",
+        "source_publisher": "Victory Enterprises, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes its video and graphic development services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5c9699d33ee0e0d1b30b6faa86091a86f1a6c0be02ed9cea0c75379166aa0d78",
+      "claim": {
+        "directory_key": "directory:web:impactcampaigns.com",
+        "firm_name": "Impact Campaigns",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.impactcampaigns.com/services/",
+        "source_publisher": "Impact Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers website and email marketing services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5e9d5efab45475d938565ada5d32afd1c203ec004fc20d4a7aec8730dcf91c28",
+      "claim": {
+        "directory_key": "directory:web:missionwired.com",
+        "firm_name": "MissionWired",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://missionwired.com/services/full-service-agency/",
+        "source_publisher": "MissionWired",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists forecasting and analytics.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5efa80016d4e16c5e63df0a755c3c4ee5e0da7af1959e59f0669a4d7c622cc4d",
+      "claim": {
+        "directory_key": "directory:web:imge.com",
+        "firm_name": "IMGE",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://imge.com/services",
+        "source_publisher": "IMGE",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists analytics and real-time reporting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6077353f6c7acb1c1641f68bc49701ef59925ad5d96cfd4094eb57f3d2c2bcba",
+      "claim": {
+        "directory_key": "directory:web:trilogyinteractive.com",
+        "firm_name": "Trilogy Interactive",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.trilogyinteractive.com/about-us",
+        "source_publisher": "Trilogy Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes website design and development.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "620b49046482998fae9ba02860af8d1010c07bd397a3047da31f8ffa8a46ec9d",
+      "claim": {
+        "directory_key": "directory:web:grassrootslab.com",
+        "firm_name": "GrassrootsLab",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.grassrootslab.com/services",
+        "source_publisher": "GrassrootsLab",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "647f81d8fa1a116adb2997b743c229f7c875b8ee579aad2bbf9c9b94925b9013",
+      "claim": {
+        "directory_key": "directory:web:equippedmarketing.com",
+        "firm_name": "Equipped Marketing",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://equippedmarketing.com/services/",
+        "source_publisher": "Equipped Marketing",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists brand design and content creation.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "649525901b3aa9bd71161e2a2fc8ce37f0e0bf1358570155f90dee7b893a23f3",
+      "claim": {
+        "directory_key": "directory:web:putnampartners.net",
+        "firm_name": "Putnam Partners",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://putnampartners.net/",
+        "source_publisher": "Putnam Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes creative advertising services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "66b32628c67f2ba278d25920b0e06163f5e7e63746b15f155ae8db3140116270",
+      "claim": {
+        "directory_key": "directory:web:upliftcampaigns.com",
+        "firm_name": "Uplift Campaigns",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.upliftcampaigns.com/",
+        "source_publisher": "Uplift Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital creative design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "69dc2e539eababbfb6530470dc987eff59166df79e6cf20be7d9deab78b58414",
+      "claim": {
+        "directory_key": "directory:web:upliftcampaigns.com",
+        "firm_name": "Uplift Campaigns",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://www.upliftcampaigns.com/",
+        "source_publisher": "Uplift Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes analytics services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6b473922bf0509fa24ebe9f31f789ab2a3b8d20834ab0aa50af2051bf96491ac",
+      "claim": {
+        "directory_key": "directory:web:rlgmediagroup.com",
+        "firm_name": "Ralston Lapp Guinn Media",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.rlgmediagroup.com/",
+        "source_publisher": "Ralston Lapp Guinn Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes creative advertising work.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6fad45581eafc57668caaa1bcba704db23531335dd1ce34aeade849ff4ca5f1d",
+      "claim": {
+        "directory_key": "directory:web:solidaritystrategies.com",
+        "firm_name": "Solidarity Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.solidaritystrategies.com/services",
+        "source_publisher": "Solidarity Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes in-house design and art production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "715a5e0eb761dcba95f3e2f712a340303428f1fa972f082bcbf28cdf14336cc9",
+      "claim": {
+        "directory_key": "directory:web:casitasmedia.com",
+        "firm_name": "Casitas Media",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.casitasmedia.com/about",
+        "source_publisher": "Casitas Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company's description includes digital media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "74e8ddd13708bc83fcc9f2fa446767e468ad17ba850d841b5373f507646fb8d6",
+      "claim": {
+        "directory_key": "directory:web:targetedvictory.com",
+        "firm_name": "Targeted Victory",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://targetedvictory.com/public-affairs/",
+        "source_publisher": "Targeted Victory",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists video and creative production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "768f95e073422c02294ff4a41cf3edaa1cdba29d5e3aa9869d99d205ed1b6300",
+      "claim": {
+        "directory_key": "directory:web:bpigroup.com",
+        "firm_name": "Bully Pulpit International",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://bpigroup.com/",
+        "source_publisher": "Bully Pulpit International",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists outcomes measurement and evaluation.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "76aed9a779e13465f8f3309ad1d8ec1638f254936c5b59c2841142e9d805e958",
+      "claim": {
+        "directory_key": "directory:web:risingtideinteractive.com",
+        "firm_name": "Rising Tide Interactive",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.risingtideinteractive.com/what-we-do/",
+        "source_publisher": "Rising Tide Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists a public affairs service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "774469c7ba7d4415153873848aa00ee7bf7c5b335349b573850fa32af64b346d",
+      "claim": {
+        "directory_key": "directory:web:redmaverickmedia.com",
+        "firm_name": "Red Maverick Media",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.redmaverickmedia.com/services/",
+        "source_publisher": "Red Maverick Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists communications strategy.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "78c7d2e090c56b9bc321fd8a5635760d94aa5c3a3b909d73b0022c7d9e1bd000",
+      "claim": {
+        "directory_key": "directory:web:newblueinteractive.com",
+        "firm_name": "New Blue Interactive",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.newblueinteractive.com/",
+        "source_publisher": "New Blue Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists strategic communications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7b26f4087c838442048c3f38263630a0363aaf6b900ec28fa986ce208d006a79",
+      "claim": {
+        "directory_key": "directory:web:rosettastonecommunications.com",
+        "firm_name": "Rosetta Stone Communications",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://rosettastonecommunications.com/services/",
+        "source_publisher": "Rosetta Stone Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes custom surveys and tracking studies.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7b65991759e6bfb79c29c51d87de9f389a2e50d26c1664e8ade6e2491b906408",
+      "claim": {
+        "directory_key": "directory:web:schrayer.com",
+        "firm_name": "Schrayer & Associates, Inc.",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://schrayer.com/services/",
+        "source_publisher": "Schrayer & Associates, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists event coordination services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7cbc348756af50ea01083f71a39452339578617fa91108c28e43996043da4381",
+      "claim": {
+        "directory_key": "directory:web:bluevictorycomms.com",
+        "firm_name": "Blue Victory Communications",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.bluevictorycomms.com/",
+        "source_publisher": "Blue Victory Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers social media account management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7cd152c43e61baa3f1c1976d53912d7caeed46dabf21d7b4904bac2f695a9c8c",
+      "claim": {
+        "directory_key": "directory:web:putnampartners.net",
+        "firm_name": "Putnam Partners",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://putnampartners.net/",
+        "source_publisher": "Putnam Partners",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes corporate reputation and crisis communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7e49c300c8fa8c767ab6562978e72e79e9e28ba67a32c2d67d7001113a7680c0",
+      "claim": {
+        "directory_key": "directory:web:middleseat.co",
+        "firm_name": "Middle Seat",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://middleseat.co/about/",
+        "source_publisher": "Middle Seat",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers custom website development and email production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "80282adab2513fe7f16a0b3a6cbea08e607fd3ed4be39f448719d3a209d4f30b",
+      "claim": {
+        "directory_key": "directory:web:prospergroupcorp.com",
+        "firm_name": "The Prosper Group",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.prospergroupcorp.com/",
+        "source_publisher": "The Prosper Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists online advertising and email services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "812a391a605b1bb4ba3f9c5aeca1b6e21c3b9d87142740a46386d370ace64a4f",
+      "claim": {
+        "directory_key": "directory:web:wmcampaigns.com",
+        "firm_name": "Winner & Mandabach Campaigns, LLC",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://wmcampaigns.com/campaign-services/",
+        "source_publisher": "Winner & Mandabach Campaigns, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company oversees scripting and production of advertising.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "81b8ea50f1d8bb36621c80314932c9572212f47415e634f59ba1bc423b2beb36",
+      "claim": {
+        "directory_key": "directory:web:aisle518.com",
+        "firm_name": "Aisle 518 Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://aisle518.com/about-us/",
+        "source_publisher": "Aisle 518 Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes running digital programs for organizations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "820870ebb5b17a09e2149e95e08354564238e3b8ca2ee1b1341f8c60ab1a7e10",
+      "claim": {
+        "directory_key": "directory:web:wmcampaigns.com",
+        "firm_name": "Winner & Mandabach Campaigns, LLC",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://wmcampaigns.com/campaign-services/",
+        "source_publisher": "Winner & Mandabach Campaigns, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes preparation and management of budgets and schedules.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "820f092efbab81315586b11f20ed0922eb758c361d69a2241112b94abcf8e5d0",
+      "claim": {
+        "directory_key": "directory:web:field-first.com",
+        "firm_name": "Field First, LLC",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.field-first.com/services/",
+        "source_publisher": "Field First, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital communications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "832052659f8fd8762a59afab87524b616189bcf1a02c1e4cea600a6cd9871f32",
+      "claim": {
+        "directory_key": "directory:web:515group.us",
+        "firm_name": "515 Group",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.515group.us/",
+        "source_publisher": "515 Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public affairs among its services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "8517c3e92739f6c06a240a00ff279876318f6b66b2e3dfe45a086af15c2397d1",
+      "claim": {
+        "directory_key": "directory:web:wmcampaigns.com",
+        "firm_name": "Winner & Mandabach Campaigns, LLC",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://wmcampaigns.com/campaign-services/",
+        "source_publisher": "Winner & Mandabach Campaigns, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm oversees the development of websites and mobile applications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "85731030c9ebed4cd59112e8ebc19895d72c6850d5041d5e85fb60c6f83b3b17",
+      "claim": {
+        "directory_key": "directory:web:fp1.com",
+        "firm_name": "FP1 Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://fp1.com/services/",
+        "source_publisher": "FP1 Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists direct mail production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "861e44ce40d4bd52cb614e8db99e7eb2a8e28d241349c808671755649130cded",
+      "claim": {
+        "directory_key": "directory:web:equippedmarketing.com",
+        "firm_name": "Equipped Marketing",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://equippedmarketing.com/services/",
+        "source_publisher": "Equipped Marketing",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists website and social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "883c4bf9c453a069efd1a401ea13dec66278be05885e929441b828ab58235d79",
+      "claim": {
+        "directory_key": "directory:web:fp1.com",
+        "firm_name": "FP1 Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://fp1.com/services/",
+        "source_publisher": "FP1 Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists advertising and production services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "8d21dc1262c509f04f0d3f78882d6be39bd8c609fe6c646d199612418caac33f",
+      "claim": {
+        "directory_key": "directory:web:rlgmediagroup.com",
+        "firm_name": "Ralston Lapp Guinn Media",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.rlgmediagroup.com/",
+        "source_publisher": "Ralston Lapp Guinn Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes media services across streaming and digital channels.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "8de75686846df620dad3f34ec8d1ee1580ad4ed3bc21108acdb96195ec9fa58d",
+      "claim": {
+        "directory_key": "directory:web:baskdigital.com",
+        "firm_name": "BASK Digital Media",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://baskdigital.com/",
+        "source_publisher": "BASK Digital Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists graphic design and video production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "913137a00b1d9a6ec90a07907ffba86825c4eb6edbf528b8a954da2b9325e92c",
+      "claim": {
+        "directory_key": "directory:web:americanpoliticalconsulting.com",
+        "firm_name": "American Political Consulting",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://americanpoliticalconsulting.com/",
+        "source_publisher": "American Political Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists printing and design of campaign materials.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "914bf090f05dea07d51426bb4673d1747e2d32e4b79c27953ad336de4964c2ed",
+      "claim": {
+        "directory_key": "directory:web:flagshipcampaigns.com",
+        "firm_name": "Flagship Campaigns LLC",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://flagshipcampaigns.com/",
+        "source_publisher": "Flagship Campaigns LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists direct mail in its offerings.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "921ca59be6267f3b47061b8b8e7250244cdaf7a1327693596831e7c5fa72daa6",
+      "claim": {
+        "directory_key": "directory:web:coldspark.com",
+        "firm_name": "ColdSpark",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://coldspark.com/what-we-do/media-production-advertising/",
+        "source_publisher": "ColdSpark",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers website design and digital advertising.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9512b404ab91d996e084886571166883346c1f34a649f34684cab2f0f3452d4e",
+      "claim": {
+        "directory_key": "directory:web:coldspark.com",
+        "firm_name": "ColdSpark",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://coldspark.com/what-we-do/media-production-advertising/",
+        "source_publisher": "ColdSpark",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes radio, television and video production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "97d71984ab187bfb3b19116d898790963fb2e1b2cc4aebc740c95fdc0d8bec9d",
+      "claim": {
+        "directory_key": "directory:web:middleseat.co",
+        "firm_name": "Middle Seat",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://middleseat.co/about/",
+        "source_publisher": "Middle Seat",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers design and video filming and editing.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9a146a53d22b55fa7cc367a37cf420a3e2a2a6ac96afc722b869fae4c776a46f",
+      "claim": {
+        "directory_key": "directory:web:515group.us",
+        "firm_name": "515 Group",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.515group.us/",
+        "source_publisher": "515 Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail as a service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9a248e6629ad5839b160afb637d6e334ec122bb7b0f82c4b9d6bc22ec0578787",
+      "claim": {
+        "directory_key": "directory:web:theparksidegroup.com",
+        "firm_name": "The Parkside Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://theparksidegroup.com/our-services",
+        "source_publisher": "The Parkside Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists public relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9c48146b8527b49c55c52f903fb5cc8942f658ffd4441bf93f3e96ae5fa1e376",
+      "claim": {
+        "directory_key": "directory:web:gpsimpact.com",
+        "firm_name": "GPS Impact",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://gpsimpact.com/what-we-do/",
+        "source_publisher": "GPS Impact",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes its in-house design and video production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9d067db7db9b1a59a47117efafe221734eb678b7369699736e68658d03edd967",
+      "claim": {
+        "directory_key": "directory:web:pushdigital.com",
+        "firm_name": "Push Digital",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://pushdigital.com/",
+        "source_publisher": "Push Digital",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers visual identity and content design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9efef39b07fb1464a83b4670f394d83c047fa2e1a92e2d89c5c2606232d1eb4a",
+      "claim": {
+        "directory_key": "directory:web:coldspark.com",
+        "firm_name": "ColdSpark",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://coldspark.com/what-we-do/media-production-advertising/",
+        "source_publisher": "ColdSpark",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers direct mail initiatives.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9fd113cb086ff3e1d6c57ae85ee951f1131bcef658b47027e8a55a2e00ce5d6d",
+      "claim": {
+        "directory_key": "directory:web:americanpoliticalconsulting.com",
+        "firm_name": "American Political Consulting",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://americanpoliticalconsulting.com/",
+        "source_publisher": "American Political Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers full-service campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a35173e0cd51fb2e19443619c502bf922e3134143231cc6893362435711c4b1c",
+      "claim": {
+        "directory_key": "directory:web:fieldhousecampaigns.com",
+        "firm_name": "Fieldhouse Campaigns",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.fieldhousecampaigns.com/",
+        "source_publisher": "Fieldhouse Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes website design and social media management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a76ddcec4456f5587dbab41ec9b6b2fefc9b9a0205e28d0627c8656fcd59100f",
+      "claim": {
+        "directory_key": "directory:web:assembletheagency.com",
+        "firm_name": "Assemble",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://assembletheagency.com/what-we-do/",
+        "source_publisher": "Assemble",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes social media and digital services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "abf07675dcf0651707a3cd5fe36e910ae3ddfa3c530b1371f7d18cf22149dd68",
+      "claim": {
+        "directory_key": "directory:web:checkmatewins.com",
+        "firm_name": "Checkmate Strategies",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.checkmatewins.com/services/",
+        "source_publisher": "Checkmate Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public and government affairs services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ae621e6b05f291be8ba6540b553cebd87e28f4b9e6f02aa21138ba490d364873",
+      "claim": {
+        "directory_key": "directory:web:pushdigital.com",
+        "firm_name": "Push Digital",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://pushdigital.com/",
+        "source_publisher": "Push Digital",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers website development and social content services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b04dbb2859056427fb580c1af82492bbdf527fa006e830e53afa9025e804eb96",
+      "claim": {
+        "directory_key": "directory:web:newblueinteractive.com",
+        "firm_name": "New Blue Interactive",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.newblueinteractive.com/",
+        "source_publisher": "New Blue Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital marketing services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b125ef2aa1c4aae99cdc1b6b782cd9ba178a17e622b4c292bae2d4b5fd424c74",
+      "claim": {
+        "directory_key": "directory:web:assembletheagency.com",
+        "firm_name": "Assemble",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://assembletheagency.com/what-we-do/",
+        "source_publisher": "Assemble",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes analytics and performance benchmarking.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b52a302456b44f1f2d83496db5477fbc514e206a096b27ba090f14697c94be7d",
+      "claim": {
+        "directory_key": "directory:web:ascendaction.com",
+        "firm_name": "Ascend Action",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.ascendaction.com/",
+        "source_publisher": "Ascend Action",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company explicitly lists polling and survey research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b7121fecec73dc429f91d75ae75f47437bcd7b295c3a861f104ad35d99e0a884",
+      "claim": {
+        "directory_key": "directory:web:missionwired.com",
+        "firm_name": "MissionWired",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://missionwired.com/services/full-service-agency/",
+        "source_publisher": "MissionWired",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists direct mail campaigns as a service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b7443f2ca74c9411ebb827288f430b015f98d34ef06f070b0b219075d91437fc",
+      "claim": {
+        "directory_key": "directory:web:bluevictorycomms.com",
+        "firm_name": "Blue Victory Communications",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.bluevictorycomms.com/",
+        "source_publisher": "Blue Victory Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers communications training including press release writing.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b91c3d16ee98ce3878c1df00d641e3fea1610542cf39c9bd2e52b3924a45e8f7",
+      "claim": {
+        "directory_key": "directory:web:campaignnow.com",
+        "firm_name": "Campaign Now",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.campaignnow.com/services",
+        "source_publisher": "Campaign Now",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists earned media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b93c5ebbac1b2a50a6849e4e7f4bbe96c96e08049cc9f659d067e2b153cecaa0",
+      "claim": {
+        "directory_key": "directory:web:flexpointmedia.com",
+        "firm_name": "FlexPoint Media",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://flexpointmedia.com/services/",
+        "source_publisher": "FlexPoint Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes web development and digital media placement.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ba49cba4c44103237486d0b2571afe4d7b3c569f8f8cba9cb97815143ddef4ca",
+      "claim": {
+        "directory_key": "directory:web:casitasmedia.com",
+        "firm_name": "Casitas Media",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.casitasmedia.com/about",
+        "source_publisher": "Casitas Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ba734760cf125be580b3212d555fa603fe69ecf0576c25501a4a25afb76b8b1c",
+      "claim": {
+        "directory_key": "directory:web:liftoffcampaigns.com",
+        "firm_name": "Liftoff Campaigns",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://liftoffcampaigns.com/services/strategic-communications/",
+        "source_publisher": "Liftoff Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists media training and brand development under strategic communications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "bd8f6bd04bd93adbbed54e8b8d85e3e74f0044c98a04b4f30080b8ccc46b0ded",
+      "claim": {
+        "directory_key": "directory:web:storefrontpolitical.com",
+        "firm_name": "Storefront Political Media",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://storefrontpolitical.com/",
+        "source_publisher": "Storefront Political Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers direct mail production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c0f911badc0dd4fc16df262a21c0385649fe2f7d4856b7f3b13888b105ddcb6f",
+      "claim": {
+        "directory_key": "directory:web:brabendercox.com",
+        "firm_name": "BrabenderCox",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.brabendercox.com/services",
+        "source_publisher": "BrabenderCox",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital and social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c276e45c55bf2d475b482da72f74494f1f4555f49940cabae6e22bc8555ff653",
+      "claim": {
+        "directory_key": "directory:web:nsstrategy.com",
+        "firm_name": "North Shore Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.nsstrategy.com/",
+        "source_publisher": "North Shore Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital media production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c66e916a81b34c0eacc2ccf71bd70d83c660ef98a7e3f62777d76e3a6c7d78bf",
+      "claim": {
+        "directory_key": "directory:web:rosettastonecommunications.com",
+        "firm_name": "Rosetta Stone Communications",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://rosettastonecommunications.com/services/",
+        "source_publisher": "Rosetta Stone Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes integrating research results into analytics.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c7dcdb06643cc476b626609c9d187dd6bbd90ced58c1fca7c27f2c261778d960",
+      "claim": {
+        "directory_key": "directory:web:missionwired.com",
+        "firm_name": "MissionWired",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://missionwired.com/services/full-service-agency/",
+        "source_publisher": "MissionWired",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes creative services and full-service production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ca40c5c0c03d9b28449f18b2b61751fcfe922ac83a845dba1f5a3678d4fd239d",
+      "claim": {
+        "directory_key": "directory:web:rosettastonecommunications.com",
+        "firm_name": "Rosetta Stone Communications",
+        "kind": "service",
+        "value": "research_methodology",
+        "source_kind": "firm_published",
+        "source_url": "https://rosettastonecommunications.com/services/",
+        "source_publisher": "Rosetta Stone Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes mixed-mode research designs.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ca906dc813c1c514e0b1b0661c9fc377bf2028caa2ed3c5fec313cf6ffe6e93e",
+      "claim": {
+        "directory_key": "directory:web:flagshipcampaigns.com",
+        "firm_name": "Flagship Campaigns LLC",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://flagshipcampaigns.com/",
+        "source_publisher": "Flagship Campaigns LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists polling among its services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ce4ae735f8a2db68efaf6d6e59fb257459da30968a5787c366910975ae8469dd",
+      "claim": {
+        "directory_key": "directory:web:theparksidegroup.com",
+        "firm_name": "The Parkside Group",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://theparksidegroup.com/our-services",
+        "source_publisher": "The Parkside Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists polling as a service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d02939a95ea728d460d5715a5d173d4af5a216d35f871e2cb5a7cec81c127f2d",
+      "claim": {
+        "directory_key": "directory:web:upliftcampaigns.com",
+        "firm_name": "Uplift Campaigns",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.upliftcampaigns.com/",
+        "source_publisher": "Uplift Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company offers digital media buying.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d15c3c533855ed54d412887258ea9af42742b81265d505cf9187f7050970681c",
+      "claim": {
+        "directory_key": "directory:web:rosettastonecommunications.com",
+        "firm_name": "Rosetta Stone Communications",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://rosettastonecommunications.com/services/",
+        "source_publisher": "Rosetta Stone Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists qualitative interviews.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d235030198a1c761cdd5b22be93abfb7048128958bd1b412919e8a5d179a304c",
+      "claim": {
+        "directory_key": "directory:web:targetedvictory.com",
+        "firm_name": "Targeted Victory",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://targetedvictory.com/public-affairs/",
+        "source_publisher": "Targeted Victory",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists media relations and crisis communications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d6106ecb8c98f53d1c3ea2c72ec13a7dcd2e59afacab70d48bc4f3a476766633",
+      "claim": {
+        "directory_key": "directory:web:wmcampaigns.com",
+        "firm_name": "Winner & Mandabach Campaigns, LLC",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://wmcampaigns.com/campaign-services/",
+        "source_publisher": "Winner & Mandabach Campaigns, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes designing and analyzing opinion research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d7daa9240fd5217510fdd270e6a5c892d2e4b46dd37c1859caaffcafc9d11ea2",
+      "claim": {
+        "directory_key": "directory:web:cleansweepcampaigns.com",
+        "firm_name": "Clean Sweep Campaigns",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.cleansweepcampaigns.com/our-services",
+        "source_publisher": "Clean Sweep Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes management of budgets, schedules and campaign operations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "dac74a8304ccf92c11199f8837cab795719eba3b69eeeacb76837aaf824e8dc2",
+      "claim": {
+        "directory_key": "directory:web:convergencemedia.us",
+        "firm_name": "Convergence Media",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.convergencemedia.us/our-services/",
+        "source_publisher": "Convergence Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes strategic communications as a service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "dbb4f78029560203f33815192ebbccb7fcb20aafa277c152cfc181da2a935da9",
+      "claim": {
+        "directory_key": "directory:web:solidaritystrategies.com",
+        "firm_name": "Solidarity Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.solidaritystrategies.com/services",
+        "source_publisher": "Solidarity Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company offers direct mail programs.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "dc7edf2efc49ebd5f7819b039d1ac1f4d5297fa88c0b47cd3105613a02ca763f",
+      "claim": {
+        "directory_key": "directory:web:field-first.com",
+        "firm_name": "Field First, LLC",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://www.field-first.com/services/",
+        "source_publisher": "Field First, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists data and reporting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e0b1a5a6f641ffa186d85d4ba6d89bc46f1781577ebaf301e4a457f5c84040ec",
+      "claim": {
+        "directory_key": "directory:web:field-first.com",
+        "firm_name": "Field First, LLC",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.field-first.com/services/",
+        "source_publisher": "Field First, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm explicitly lists campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e3a8f8bf460d382e820e3dee305293f3ef5bef4a547b784f730fec09dda97521",
+      "claim": {
+        "directory_key": "directory:web:fieldhousecampaigns.com",
+        "firm_name": "Fieldhouse Campaigns",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.fieldhousecampaigns.com/",
+        "source_publisher": "Fieldhouse Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers mail design, writing and delivery.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e5e6dcb8debacd83bb275da67798e1899b3cb6d58db2a510097b1ee2f21840fd",
+      "claim": {
+        "directory_key": "directory:web:newblueinteractive.com",
+        "firm_name": "New Blue Interactive",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.newblueinteractive.com/",
+        "source_publisher": "New Blue Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists digital creative services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e5f1fdf0d6f71226b7d90791ddee4e974413ab4d51e7b12229cbf00180531aeb",
+      "claim": {
+        "directory_key": "directory:web:wmcampaigns.com",
+        "firm_name": "Winner & Mandabach Campaigns, LLC",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://wmcampaigns.com/campaign-services/",
+        "source_publisher": "Winner & Mandabach Campaigns, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm oversees mail design and distribution.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e6204a22a5364f67064adc5c8527624adfe3162d42f1b899459aab8d856198ed",
+      "claim": {
+        "directory_key": "directory:web:assembletheagency.com",
+        "firm_name": "Assemble",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://assembletheagency.com/what-we-do/",
+        "source_publisher": "Assemble",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists communications and outreach as services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ea9904090f76dc3a6bd701a36f164c4cc073f20a6bd6e48618e01a063c8e0038",
+      "claim": {
+        "directory_key": "directory:web:impactcampaigns.com",
+        "firm_name": "Impact Campaigns",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.impactcampaigns.com/services/",
+        "source_publisher": "Impact Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers mail design, production and distribution.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ed28c855f18d1084efbda66f35fc43347660788977a592180d42bde4cb3b84f0",
+      "claim": {
+        "directory_key": "directory:web:flexpointmedia.com",
+        "firm_name": "FlexPoint Media",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://flexpointmedia.com/services/",
+        "source_publisher": "FlexPoint Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers design of online video and other digital creative.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "eebb1d7a71000513cb9d2b0bda3fd5aa3c2bb11b5ad1f1175acb0ca879481b0e",
+      "claim": {
+        "directory_key": "directory:web:baskdigital.com",
+        "firm_name": "BASK Digital Media",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://baskdigital.com/",
+        "source_publisher": "BASK Digital Media",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists website development and social media management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f6264e89a82fc9c1fd9e92b5cd0a2c657f3bcdefafac5ebb34809911ad1c7007",
+      "claim": {
+        "directory_key": "directory:web:authentic.org",
+        "firm_name": "Authentic",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://authentic.org/",
+        "source_publisher": "Authentic",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The agency offers graphics, videos and brand design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f66da14f1cf73389dba4858ba895d579e8e643612fcfa66588c9625cdb4e5949",
+      "claim": {
+        "directory_key": "directory:web:cleansweepcampaigns.com",
+        "firm_name": "Clean Sweep Campaigns",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.cleansweepcampaigns.com/our-services",
+        "source_publisher": "Clean Sweep Campaigns",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers mail design, writing and production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f778ae599b6221f824283edffec680112ca742733e8298e45950a29cb8c51a9e",
+      "claim": {
+        "directory_key": "directory:web:americanpoliticalconsulting.com",
+        "firm_name": "American Political Consulting",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://americanpoliticalconsulting.com/",
+        "source_publisher": "American Political Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists analytics among its services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fb0f0e5bd248608b53fb9193e722f8ee00a8557fe03434a03cb024ec6aa41157",
+      "claim": {
+        "directory_key": "directory:web:ascendaction.com",
+        "firm_name": "Ascend Action",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.ascendaction.com/",
+        "source_publisher": "Ascend Action",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fce6eb0c2f73b86a5e8cc20d6d8ed8a83bfff9059898ab0282867bacc4395ea9",
+      "claim": {
+        "directory_key": "directory:web:risingtideinteractive.com",
+        "firm_name": "Rising Tide Interactive",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.risingtideinteractive.com/what-we-do/",
+        "source_publisher": "Rising Tide Interactive",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers video shoots, animation and graphic design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fd80316a54ce08285dc54d8defbb0b41e57c694e777cf076a9095bf5bd231484",
+      "claim": {
+        "directory_key": "directory:web:americanpoliticalconsulting.com",
+        "firm_name": "American Political Consulting",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://americanpoliticalconsulting.com/",
+        "source_publisher": "American Political Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers website design and development.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ff41751c89e1948f5ab3c8330edd217488e9b3838d9ebb44bee877a6f1db9076",
+      "claim": {
+        "directory_key": "directory:web:equippedmarketing.com",
+        "firm_name": "Equipped Marketing",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://equippedmarketing.com/services/",
+        "source_publisher": "Equipped Marketing",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm's service categories include public relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ffdcbcfb0e63a1bdfe265fbc66558b1ca3b8ca0f9a29d4991d58e4daa96b2bfe",
+      "claim": {
+        "directory_key": "directory:web:imge.com",
+        "firm_name": "IMGE",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://imge.com/services",
+        "source_publisher": "IMGE",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists email, social media and digital advertising services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
     }
   ],
-  "content_sha256": "6257eed8b53c70069465693177c88c2ab4e0d7fa1a85c0e7490b2289ccd9b1db"
+  "content_sha256": "5693323096ee9daf0bda42e6d49acdb23a72b8e7084e17a4ec42641b86274bc4"
 }
