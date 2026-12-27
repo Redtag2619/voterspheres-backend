@@ -1938,7 +1938,1350 @@
       },
       "reviewed_on": "2026-12-26",
       "reviewer": "mark stephens"
+    },
+    {
+      "id": "01280915b2dba86d7a9a4915b039eb20b53512cbb72662b8d583f67e5241b489",
+      "claim": {
+        "directory_key": "directory:web:tholanderconsulting.com",
+        "firm_name": "Tholander Consulting",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.tholanderconsulting.com/services",
+        "source_publisher": "Tholander Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The services menu includes website creation and social media administration.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "013066c003b7bac14d7bf7a852bb6a94abbce990034382440d62243b169ec1c5",
+      "claim": {
+        "directory_key": "directory:web:capitolconsultingct.com",
+        "firm_name": "Capitol Consulting LLC",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://capitolconsultingct.com/",
+        "source_publisher": "Capitol Consulting LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists strategic communication as a service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0148396617e7d27f255d9c4970ab1d685c28b30d77c863d388785dec8ca97974",
+      "claim": {
+        "directory_key": "directory:web:bluejstrategy.com",
+        "firm_name": "Blue Jay Strategic Consulting Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.bluejstrategy.com/services",
+        "source_publisher": "Blue Jay Strategic Consulting Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists communications consulting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "03c81d3113f97f8428063822a7ba34fdb0c59b128ae4af918de293bc6e552cf5",
+      "claim": {
+        "directory_key": "directory:web:calvertstreet.com",
+        "firm_name": "Calvert Street Group",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://calvertstreet.com/services",
+        "source_publisher": "Calvert Street Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service page identifies the company as a public affairs practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0a6d7ca227b37727f6894d8c91b5e06d861c4ec8dea11da8778f38c5c2f5f331",
+      "claim": {
+        "directory_key": "directory:web:theallaingroup.com",
+        "firm_name": "The Allain Group, Inc.",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://theallaingroup.com/services",
+        "source_publisher": "The Allain Group, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public relations among its business consulting services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0b3a16135c5336f2e90115cecd7eeae8c9ba9350449182a7765c4f71606b8932",
+      "claim": {
+        "directory_key": "directory:web:gqrr.com",
+        "firm_name": "GQR",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.gqrr.com/about-us/",
+        "source_publisher": "GQR",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists opinion polling among its research services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0dfddf4a328fdabae546fe2f8b2368f477abc2d04f3990dc9fff4265be6fb120",
+      "claim": {
+        "directory_key": "directory:web:fabrizioward.com",
+        "firm_name": "Fabrizio Ward, LLC",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://fabrizioward.com/",
+        "source_publisher": "Fabrizio Ward, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes providing opinion research services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "172358c196df2c6067e5b5f37bd7e1e6ea14c032f5e95fba4dd373ecdd4e66fb",
+      "claim": {
+        "directory_key": "directory:web:govstrategies.com",
+        "firm_name": "Government Strategies Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.govstrategies.com/what-we-do/",
+        "source_publisher": "Government Strategies Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes communication services involving media and public institutions.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "20e65a27eed7ce2343a4af438eecaf7ed226f44dac99500ee60d43c6df5a88b6",
+      "claim": {
+        "directory_key": "directory:web:edgewater-strategies.com",
+        "firm_name": "Edgewater Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.edgewater-strategies.com/services",
+        "source_publisher": "Edgewater Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes digital media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "21d691657dad3f4e132c81cdcc650db090cc41995ba3556a55d4eb4f1164121c",
+      "claim": {
+        "directory_key": "directory:web:mclaughlinonline.com",
+        "firm_name": "McLaughlin & Associates",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://mclaughlinonline.com/services/",
+        "source_publisher": "McLaughlin & Associates",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes developing and conducting opinion surveys.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "31c9a2ca2f381c760a3960c24838bd03523ccbd251ca448bde2690f149f5018d",
+      "claim": {
+        "directory_key": "directory:web:baystatestrategies.com",
+        "firm_name": "Bay State Strategies Group, LLC",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.baystatestrategies.com/",
+        "source_publisher": "Bay State Strategies Group, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes a practice serving state and municipal government affairs clients.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "3305c35c968e684bc878f4a81bddeec8a7fd31ef43ffbe1a4323500af885009e",
+      "claim": {
+        "directory_key": "directory:web:chartiersgroup.com",
+        "firm_name": "Chartiers Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.chartiersgroup.com/what-we-do",
+        "source_publisher": "Chartiers Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company identifies strategic communications and earned media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "353086958ca17bb29971601775af0e9c94e788ad98ae7a129546b35a1d9772ac",
+      "claim": {
+        "directory_key": "directory:web:tholanderconsulting.com",
+        "firm_name": "Tholander Consulting",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.tholanderconsulting.com/services",
+        "source_publisher": "Tholander Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "35fbb770ef0346545e5a1d9b7af0da1f52caaa2733575ed68497f58aa752decf",
+      "claim": {
+        "directory_key": "directory:web:edgewater-strategies.com",
+        "firm_name": "Edgewater Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.edgewater-strategies.com/services",
+        "source_publisher": "Edgewater Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The description includes mail and print design, printing and delivery coordination; owned production facilities are not inferred.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "3cafa68c6d247d7507aeea2bb31fc38184c5be1937280a8b9ef222a1946ff326",
+      "claim": {
+        "directory_key": "directory:web:sweststrategies.com",
+        "firm_name": "Southwest Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.sweststrategies.com/services",
+        "source_publisher": "Southwest Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The branding service lists logos and graphic design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4064b85af2a7e451699db2d555cc0ab491192e3151bf700b5bb074e27b2b00a7",
+      "claim": {
+        "directory_key": "directory:web:pilotstrat.com",
+        "firm_name": "Pilot Strategies Ltd., LLC",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://pilotstrat.com/services/",
+        "source_publisher": "Pilot Strategies Ltd., LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists government relations services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "40ccabc0a5846bceb516e9d3b811abaf6dbe44cb5ef4eb5b7c1686cebf9bb1e2",
+      "claim": {
+        "directory_key": "directory:web:cygn.al",
+        "firm_name": "Cygnal",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.cygn.al/services/",
+        "source_publisher": "Cygnal",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm identifies focus-group and other qualitative research offerings.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4190d6f68843201f3244157a216cd5f16543ab5b07319d181992957d30409008",
+      "claim": {
+        "directory_key": "directory:web:axialcommunications.com",
+        "firm_name": "Axial Media and Communications, LLC",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.axialcommunications.com/services-1",
+        "source_publisher": "Axial Media and Communications, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The agency describes producing video and graphic content.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "430c9099ce1caca2d1e42ea9aefcb7bb6d20eddade69d58441024fa84cebcc3b",
+      "claim": {
+        "directory_key": "directory:web:chartiersgroup.com",
+        "firm_name": "Chartiers Group",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.chartiersgroup.com/what-we-do",
+        "source_publisher": "Chartiers Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "Event planning and management services are listed.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "433708ebc17c95e2f74c261a3086633b1892cdd8d6079f27b74694a6395fda8c",
+      "claim": {
+        "directory_key": "directory:web:veritasadvisor.com",
+        "firm_name": "Veritas Advisors, LLP",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.veritasadvisor.com/",
+        "source_publisher": "Veritas Advisors, LLP",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes its Idaho public policy and government relations practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "44db649e5419acaff9d01d00dac8f07b8c9fa7c358194697d332c927fedeaa8a",
+      "claim": {
+        "directory_key": "directory:web:confluence-strategies.com",
+        "firm_name": "Confluence Strategies, Inc.",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.confluence-strategies.com/services",
+        "source_publisher": "Confluence Strategies, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists lobbying and government affairs advisory services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4583c0adfe6c096a11189feee6630773008e355f0c0bdf045331f198bdbb3d92",
+      "claim": {
+        "directory_key": "directory:web:axialcommunications.com",
+        "firm_name": "Axial Media and Communications, LLC",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.axialcommunications.com/services-1",
+        "source_publisher": "Axial Media and Communications, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public relations and crisis communication services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "480ede408254e04dfe01c4f934e15d4821143b94acae06d34f9e95da41bded1d",
+      "claim": {
+        "directory_key": "directory:web:chartiersgroup.com",
+        "firm_name": "Chartiers Group",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.chartiersgroup.com/what-we-do",
+        "source_publisher": "Chartiers Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The list of services includes direct mail.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4b2834122eb008af2cc382aafc69c47f6386868063178178da2f38e453ee30c9",
+      "claim": {
+        "directory_key": "directory:web:edgecommunicationsllc.com",
+        "firm_name": "EDGE Communications, LLC",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://edgecommunicationsllc.com/",
+        "source_publisher": "EDGE Communications, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists corporate public affairs.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4fd6d2ed4f57f7e909906759bc8a1be8e68735e2c11207957a5029f77fe17920",
+      "claim": {
+        "directory_key": "directory:web:dennehybouley.com",
+        "firm_name": "Dennehy & Bouley",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.dennehybouley.com/what-we-do",
+        "source_publisher": "Dennehy & Bouley",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company offers public relations and communications consulting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "51f3799e4258cac748070ef19ac190546d9599f88433563952d7dfbd46ec4688",
+      "claim": {
+        "directory_key": "directory:web:gqrr.com",
+        "firm_name": "GQR",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.gqrr.com/about-us/",
+        "source_publisher": "GQR",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists focus-group research among its services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "55e35065e21b454f029c0637184a5f1352a72727f3240210eef6809b3fd89fdb",
+      "claim": {
+        "directory_key": "directory:web:clearpointpa.com",
+        "firm_name": "Clear Point Communications",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.clearpointpa.com/services",
+        "source_publisher": "Clear Point Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes offering digital media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "56167d554eaedd5dda383349e225a617cc93e16c64f31e40131285c1c8f346dc",
+      "claim": {
+        "directory_key": "directory:web:amautapublicaffairs.com",
+        "firm_name": "AMAUTA Public Affairs",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.amautapublicaffairs.com/services-3",
+        "source_publisher": "AMAUTA Public Affairs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company includes opinion research in its service offerings.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "56f219e07ad79a5a303cf6a67ddde560846ddc9c9879d90b06049699e5a3268d",
+      "claim": {
+        "directory_key": "directory:web:sweststrategies.com",
+        "firm_name": "Southwest Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.sweststrategies.com/services",
+        "source_publisher": "Southwest Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists website design and maintenance.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5711aaf661c542d396cfd99f915fc775ed743e957fff9cd178edfdb67f604d7d",
+      "claim": {
+        "directory_key": "directory:web:hughesandcronin.com",
+        "firm_name": "Hughes & Cronin Public Affairs Strategies, Inc.",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://hughesandcronin.com/hc-services/",
+        "source_publisher": "Hughes & Cronin Public Affairs Strategies, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists registration and filing support under state lobbying rules.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5ea88719c36e04fab5d0a8d8049b67c9878336e18e18a861ac7a7161ee9ac215",
+      "claim": {
+        "directory_key": "directory:web:ballotandbridge.com",
+        "firm_name": "Ballot & Bridge",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://ballotandbridge.com/",
+        "source_publisher": "Ballot & Bridge",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists public affairs communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5f9a618f8371e5e07a00b3eab100e8794bde20f2b959c471c2bbbd9617b3f232",
+      "claim": {
+        "directory_key": "directory:web:amautapublicaffairs.com",
+        "firm_name": "AMAUTA Public Affairs",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.amautapublicaffairs.com/services-3",
+        "source_publisher": "AMAUTA Public Affairs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service list includes building websites and managing social media.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "65cbe2c1a9be47cd3a74079bad55372f47c655a5b517f0f0027d005c80e75cac",
+      "claim": {
+        "directory_key": "directory:web:pilotstrat.com",
+        "firm_name": "Pilot Strategies Ltd., LLC",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://pilotstrat.com/services/",
+        "source_publisher": "Pilot Strategies Ltd., LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes crisis communications and media relations support.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6cb071feffb8c9ddde29293ddcab755e69ff79cdae3089dad1d3b2b0393c0a72",
+      "claim": {
+        "directory_key": "directory:web:edgecommunicationsllc.com",
+        "firm_name": "EDGE Communications, LLC",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://edgecommunicationsllc.com/",
+        "source_publisher": "EDGE Communications, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes its public relations and crisis communications practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "73da87661bb3f56834cb64a02311b1e85415736f5f37db5a1f3c7238dd265214",
+      "claim": {
+        "directory_key": "directory:web:bellevuestrategies.com",
+        "firm_name": "Bellevue Strategies",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.bellevuestrategies.com/services",
+        "source_publisher": "Bellevue Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes city and state government relations services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "797709dcf70c0136f3035feb00ecfd0c42cc801146426a145dbfd91f2073dc26",
+      "claim": {
+        "directory_key": "directory:web:apparatusgbc.com",
+        "firm_name": "Apparatus GBC",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.apparatusgbc.com/about",
+        "source_publisher": "Apparatus GBC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes providing public affairs consulting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7a3c30e2f781a97326faa8374bde909652f6b2ed438f9ce1182d90ea68c2c19a",
+      "claim": {
+        "directory_key": "directory:web:bluejstrategy.com",
+        "firm_name": "Blue Jay Strategic Consulting Group",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.bluejstrategy.com/services",
+        "source_publisher": "Blue Jay Strategic Consulting Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service page identifies legislative affairs.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7ae11dcb5319e1e7507cf88e36f7c11eb71b30d6dd89bcbde4b7dd049a12a3fe",
+      "claim": {
+        "directory_key": "directory:web:capenconsulting.com",
+        "firm_name": "Capen Consulting",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.capenconsulting.com/",
+        "source_publisher": "Capen Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "Public affairs is listed among the agency services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7b21d3a0afe854500dc73440bd1e7cf005da4f2e871212026d469c9981b4908e",
+      "claim": {
+        "directory_key": "directory:web:dennehybouley.com",
+        "firm_name": "Dennehy & Bouley",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.dennehybouley.com/what-we-do",
+        "source_publisher": "Dennehy & Bouley",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm identifies lobbying and government procurement consulting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7f0018960ddeee04817c00227d378ab69cba9a46530a2680688ac98a01ff2c32",
+      "claim": {
+        "directory_key": "directory:web:calvertstreet.com",
+        "firm_name": "Calvert Street Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://calvertstreet.com/services",
+        "source_publisher": "Calvert Street Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "Public relations is listed among the services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "85cbb573270496c9313f09e05979b8864bcd600866cb2eb84ded7f614ce3a92c",
+      "claim": {
+        "directory_key": "directory:web:thompsonandassociatesllc.com",
+        "firm_name": "Thompson & Associates, LLC",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://thompsonandassociatesllc.com/services/",
+        "source_publisher": "Thompson & Associates, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists government relations and consulting on state regulatory matters.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "86550133fdf9c845be02509ee90bdeaceb771d57a3b99563602936bc3ea2da2f",
+      "claim": {
+        "directory_key": "directory:web:connectivestrategies.com",
+        "firm_name": "Connective Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.connectivestrategies.com/",
+        "source_publisher": "Connective Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes itself as a public relations provider.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "87cb37226c60c54de1e2f0c93dd0fd0e3e539f78237524c21bc8d05580453f3f",
+      "claim": {
+        "directory_key": "directory:web:clearpointpa.com",
+        "firm_name": "Clear Point Communications",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.clearpointpa.com/services",
+        "source_publisher": "Clear Point Communications",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service roster covers crisis response and press relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "884a1d314d57f6478b0ef3609ca330f338215c28aaa6e61de12b93d23ecf4e41",
+      "claim": {
+        "directory_key": "directory:web:golnikstrategies.com",
+        "firm_name": "Golnik Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://golnikstrategies.com/services/",
+        "source_publisher": "Golnik Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm states that it offers public relations and communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "93e2618f220c20fe3c554141d6a499641f114b8e7a67e176103e3fb1b7f68eb4",
+      "claim": {
+        "directory_key": "directory:web:mclaughlinonline.com",
+        "firm_name": "McLaughlin & Associates",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://mclaughlinonline.com/services/",
+        "source_publisher": "McLaughlin & Associates",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes analysis of survey results.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9907780ef4f3a4eea738c351eec19eac87b45aec504db5cada83b51b914a5930",
+      "claim": {
+        "directory_key": "directory:web:axialcommunications.com",
+        "firm_name": "Axial Media and Communications, LLC",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.axialcommunications.com/services-1",
+        "source_publisher": "Axial Media and Communications, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists creation of direct mail materials.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a6e977cbdf906ddb653461b78674c46e7ef567f638d8ec971ac5f68614f3bfb4",
+      "claim": {
+        "directory_key": "directory:web:amautapublicaffairs.com",
+        "firm_name": "AMAUTA Public Affairs",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.amautapublicaffairs.com/services-3",
+        "source_publisher": "AMAUTA Public Affairs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The branding and marketing section lists mail services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a9025d01be255c9652ddf6829c934425f2459dde030cbc777d47484abb22fb34",
+      "claim": {
+        "directory_key": "directory:web:noblepredictiveinsights.com",
+        "firm_name": "Noble Predictive Insights",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://www.noblepredictiveinsights.com/about",
+        "source_publisher": "Noble Predictive Insights",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes data analytics as part of its research practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "aa1112cfb46a646e11923fead8db13daed0faac68868ac37b67936b5bb992bb7",
+      "claim": {
+        "directory_key": "directory:web:capitolconsultingct.com",
+        "firm_name": "Capitol Consulting LLC",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://capitolconsultingct.com/",
+        "source_publisher": "Capitol Consulting LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company identifies legislative and executive branch government relations services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "aa3095700b243e0fac5dee879a70ebadce5d5f56ae4de4195c530bb479663fae",
+      "claim": {
+        "directory_key": "directory:web:capenconsulting.com",
+        "firm_name": "Capen Consulting",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.capenconsulting.com/",
+        "source_publisher": "Capen Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists public relations and communications.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ab9aa21f1e77ad9dd9436cb66be4ed5cb96c99e53ed022d2766ac9587c52309d",
+      "claim": {
+        "directory_key": "directory:web:pilotstrat.com",
+        "firm_name": "Pilot Strategies Ltd., LLC",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://pilotstrat.com/services/",
+        "source_publisher": "Pilot Strategies Ltd., LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service list includes budget and calendar oversight and vendor coordination.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b1321371dbf778a8de6b5efabb41183f95f70cfac1969c1c024477c2823a29e0",
+      "claim": {
+        "directory_key": "directory:web:haystaqdna.com",
+        "firm_name": "Haystaq",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://haystaqdna.com/commercial-overview/",
+        "source_publisher": "Haystaq",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The commercial-service page identifies data analysis consulting and presentation of analytical findings.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b472b520eaf80edebdf8b6718e4030084c449db84c3a0338439e62842c5122aa",
+      "claim": {
+        "directory_key": "directory:web:commonwealthalliances.com",
+        "firm_name": "Commonwealth Alliances",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://commonwealthalliances.com/services",
+        "source_publisher": "Commonwealth Alliances",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists government affairs consulting and lobbying.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b59564f1488f0ef99daa7246d3ab1e143b22e96c531859bb7ee6ce6c338249e1",
+      "claim": {
+        "directory_key": "directory:web:cygn.al",
+        "firm_name": "Cygnal",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.cygn.al/our-story/",
+        "source_publisher": "Cygnal",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes its current offerings as including polling and survey research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b6035cd32a4de4f1f2b45e68c85695bebff6f0ca338ceae8c94dadc9911feb6f",
+      "claim": {
+        "directory_key": "directory:web:mclaughlinonline.com",
+        "firm_name": "McLaughlin & Associates",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://mclaughlinonline.com/services/research-products/",
+        "source_publisher": "McLaughlin & Associates",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The research product list includes focus groups and individual interviews.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b7bb8c73277fdaaa72349dde225eee9a7bf984cdad14550012189512ea5729ef",
+      "claim": {
+        "directory_key": "directory:web:hughesandcronin.com",
+        "firm_name": "Hughes & Cronin Public Affairs Strategies, Inc.",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://hughesandcronin.com/hc-services/",
+        "source_publisher": "Hughes & Cronin Public Affairs Strategies, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service menu includes government relations and procurement consulting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "bbcdf0868f36bc647868c34ae68496b0137148e8ee960a2be7832d868ec98770",
+      "claim": {
+        "directory_key": "directory:web:capenconsulting.com",
+        "firm_name": "Capen Consulting",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.capenconsulting.com/",
+        "source_publisher": "Capen Consulting",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service overview lists direct mail without an independent quality or award assessment.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c04f5185241062609483d0a62b28f3f6a6ebd32dd1eb49e629c9ffdef4ad4478",
+      "claim": {
+        "directory_key": "directory:web:madisonstrategiesllc.com",
+        "firm_name": "Madison Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.madisonstrategiesllc.com/services/",
+        "source_publisher": "Madison Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes public relations work for organizations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c399f2edc2ede968b9695d42f5857cf91dbae9567dd0688c46a88bc94182f68a",
+      "claim": {
+        "directory_key": "directory:web:madisonstrategiesllc.com",
+        "firm_name": "Madison Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.madisonstrategiesllc.com/services/",
+        "source_publisher": "Madison Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company describes web presence and digital media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c59470034f0541240ee09c9703945568c9c100da81e39dcdadacf6a793cd739c",
+      "claim": {
+        "directory_key": "directory:web:amautapublicaffairs.com",
+        "firm_name": "AMAUTA Public Affairs",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.amautapublicaffairs.com/services-3",
+        "source_publisher": "AMAUTA Public Affairs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists plan administration and event coordination.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c5d1b42f0ab7a508252ca8e521151062cd9d292d3bd62d75cc454aeb2fab90fc",
+      "claim": {
+        "directory_key": "directory:web:thebatchco.com",
+        "firm_name": "The Batchelder Company",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://thebatchco.com/",
+        "source_publisher": "The Batchelder Company",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm identifies Ohio government affairs and lobbying services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c963fac1261d5e8b0c74179b576633520952717f660109b5a7d9b2946efd6770",
+      "claim": {
+        "directory_key": "directory:web:amautapublicaffairs.com",
+        "firm_name": "AMAUTA Public Affairs",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.amautapublicaffairs.com/services-3",
+        "source_publisher": "AMAUTA Public Affairs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers press relations and media training.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c976ded956984e80006764f7fcaf068d1a6074b68c1ff5d3d591a17398846c9d",
+      "claim": {
+        "directory_key": "directory:web:gqrr.com",
+        "firm_name": "GQR",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://www.gqrr.com/about-us/",
+        "source_publisher": "GQR",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company states that it provides analytical data services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c9e968bea3433755327777387729a3077f2678cbade126082645368a589d52bd",
+      "claim": {
+        "directory_key": "directory:web:confluence-strategies.com",
+        "firm_name": "Confluence Strategies, Inc.",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://www.confluence-strategies.com/services",
+        "source_publisher": "Confluence Strategies, Inc.",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company presents compliance as a separate service area. No specific certification is claimed.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "cb3bc81a63fb296ce712a759243555937578aac48c89d1820c0945b994b8f4fe",
+      "claim": {
+        "directory_key": "directory:web:golnikstrategies.com",
+        "firm_name": "Golnik Strategies",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://golnikstrategies.com/services/",
+        "source_publisher": "Golnik Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes governmental relations work.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "cf46fc409468852ce9811180cc778f4dc6f4011cd8a55e0d9d7ae19ac5995e9c",
+      "claim": {
+        "directory_key": "directory:web:ballotandbridge.com",
+        "firm_name": "Ballot & Bridge",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://ballotandbridge.com/",
+        "source_publisher": "Ballot & Bridge",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists regulatory permitting and compliance guidance for private sector clients.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d53331c1b1b587c5c6ab201610cbdbb64dcaf68e10ff7661e61b79bf0e1b24c9",
+      "claim": {
+        "directory_key": "directory:web:amplifypublicaffairs.com",
+        "firm_name": "Amplify Public Affairs",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.amplifypublicaffairs.com/",
+        "source_publisher": "Amplify Public Affairs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company identifies public affairs as its client service practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d74570f76c679508033dc6b34fed28cf0726a6eb1246c4a7c8f39ec762774b80",
+      "claim": {
+        "directory_key": "directory:web:connectivestrategies.com",
+        "firm_name": "Connective Strategies",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.connectivestrategies.com/services",
+        "source_publisher": "Connective Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service page lists government relations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ddd3982bbafb1a3a586db99463347bd9f36f5cc9aabc020da3847aba67feef3b",
+      "claim": {
+        "directory_key": "directory:web:lawsonstrategies.com",
+        "firm_name": "Lawson Strategies",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://lawsonstrategies.com/",
+        "source_publisher": "Lawson Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes government relations as a client service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e04da2e9275289d275b0a44d5ca1c2f06893468c251db32567368c7446c54e1d",
+      "claim": {
+        "directory_key": "directory:web:noblepredictiveinsights.com",
+        "firm_name": "Noble Predictive Insights",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.noblepredictiveinsights.com/services",
+        "source_publisher": "Noble Predictive Insights",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists market research and opinion polling studies.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e24c285c8e8b8067dd512373d4328ca5351561d8324ddbb1f8f9a975845441f9",
+      "claim": {
+        "directory_key": "directory:web:amautapublicaffairs.com",
+        "firm_name": "AMAUTA Public Affairs",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.amautapublicaffairs.com/services-3",
+        "source_publisher": "AMAUTA Public Affairs",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm offers content creation and design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e25aeb541570a4d6b8c5e13e6a93df4d196a6712c1e1a747b2c4476166fdbebc",
+      "claim": {
+        "directory_key": "directory:web:benchmark-strategies.com",
+        "firm_name": "Benchmark Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.benchmark-strategies.com/practice-areas/",
+        "source_publisher": "Benchmark Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The practice list includes public relations and media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e2bf95e90fb0ffbabc727138735a177a6646021cd1ca109174fed77ea169d0b9",
+      "claim": {
+        "directory_key": "directory:web:mclaughlinonline.com",
+        "firm_name": "McLaughlin & Associates",
+        "kind": "service",
+        "value": "research_methodology",
+        "source_kind": "firm_published",
+        "source_url": "https://mclaughlinonline.com/services/",
+        "source_publisher": "McLaughlin & Associates",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes questionnaire development.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e716abed1fb3d09343d5700e98818540f8a5cce6025081180e8fe8b1e724cf17",
+      "claim": {
+        "directory_key": "directory:web:govstrategies.com",
+        "firm_name": "Government Strategies Group",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.govstrategies.com/what-we-do/",
+        "source_publisher": "Government Strategies Group",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes state and local government relations services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ee29d463eb55609fa7a1d768976b334957729c347c506d815db30671759d6a2f",
+      "claim": {
+        "directory_key": "directory:web:ragnarresearch.com",
+        "firm_name": "Ragnar Research",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://ragnarresearch.com/corporate",
+        "source_publisher": "Ragnar Research",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm describes conducting focus groups online or in person.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f549ab53c3eb8dadae571ea1110b9fedf0e4f7adebc9d6d27b3cb067a2edb03c",
+      "claim": {
+        "directory_key": "directory:web:axialcommunications.com",
+        "firm_name": "Axial Media and Communications, LLC",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.axialcommunications.com/services-1",
+        "source_publisher": "Axial Media and Communications, LLC",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The service page identifies digital and social media work.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f93073c243b6f9307c05b913a0df5f8abdae31e696c38e93d67fe56ba193e66e",
+      "claim": {
+        "directory_key": "directory:web:ragnarresearch.com",
+        "firm_name": "Ragnar Research",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://ragnarresearch.com/corporate",
+        "source_publisher": "Ragnar Research",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The research service description lists surveys.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fc8f1c001bdca594b56d44ee6b37e3315b1ede84c38fb6ec230955e6d63bfdc7",
+      "claim": {
+        "directory_key": "directory:web:edgewater-strategies.com",
+        "firm_name": "Edgewater Strategies",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.edgewater-strategies.com/services",
+        "source_publisher": "Edgewater Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The company lists public affairs as a service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fcec42a069f5b110b86528b14da68bcafba4c11d809e35c7b91da35d58142019",
+      "claim": {
+        "directory_key": "directory:web:benchmark-strategies.com",
+        "firm_name": "Benchmark Strategies",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.benchmark-strategies.com/practice-areas/",
+        "source_publisher": "Benchmark Strategies",
+        "source_observed_on": "2026-12-26",
+        "evidence_summary": "The firm lists state and municipal lobbying and monitoring legislation.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-26",
+      "reviewer": "mark stephens"
     }
   ],
-  "content_sha256": "6176877a0563f1abf70f402d3cca72b5371fa54b0ed0f04bb5311c8ca4532a66"
+  "content_sha256": "6257eed8b53c70069465693177c88c2ab4e0d7fa1a85c0e7490b2289ccd9b1db"
 }
