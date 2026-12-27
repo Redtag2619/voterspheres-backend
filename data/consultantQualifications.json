@@ -10268,7 +10268,1911 @@
       },
       "reviewed_on": "2026-12-27",
       "reviewer": "mark stephens"
+    },
+    {
+      "id": "0032e5f39bd56d1849f27b0bccf6e5c03071c20372d72b287b04fd4c420e57a3",
+      "claim": {
+        "directory_key": "directory:web:rainmakersdc.com",
+        "firm_name": "Rainmakers Strategy & Policy",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.rainmakersdc.com/services-offered",
+        "source_publisher": "Rainmakers Strategy & Policy",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists branding design, photography and video services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "02fcc0d130e7f47cc4831c25ec9e5c6e687b84bf256ad0459c0d05a8753475fc",
+      "claim": {
+        "directory_key": "directory:web:amoahconsulting.com",
+        "firm_name": "Amoah Consulting Group",
+        "kind": "service",
+        "value": "fundraising_administration",
+        "source_kind": "firm_published",
+        "source_url": "https://amoahconsulting.com/",
+        "source_publisher": "Amoah Consulting Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes a fundraising operations service that tracks pledged and received contributions; it expressly excludes treasurer and compliance filing.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "03d4d4db562757c88cced9f23fd97955a1e536ff59f7e9180e10a0888511f889",
+      "claim": {
+        "directory_key": "directory:web:theresolute.group",
+        "firm_name": "The Resolute Group",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://theresolute.group/",
+        "source_publisher": "The Resolute Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists survey research.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0923363abf7cb2f13a7e255b84727282b387ad16b9df9551619e5c56c16fcbdf",
+      "claim": {
+        "directory_key": "directory:web:rainmakersdc.com",
+        "firm_name": "Rainmakers Strategy & Policy",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://www.rainmakersdc.com/services-offered",
+        "source_publisher": "Rainmakers Strategy & Policy",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists campaign finance compliance, treasury and accounting services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0946a20c2b7898241259dd1afa8079abad61b9fb4e1e154a69cdc91c16e1416d",
+      "claim": {
+        "directory_key": "directory:web:parrisburgisllc.com",
+        "firm_name": "Parris & Burgis LLC",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://parrisburgisllc.com/",
+        "source_publisher": "Parris & Burgis LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists communications strategy among its consulting services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "09fbc9f31b2a63722a3048afbcfcaa6e5fcb4aac5c9cd87c1445682240b3023c",
+      "claim": {
+        "directory_key": "directory:web:altheastrategy.com",
+        "firm_name": "Althea",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.altheastrategy.com/",
+        "source_publisher": "Althea",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists engagement with policymakers among the areas in which it provides assistance.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0a6e32e0b13b0e5cf06c6003986c29908c3888c9ccfc8890a0977752ccdd66bc",
+      "claim": {
+        "directory_key": "directory:web:intellz.com",
+        "firm_name": "Intellz",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.intellz.com/",
+        "source_publisher": "Intellz",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists in-house video production.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0ae09c3d60211cbb3943421d8748e8c3a0ee5615ae1ae54fd6a9251bf4b8d976",
+      "claim": {
+        "directory_key": "directory:web:gobigmediainc.com",
+        "firm_name": "Go BIG Media, Inc.",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://www.gobigmediainc.com/media",
+        "source_publisher": "Go BIG Media, Inc.",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes media monitoring and analysis of media activity.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0cbbabc408f71e28c6393e991eb3abf3c9c2a4230219a72d3e170208b36213fc",
+      "claim": {
+        "directory_key": "directory:web:pegasusstrategies.com",
+        "firm_name": "Pegasus Strategies",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.pegasusstrategies.com/",
+        "source_publisher": "Pegasus Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists polling services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0ec07cd56b1a7d8fbcbd30b028ed6aa0729b79d4086031dadf316669bfdbf857",
+      "claim": {
+        "directory_key": "directory:web:compassadvocacy.com",
+        "firm_name": "Compass Public Relations",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.compassadvocacy.com/public-relations/",
+        "source_publisher": "Compass Public Relations",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The Compass Public Relations practice offers digital and social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "0fd8b7a7fc115c184e1b932f55c9568b9259e7804b31c5080eb2ff3606bc0238",
+      "claim": {
+        "directory_key": "directory:web:crossroadscampaigns.com",
+        "firm_name": "Crossroads Campaigns",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.crossroadscampaigns.com/",
+        "source_publisher": "Crossroads Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes website development and technology integration services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "10e1a68a731e0ca7bf3ede872729364a053d98ad50996658d7e3d914882c6499",
+      "claim": {
+        "directory_key": "directory:web:resultrefinery.com",
+        "firm_name": "Result Refinery",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.resultrefinery.com/",
+        "source_publisher": "Result Refinery",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes a public affairs and advocacy practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "123347ee4cb98421238320645b815cb56f74abe143ea2195589062521dc0840b",
+      "claim": {
+        "directory_key": "directory:web:lgcampaigns.com",
+        "firm_name": "LG Campaigns",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.lgcampaigns.com/",
+        "source_publisher": "LG Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes management of large projects.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "16cee9fedf4a718af4a95d8ec6d63f242b425e2e1a8acf15afebfa923cd295a5",
+      "claim": {
+        "directory_key": "directory:web:reformationstrategies.com",
+        "firm_name": "Reformation Strategies",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.reformationstrategies.com/services",
+        "source_publisher": "Reformation Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes campaign planning and execution support.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1b6910008b2a13405411212ccafbafb0e8cdbef0969a901ce4d586e4feec4d24",
+      "claim": {
+        "directory_key": "directory:web:jamestownassociates.com",
+        "firm_name": "Jamestown Associates",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.jamestownassociates.com/storytelling",
+        "source_publisher": "Jamestown Associates",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes video editing and postproduction services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1d76506c6ff4de991979431cd1d792df95c826e02915660635fc6d1667c3fae9",
+      "claim": {
+        "directory_key": "directory:web:consultblueprint.com",
+        "firm_name": "Blueprint Consulting LLC",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.consultblueprint.com/team",
+        "source_publisher": "Blueprint Consulting LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm introduction lists digital advertisement design as an in-house service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "1e87bfab67c9b54e1a5a8a57779345babaa03bf85da7cc435b2c4ba6fb097baa",
+      "claim": {
+        "directory_key": "directory:web:brightsparkstrategies.com",
+        "firm_name": "Bright Spark Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.brightsparkstrategies.com/work",
+        "source_publisher": "Bright Spark Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists public relations and media relations services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "205748505e29453b3770925bcb1f9818c93cae0fc26b06683d2a0d5bef3626fd",
+      "claim": {
+        "directory_key": "directory:web:astrategicmove.com",
+        "firm_name": "Strategic Resources & Consulting",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://astrategicmove.com/",
+        "source_publisher": "Strategic Resources & Consulting",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists government relations services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "20f5484c6421306feb0551af7913a2a7d89601c771254b22a378b60e3bbf1a4d",
+      "claim": {
+        "directory_key": "directory:web:friends-everywhere.com",
+        "firm_name": "Friends Everywhere",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.friends-everywhere.com/services",
+        "source_publisher": "Friends Everywhere",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists speechwriting and opinion-piece writing services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "21a0826a2fafae8d1f335f6afe9ec578b7eff3727cd2948e30d787036ee373b7",
+      "claim": {
+        "directory_key": "directory:web:mothershipstrategies.com",
+        "firm_name": "Mothership Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://mothershipstrategies.com/",
+        "source_publisher": "Mothership Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes online fundraising programs delivered through email and text messaging services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "230f9faf19afed1ff1770c4f107e8f8957d2e89478c13b6aa3f8d8b210063e46",
+      "claim": {
+        "directory_key": "directory:web:pwlobby.com",
+        "firm_name": "Pac/West Public Affairs",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://pwlobby.com/our-services/government-affairs-lobbying/",
+        "source_publisher": "Pac/West Public Affairs",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The Pac/West Public Affairs practice describes lobbying and government affairs services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "23373b64b53877e587a38dfd026ba30008c4698d834757c8dab8ef4774ebf61f",
+      "claim": {
+        "directory_key": "directory:web:trifectacampaigns.org",
+        "firm_name": "Trifecta Campaigns",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://trifectacampaigns.org/",
+        "source_publisher": "Trifecta Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes execution of direct mail programs.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "24cde0eece91963154daae2fc3d1707057f9b18a460c18d7d43439f0f6ea3a29",
+      "claim": {
+        "directory_key": "directory:web:mopoliticalconsulting.com",
+        "firm_name": "MO Political Consulting",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.mopoliticalconsulting.com/what-we-do",
+        "source_publisher": "MO Political Consulting",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists media and communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "26469082da05f82825f0907c72dbbdb0a95e9b40cfe83a37d3e61e2da98e7609",
+      "claim": {
+        "directory_key": "directory:web:zeroweeksolutions.com",
+        "firm_name": "Zero Week Solutions",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.zeroweeksolutions.com/what-we-do",
+        "source_publisher": "Zero Week Solutions",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes development and management of field programs and campaign operations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "271f01fb2134d175fd690743947b61d5a275ff8a4eeec3a7ea394ae5cb2da37e",
+      "claim": {
+        "directory_key": "directory:web:coefficient.org",
+        "firm_name": "co/efficient",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://coefficient.org/wp-content/uploads/2024/07/Campaign-Services.pdf",
+        "source_publisher": "co/efficient",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes interactive research reports and dashboards.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "28aea5a38e1e9ce2f04ea5fcf31cc917224155c9db1fee01cf8b3ff3f95c3323",
+      "claim": {
+        "directory_key": "directory:web:reformationstrategies.com",
+        "firm_name": "Reformation Strategies",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.reformationstrategies.com/services",
+        "source_publisher": "Reformation Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists strategic communications and message development.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "2c3c04797d0922dd8f6863816974e45b53543bee4361f7a93840d37db3fc9c3c",
+      "claim": {
+        "directory_key": "directory:web:mopoliticalconsulting.com",
+        "firm_name": "MO Political Consulting",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.mopoliticalconsulting.com/what-we-do",
+        "source_publisher": "MO Political Consulting",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists event and campaign planning services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "2c8b6e0f153297b23a5c7467c804c22ffb143be105d2a88fda94b1e65a948002",
+      "claim": {
+        "directory_key": "directory:web:poolhouse.com",
+        "firm_name": "POOLHOUSE",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://poolhouse.com/political/",
+        "source_publisher": "POOLHOUSE",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes digital media buying services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "2cc6bb2015ff8fa2d7664fe92112ec35dd103511c5b8904baa350eb3519e2d8a",
+      "claim": {
+        "directory_key": "directory:web:impactstrategiesllc.org",
+        "firm_name": "Impact Strategies, LLC",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://impactstrategiesllc.org/",
+        "source_publisher": "Impact Strategies, LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists copywriting and interview preparation among its capabilities.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "2d62b8d18845a70b86959fb568e4a1b1ebd2aea0451be59e2e8f67d592ce6bca",
+      "claim": {
+        "directory_key": "directory:web:gothamcampaigns.com",
+        "firm_name": "Gotham Campaigns",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://gothamcampaigns.com/what-we-do/",
+        "source_publisher": "Gotham Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists data analytics services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "2e85573fb86284dfc38d462a496c0e6d71aa98b50230a04c0205d29ca68fc69c",
+      "claim": {
+        "directory_key": "directory:web:alcancemg.com",
+        "firm_name": "Alcance Media Group",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://alcancemg.com/advertising/",
+        "source_publisher": "Alcance Media Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm offers digital advertising and marketing services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "377c8bfacb75cbcdeb741fdb53427198510f928100ddef5eda934d172853943a",
+      "claim": {
+        "directory_key": "directory:web:rainmakersdc.com",
+        "firm_name": "Rainmakers Strategy & Policy",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.rainmakersdc.com/services-offered",
+        "source_publisher": "Rainmakers Strategy & Policy",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists mail house services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "390e5c7b77fc7a326ddd7490810da51e6cda3f1db4f1ba88b7aa54e84da3760a",
+      "claim": {
+        "directory_key": "directory:web:electionimpactgroup.com",
+        "firm_name": "Election Impact Group",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.electionimpactgroup.com/",
+        "source_publisher": "Election Impact Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm offers day-to-day campaign management services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "3a8d7d6bc6f3d3a45a6886017e313cdd5ee45a142b3ee2e72c6475a5fb0aaebd",
+      "claim": {
+        "directory_key": "directory:web:sunrisecampaignstrategy.com",
+        "firm_name": "Sunrise Campaign Strategy LLC",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://sunrisecampaignstrategy.com/business-marketing",
+        "source_publisher": "Sunrise Campaign Strategy LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes website and social media management services in its business marketing offering.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "3fd30914c8d073562e4a0271f98dd2b3f9ffc513baacc709317fd3c1dcaf6ff6",
+      "claim": {
+        "directory_key": "directory:web:prodigyconsultinggroupllc.org",
+        "firm_name": "Prodigy Consulting Group, LLC",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.prodigyconsultinggroupllc.org/services",
+        "source_publisher": "Prodigy Consulting Group, LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm offers website creation and management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "41712e39996f699df92239a56bafd0fe13773357f47a34832e9b3bc6341a89a0",
+      "claim": {
+        "directory_key": "directory:web:vipiconsulting.com",
+        "firm_name": "VIPI Consulting",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.vipiconsulting.com/services",
+        "source_publisher": "VIPI Consulting",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists direct mail services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "417be125f0588fc90eea105547c92ee8997c50b86bff2870027f106ba243eab2",
+      "claim": {
+        "directory_key": "directory:web:prodigyconsultinggroupllc.org",
+        "firm_name": "Prodigy Consulting Group, LLC",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.prodigyconsultinggroupllc.org/services",
+        "source_publisher": "Prodigy Consulting Group, LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes logo design by its graphic design team.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "437ecfad2f31a0c1c06c09a22128fdb28764a6eb8ce115488b9d5a366d4934ca",
+      "claim": {
+        "directory_key": "directory:web:intellz.com",
+        "firm_name": "Intellz",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.intellz.com/",
+        "source_publisher": "Intellz",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes communications and rapid-response work.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "44366582db2d7f6e0ef7b63bee4efd722246d3ba036e4660f4f41f163ced2b7f",
+      "claim": {
+        "directory_key": "directory:web:pegasusstrategies.com",
+        "firm_name": "Pegasus Strategies",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.pegasusstrategies.com/",
+        "source_publisher": "Pegasus Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists full-service campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4502847c6a553806aac7edb34f85ffd448dd12f998c59ffb563e71b8ead4e6f0",
+      "claim": {
+        "directory_key": "directory:web:rainmakersdc.com",
+        "firm_name": "Rainmakers Strategy & Policy",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.rainmakersdc.com/services-offered",
+        "source_publisher": "Rainmakers Strategy & Policy",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists polling services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "47a143e11d9a6ab68b9eef5df955fe3c13600ff0decea7487ba532d7e4326981",
+      "claim": {
+        "directory_key": "directory:web:sunrisecampaignstrategy.com",
+        "firm_name": "Sunrise Campaign Strategy LLC",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://sunrisecampaignstrategy.com/business-marketing",
+        "source_publisher": "Sunrise Campaign Strategy LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The business marketing offering includes logo and graphic design services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "47b930aa65967dc6addb88d4529784097e277e33e88d4d39c34fa3e56ff4352a",
+      "claim": {
+        "directory_key": "directory:web:lstrategies.org",
+        "firm_name": "L-Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://lstrategies.org/",
+        "source_publisher": "L-Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists web services and digital media among its offered services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4a523683076ada57d33224ba9f95dd22d7a44835a407c4103561d7a2ac5bac9d",
+      "claim": {
+        "directory_key": "directory:web:theresolute.group",
+        "firm_name": "The Resolute Group",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://theresolute.group/",
+        "source_publisher": "The Resolute Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists public affairs services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4d3a004700a6becda877c85ae7d3f8cc55b29d5f1e40d87b828fcde05669f276",
+      "claim": {
+        "directory_key": "directory:web:poolhouse.com",
+        "firm_name": "POOLHOUSE",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://poolhouse.com/political/",
+        "source_publisher": "POOLHOUSE",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes writing, filming and editing advertisements.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4e451a2e55293ae579bc61596180c924796c5b8a50eb71a6d3e054fbf7526040",
+      "claim": {
+        "directory_key": "directory:web:tbhstrategies.com",
+        "firm_name": "TBH Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.tbhstrategies.com/small-business-marketing",
+        "source_publisher": "TBH Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists website development and social media management specifically in its small-business offering.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4ed84168043a5cf8a7c038b558e66542071ce3c81c4469a47fdfe68048ddff18",
+      "claim": {
+        "directory_key": "directory:web:pegasusstrategies.com",
+        "firm_name": "Pegasus Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.pegasusstrategies.com/",
+        "source_publisher": "Pegasus Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists digital services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "4f1cb4f0b2c0be4742954759d88e3fd8997458d855be74a9c8cdf7ce14001600",
+      "claim": {
+        "directory_key": "directory:web:rainmakersdc.com",
+        "firm_name": "Rainmakers Strategy & Policy",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.rainmakersdc.com/services-offered",
+        "source_publisher": "Rainmakers Strategy & Policy",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists campaign management services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5ace153bd07461da389564d47a822deb992bf7428a4a448f54c821db57373523",
+      "claim": {
+        "directory_key": "directory:web:greyeagleco.com",
+        "firm_name": "Grey Eagle Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.greyeagleco.com/services/direct-mail",
+        "source_publisher": "Grey Eagle Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The direct mail service describes copywriting and layout design.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "5f17d86f0523a1b9c0a43c16cd2a0f387afdb77f031f6ee6a4c2532a81e5b948",
+      "claim": {
+        "directory_key": "directory:web:theresolute.group",
+        "firm_name": "The Resolute Group",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://theresolute.group/",
+        "source_publisher": "The Resolute Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists crisis communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "61b66a5ebe16a43f5302def0a57eef4f1020e2b38f7e2a1d74d4bad95bb2e46f",
+      "claim": {
+        "directory_key": "directory:web:poolhouse.com",
+        "firm_name": "POOLHOUSE",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://poolhouse.com/political/",
+        "source_publisher": "POOLHOUSE",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes press and communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "66a6375d46edaa9a9b8d2035a3587356a61a59fdea2f1593ca08f5fc703ef520",
+      "claim": {
+        "directory_key": "directory:web:lstrategies.org",
+        "firm_name": "L-Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://lstrategies.org/",
+        "source_publisher": "L-Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists direct mail among its offered services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6a0bd739536e18bc7bbf311cded5a559cfb19d87e3d7cabba5133b29b145042d",
+      "claim": {
+        "directory_key": "directory:web:theresolute.group",
+        "firm_name": "The Resolute Group",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://theresolute.group/",
+        "source_publisher": "The Resolute Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists direct mail services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6aa14e30d0f28a5354869df3cc9d6d8b80848c81036918d344d7ca1c675e62f6",
+      "claim": {
+        "directory_key": "directory:web:ggrgov.com",
+        "firm_name": "Gmerek Government Relations, Inc.",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.ggrgov.com/",
+        "source_publisher": "Gmerek Government Relations, Inc.",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes government relations and advocacy services before Pennsylvania state government.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6aaa21a2695acdf6abfabbc14ea9845a2f5066d6fef469c1550b0269d2f70b3f",
+      "claim": {
+        "directory_key": "directory:web:rainmakersdc.com",
+        "firm_name": "Rainmakers Strategy & Policy",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.rainmakersdc.com/services-offered",
+        "source_publisher": "Rainmakers Strategy & Policy",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists government relations services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6c70632d4ec141b2a1b5a7c055eb1d2654cee408d615cc9c4f2a6a24af6e47c5",
+      "claim": {
+        "directory_key": "directory:web:gothamcampaigns.com",
+        "firm_name": "Gotham Campaigns",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://gothamcampaigns.com/what-we-do/",
+        "source_publisher": "Gotham Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes website and technology dashboard services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "6dca3f4cdb5fe0793dd0ee603c04c135da3c44d8bd0e64e84e5f03abd716fed3",
+      "claim": {
+        "directory_key": "directory:web:reformationstrategies.com",
+        "firm_name": "Reformation Strategies",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.reformationstrategies.com/services",
+        "source_publisher": "Reformation Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm offers social media management, search optimization and digital advertising.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "74fd7a23ce32c8a7d2032bd70039b08095150f620480f73218d41d7133a87ca7",
+      "claim": {
+        "directory_key": "directory:web:theresolute.group",
+        "firm_name": "The Resolute Group",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://theresolute.group/",
+        "source_publisher": "The Resolute Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists campaign management services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "766aaaed74e083f40c1fb8bc5302e0871dc0ccb23da842d1dde56710507acaa7",
+      "claim": {
+        "directory_key": "directory:web:trifectacampaigns.org",
+        "firm_name": "Trifecta Campaigns",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://trifectacampaigns.org/",
+        "source_publisher": "Trifecta Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes full-cycle campaign planning and operational oversight.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "794c368770bef0b7ccdd647bcf0956285d49c717baaeb26f1a674619d9569eff",
+      "claim": {
+        "directory_key": "directory:web:gothamcampaigns.com",
+        "firm_name": "Gotham Campaigns",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://gothamcampaigns.com/what-we-do/",
+        "source_publisher": "Gotham Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes operational planning and structured rollout support.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "79e4868da14de57e862e0d8a6dfc41bcc219f33ddc3db9b39c93473019749070",
+      "claim": {
+        "directory_key": "directory:web:intellz.com",
+        "firm_name": "Intellz",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.intellz.com/",
+        "source_publisher": "Intellz",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists polling services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7ac75a46d09d6d6d7e3416364dca49b71f45ef44224645cbc34b9189bb75f593",
+      "claim": {
+        "directory_key": "directory:web:sbdigital.com",
+        "firm_name": "SBDigital",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://sbdigital.com/",
+        "source_publisher": "SBDigital",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes logo and graphic design services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7d3688da6a9d0735530a586448d5dcce1c569b62b02016dc5b0b8300ec0c2401",
+      "claim": {
+        "directory_key": "directory:web:robertmorrisgroup.com",
+        "firm_name": "The Robert Morris Group",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://robertmorrisgroup.com/",
+        "source_publisher": "The Robert Morris Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists direct mail services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7d718f1eca1ad421660b433e94ecfe5f150ee2384a19add5f5bfcccbe1f9ebb1",
+      "claim": {
+        "directory_key": "directory:web:friends-everywhere.com",
+        "firm_name": "Friends Everywhere",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.friends-everywhere.com/services",
+        "source_publisher": "Friends Everywhere",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists setup and support for organizational email and workspace technology.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "8146e7cd269261e2a10de15190c22b938f2cb804f4ca6e4deb5d2ca4042db90d",
+      "claim": {
+        "directory_key": "directory:web:consultblueprint.com",
+        "firm_name": "Blueprint Consulting LLC",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.consultblueprint.com/team",
+        "source_publisher": "Blueprint Consulting LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm introduction lists in-house direct mail services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "82410a18cfb995704c55df1cf674f684ce7ba36e18ccaed89b249078a84f7c8f",
+      "claim": {
+        "directory_key": "directory:web:robertmorrisgroup.com",
+        "firm_name": "The Robert Morris Group",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://robertmorrisgroup.com/",
+        "source_publisher": "The Robert Morris Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists website and online presence services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "85b6d7912e1beb605fb1e219d96177861fb1201998d9e8878b347264b3e264c6",
+      "claim": {
+        "directory_key": "directory:web:telegraphadvisors.com",
+        "firm_name": "Telegraph Advisors",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://telegraphadvisors.com/",
+        "source_publisher": "Telegraph Advisors",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes lobbying and public affairs advisory services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "8c97cf22adfc4f719df0a80e031d3b3200c540218394e4a668b6b78828d80c69",
+      "claim": {
+        "directory_key": "directory:web:greyeagleco.com",
+        "firm_name": "Grey Eagle Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.greyeagleco.com/services/direct-mail",
+        "source_publisher": "Grey Eagle Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm offers a direct mail service.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "8f314d516ed2dda795e1c83b728b8e996ea4b1858a6b6924a77795a911fef981",
+      "claim": {
+        "directory_key": "directory:web:strategyinsightshq.com",
+        "firm_name": "Strategy Insights",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://strategyinsightshq.com/",
+        "source_publisher": "Strategy Insights",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists campaign management as a practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "8f9e3b934d60b4e8b255ef5a9fc048b5e4e4c08101a4ae447b0e67da6c5330ba",
+      "claim": {
+        "directory_key": "directory:web:trifectacampaigns.org",
+        "firm_name": "Trifecta Campaigns",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://trifectacampaigns.org/",
+        "source_publisher": "Trifecta Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists message development services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "91b78505187df66c5626eb965f6261d4ea3062927c9380ce65d408fe9e859990",
+      "claim": {
+        "directory_key": "directory:web:zeroweeksolutions.com",
+        "firm_name": "Zero Week Solutions",
+        "kind": "service",
+        "value": "data_analysis",
+        "source_kind": "firm_published",
+        "source_url": "https://www.zeroweeksolutions.com/what-we-do",
+        "source_publisher": "Zero Week Solutions",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes data quality checks, reporting, analysis and data visualization.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9306919c650b9ad7dca768935a555b21ead050d66b707c3a8862dc7a5be954f3",
+      "claim": {
+        "directory_key": "directory:web:theresolute.group",
+        "firm_name": "The Resolute Group",
+        "kind": "service",
+        "value": "qualitative_research",
+        "source_kind": "firm_published",
+        "source_url": "https://theresolute.group/",
+        "source_publisher": "The Resolute Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists focus group services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9445efc63e6642788afa97f68f09d45c9df409bee5767cee607035422aa1fe8e",
+      "claim": {
+        "directory_key": "directory:web:localcampaignpros.com",
+        "firm_name": "Local Campaign Pros",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.localcampaignpros.com/services/printing-services",
+        "source_publisher": "Local Campaign Pros",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes coordinating mail and printing services with production partners.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "97f142f01a291fda5ed6dc59330a93f55144747cc15dd58744cb30730eb335a4",
+      "claim": {
+        "directory_key": "directory:web:theresolute.group",
+        "firm_name": "The Resolute Group",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://theresolute.group/",
+        "source_publisher": "The Resolute Group",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists website design services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "99a5a9656666d7015ef285b60a8c553d2f6118e3984cde3c95eefd6cb8cd149f",
+      "claim": {
+        "directory_key": "directory:web:strategy77.com",
+        "firm_name": "Strategy 77",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.strategy77.com/about",
+        "source_publisher": "Strategy 77",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes a public affairs and advocacy advisory practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9b05cc436f47d6e8b73d94dfb955b13b2c71bc242b668fac2c25fc3fd75e3719",
+      "claim": {
+        "directory_key": "directory:web:princetonstrategies.com",
+        "firm_name": "Princeton Strategies",
+        "kind": "service",
+        "value": "administration_compliance",
+        "source_kind": "firm_published",
+        "source_url": "https://www.princetonstrategies.com/compliance",
+        "source_publisher": "Princeton Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes financial reporting and campaign finance compliance support; independent compliance is not certified.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9bdbbf77afa6380bc986eec04a918573002c300c550f5e5166faae70b551771a",
+      "claim": {
+        "directory_key": "directory:web:trifectacampaigns.org",
+        "firm_name": "Trifecta Campaigns",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://trifectacampaigns.org/",
+        "source_publisher": "Trifecta Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists internal polling services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9cb25f1dc6ba8da6a8e8ca27efb75a1a111b307ce6fc597dec9cb5f8908dc060",
+      "claim": {
+        "directory_key": "directory:web:strategyinsightshq.com",
+        "firm_name": "Strategy Insights",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://strategyinsightshq.com/",
+        "source_publisher": "Strategy Insights",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists communications as a practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9e3d0da4629e9873abbb4bb12490e97153e75581adafb792f6c77607b0f8d550",
+      "claim": {
+        "directory_key": "directory:web:prodigyconsultinggroupllc.org",
+        "firm_name": "Prodigy Consulting Group, LLC",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.prodigyconsultinggroupllc.org/services",
+        "source_publisher": "Prodigy Consulting Group, LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm offers event planning and execution assistance.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9f27a82c7c8dfb99355812aa8fbbdd267c08e87f1f9813a335adc073596df014",
+      "claim": {
+        "directory_key": "directory:web:pegasusstrategies.com",
+        "firm_name": "Pegasus Strategies",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.pegasusstrategies.com/",
+        "source_publisher": "Pegasus Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists direct mail services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a439e0446b9214eab6e8cb8b12e566b0e1154c1d2f1ef0cb9b17f9f92069ca32",
+      "claim": {
+        "directory_key": "directory:web:canalpartnersmedia.com",
+        "firm_name": "Canal Partners Media",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.canalpartnersmedia.com/",
+        "source_publisher": "Canal Partners Media",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes media purchasing services that include digital and streaming placements.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a84360530a0d6c78a5532514c7420ded5d4e8918bd93fd491c7503094a02150b",
+      "claim": {
+        "directory_key": "directory:web:coefficient.org",
+        "firm_name": "co/efficient",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://coefficient.org/wp-content/uploads/2024/07/Campaign-Services.pdf",
+        "source_publisher": "co/efficient",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes polling and survey services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "a961cc3e52ee385e91b149c059e8242ebdacbd57e32e766c7dc585849427097d",
+      "claim": {
+        "directory_key": "directory:web:prodigyconsultinggroupllc.org",
+        "firm_name": "Prodigy Consulting Group, LLC",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.prodigyconsultinggroupllc.org/services",
+        "source_publisher": "Prodigy Consulting Group, LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes public relations and interview assistance.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ab60d2277577845edb73ab0ac82f432086abab047ff1d27ea6311e641d9740ef",
+      "claim": {
+        "directory_key": "directory:web:localcampaignpros.com",
+        "firm_name": "Local Campaign Pros",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.localcampaignpros.com/services/printing-services",
+        "source_publisher": "Local Campaign Pros",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes in-house design services for printed materials.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "add5b0fcf1543ddeb830e02947e62715757ea7936373ad72777057494ce47b82",
+      "claim": {
+        "directory_key": "directory:web:reformationstrategies.com",
+        "firm_name": "Reformation Strategies",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.reformationstrategies.com/services",
+        "source_publisher": "Reformation Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists benchmark surveys and issue polling.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b1c0011fbd65c94c257bcf317c07088cfe7175ab9d6070a08eaf93acf1336546",
+      "claim": {
+        "directory_key": "directory:web:almediastrategy.com",
+        "firm_name": "A|L Media",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://almediastrategy.com/",
+        "source_publisher": "A|L Media",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes an in-house advertising production operation and production of advertisements across media formats.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b221ffe1a04a5b0e263dfc120ec3d8d6fb94f2f1f1ca3a72fbcdf7ccd884c285",
+      "claim": {
+        "directory_key": "directory:web:brightsparkstrategies.com",
+        "firm_name": "Bright Spark Strategies",
+        "kind": "service",
+        "value": "survey_research",
+        "source_kind": "firm_published",
+        "source_url": "https://www.brightsparkstrategies.com/work",
+        "source_publisher": "Bright Spark Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists polling and survey research among its research services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b5b3716baf7383fa0e45c735b5e13aa668309147e3c82319d304580de2e91ad4",
+      "claim": {
+        "directory_key": "directory:web:rainmakersdc.com",
+        "firm_name": "Rainmakers Strategy & Policy",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.rainmakersdc.com/services-offered",
+        "source_publisher": "Rainmakers Strategy & Policy",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists public relations and press release services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b7d2b1f7f57c86e6023541cd2cb2f26447275147022d7b585565dbf06705c0cf",
+      "claim": {
+        "directory_key": "directory:web:resultrefinery.com",
+        "firm_name": "Result Refinery",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.resultrefinery.com/",
+        "source_publisher": "Result Refinery",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes a strategic communications practice for organizations.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "b9376b71e9ca944b25d90a49951d6ef576162eba934c6458c6283f296f85044a",
+      "claim": {
+        "directory_key": "directory:web:compassadvocacy.com",
+        "firm_name": "Compass Public Relations",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.compassadvocacy.com/public-relations/",
+        "source_publisher": "Compass Public Relations",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The Compass Public Relations practice describes media relations and public relations services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "c7b9e6ad7153fc7db00d5521caa25cc8fa55ccf065b6905765eb04069960e53a",
+      "claim": {
+        "directory_key": "directory:web:sstflorida.com",
+        "firm_name": "Strategic Solutions of Florida",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://sstflorida.com/services/",
+        "source_publisher": "Strategic Solutions of Florida",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists media relations services including press conferences and article placement.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "cbaea8e6c1c6641035b74c60e2a6425d8e5917c74256f03a0c18a207fa202fa4",
+      "claim": {
+        "directory_key": "directory:web:berlinrosen.com",
+        "firm_name": "BerlinRosen",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://berlinrosen.com/public-affairs/",
+        "source_publisher": "BerlinRosen",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "BerlinRosen describes its public affairs practice and associated advisory services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d63fb1082b68e3436fa39ff2e3d7d7b923da47fdf022dad5584f02db89cd6581",
+      "claim": {
+        "directory_key": "directory:web:onlypoliticalwork.com",
+        "firm_name": "Only Political Work LLC",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://onlypoliticalwork.com/services",
+        "source_publisher": "Only Political Work LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes field operations management, planning, monitoring and reporting.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d770b17cbc266e6bb5a33d59c1654e57f1238abaa7c031be30a2012c567500e1",
+      "claim": {
+        "directory_key": "directory:web:rainmakersdc.com",
+        "firm_name": "Rainmakers Strategy & Policy",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.rainmakersdc.com/services-offered",
+        "source_publisher": "Rainmakers Strategy & Policy",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists digital media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d98083441c0d2eeb718f247bd42f1be44dd13081740d80260d8f2117865cb15a",
+      "claim": {
+        "directory_key": "directory:web:consultblueprint.com",
+        "firm_name": "Blueprint Consulting LLC",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.consultblueprint.com/team",
+        "source_publisher": "Blueprint Consulting LLC",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm introduction describes in-house field program management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "db08dd96f9e5ee05ab0ec035607d4c66bef2033907642f4cbd032f96b5c1b633",
+      "claim": {
+        "directory_key": "directory:web:strategyinsightshq.com",
+        "firm_name": "Strategy Insights",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://strategyinsightshq.com/",
+        "source_publisher": "Strategy Insights",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists public affairs as a practice.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "dc810105da172f40b1ed35de0845667cced4a6b025309148de9bd1b18f39c408",
+      "claim": {
+        "directory_key": "directory:web:reformationstrategies.com",
+        "firm_name": "Reformation Strategies",
+        "kind": "service",
+        "value": "research_methodology",
+        "source_kind": "firm_published",
+        "source_url": "https://www.reformationstrategies.com/services",
+        "source_publisher": "Reformation Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists survey writing and interpretation services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "deabbcc90cc23327932625f2393b8229d8e8c252a81e78e28d300e8da2d2b8b7",
+      "claim": {
+        "directory_key": "directory:web:coefficient.org",
+        "firm_name": "co/efficient",
+        "kind": "service",
+        "value": "research_methodology",
+        "source_kind": "firm_published",
+        "source_url": "https://coefficient.org/wp-content/uploads/2024/07/Campaign-Services.pdf",
+        "source_publisher": "co/efficient",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes customized multimode polling methods and research quality processes.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e0b3e91d124fdd4fc7204959f609279e653467e1b0938ebd60c825b5d821241e",
+      "claim": {
+        "directory_key": "directory:web:strategy77.com",
+        "firm_name": "Strategy 77",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.strategy77.com/about",
+        "source_publisher": "Strategy 77",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm specializes in issue campaign management.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e2cda2075e450cc8e570bbd771ce918db7164511fbce4da301df3bba2dfdd1b5",
+      "claim": {
+        "directory_key": "directory:web:jamestownassociates.com",
+        "firm_name": "Jamestown Associates",
+        "kind": "service",
+        "value": "direct_mail",
+        "source_kind": "firm_published",
+        "source_url": "https://www.jamestownassociates.com/storytelling",
+        "source_publisher": "Jamestown Associates",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes management of direct mail through delivery.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e30935b6e5ad669c57a3bf366d94352fe297fc24b99308e6862f4297eb8d4e81",
+      "claim": {
+        "directory_key": "directory:web:palafoxproductions.com",
+        "firm_name": "Palafox Productions & Promotions",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://palafoxproductions.com/palafox-productions/",
+        "source_publisher": "Palafox Productions & Promotions",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The Palafox Productions division describes video, television, radio and podcast production services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e5fb35c8b4a727d9f2ceca5710c0ccc83b6c4fd64e460b22cd75a1128c1c5a75",
+      "claim": {
+        "directory_key": "directory:web:vipiconsulting.com",
+        "firm_name": "VIPI Consulting",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://www.vipiconsulting.com/services",
+        "source_publisher": "VIPI Consulting",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists website development and social media services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e841fa46acc0d782bc1d562d124da8fee19079cf824aae744ae7159e679c255c",
+      "claim": {
+        "directory_key": "directory:web:tbhstrategies.com",
+        "firm_name": "TBH Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.tbhstrategies.com/small-business-marketing",
+        "source_publisher": "TBH Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists logo and visual design specifically in its small-business offering.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "e9756be3df7cd739734291d6221027215532e03f0781c39a11fbb862a86ce420",
+      "claim": {
+        "directory_key": "directory:web:intellz.com",
+        "firm_name": "Intellz",
+        "kind": "service",
+        "value": "public_affairs",
+        "source_kind": "firm_published",
+        "source_url": "https://www.intellz.com/",
+        "source_publisher": "Intellz",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists public affairs services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f444c47c3571f21b8b42c11ff21d1a75de73b4324d738cee5ac20b3ffd8aeac1",
+      "claim": {
+        "directory_key": "directory:web:compassadvocacy.com",
+        "firm_name": "Compass Public Relations",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.compassadvocacy.com/public-relations/",
+        "source_publisher": "Compass Public Relations",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The Compass Public Relations practice describes visual branding and design services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f7eb3833d2efbe1924cffff07915c5e1d397398a0b17c6f4e77185d4130274aa",
+      "claim": {
+        "directory_key": "directory:web:vipiconsulting.com",
+        "firm_name": "VIPI Consulting",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.vipiconsulting.com/services",
+        "source_publisher": "VIPI Consulting",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists graphic design and branding services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f90bd05361d54f8e68b0714c37f21a82d52e1ab11115ea2462feee5d44718ac2",
+      "claim": {
+        "directory_key": "directory:web:trifectacampaigns.org",
+        "firm_name": "Trifecta Campaigns",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://trifectacampaigns.org/",
+        "source_publisher": "Trifecta Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes digital communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f951c1d17666de29141c65cd027515cb2a7fc6d555b63fdd479446a7f12d723e",
+      "claim": {
+        "directory_key": "directory:web:sbdigital.com",
+        "firm_name": "SBDigital",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://sbdigital.com/",
+        "source_publisher": "SBDigital",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes website development services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "f9cbdf814cac7fc09dd0d7bba05748ce8e4a427a251b235809c01c5f4f6f8098",
+      "claim": {
+        "directory_key": "directory:web:gothamcampaigns.com",
+        "firm_name": "Gotham Campaigns",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://gothamcampaigns.com/what-we-do/",
+        "source_publisher": "Gotham Campaigns",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm describes messaging and communications strategy services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fa89c6fb02a517fa228c5e33a2f6c3c2e593ba170e9b0309589d1491a5f26ef6",
+      "claim": {
+        "directory_key": "directory:web:mjustrategies.com",
+        "firm_name": "MJU Strategies",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://mjustrategies.com/",
+        "source_publisher": "MJU Strategies",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists coalition management and project delivery and review among its core services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fb4ba8de1925f378cdaf28e17f12342e0947d69ba5911bc1a4d50b03de6eb72e",
+      "claim": {
+        "directory_key": "directory:web:astrategicmove.com",
+        "firm_name": "Strategic Resources & Consulting",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://astrategicmove.com/",
+        "source_publisher": "Strategic Resources & Consulting",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists public relations and communications services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "fe03d4b229989c72e12ca7394753d42cc584c17ca021b219237719327b033457",
+      "claim": {
+        "directory_key": "directory:web:strategy77.com",
+        "firm_name": "Strategy 77",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.strategy77.com/about",
+        "source_publisher": "Strategy 77",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm specializes in communications planning.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "ff8b7a91a8d0c20f8379304e877fdbee89dce9c41a35d66e3d16da267b5640b4",
+      "claim": {
+        "directory_key": "directory:web:vipiconsulting.com",
+        "firm_name": "VIPI Consulting",
+        "kind": "service",
+        "value": "communications",
+        "source_kind": "firm_published",
+        "source_url": "https://www.vipiconsulting.com/services",
+        "source_publisher": "VIPI Consulting",
+        "source_observed_on": "2026-12-27",
+        "evidence_summary": "The firm lists public relations services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-27",
+      "reviewer": "mark stephens"
     }
   ],
-  "content_sha256": "537dc16e51c2ad8a5d778159aceefadd35e97d535d972697bf0af19e5668c32b"
+  "content_sha256": "e83de1b166d8c8ce0dc8eeec2ddb2e5952df2944528f6302909ffc0ba6ec1b39"
 }
