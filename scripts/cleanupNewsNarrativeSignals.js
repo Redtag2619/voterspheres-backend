@@ -1,23 +1,8 @@
-﻿import "dotenv/config";
-import { pool } from "../db/pool.js";
-
-async function main() {
-  console.log("🧹 Cleaning old news narrative signals...");
-
-  const result = await pool.query(`
-    DELETE FROM political_signals
-    WHERE signal_type = 'news'
-       OR title ILIKE 'Narrative signal:%'
-       OR summary ILIKE '%<a href=%'
-       OR summary ILIKE '%<font%'
-  `);
-
-  console.log(`✅ Deleted ${result.rowCount} old/messy news records.`);
-}
-
-main()
-  .catch((error) => {
-    console.error("❌ Cleanup failed:", error);
-    process.exit(1);
-  })
-  .finally(() => pool.end());
+// Historical destructive global cleanup is intentionally retired.
+// No database import, connection or mutation.
+console.error(JSON.stringify({
+ ok:false,code:"NI12_DESTRUCTIVE_CLEANUP_RETIRED",
+ message:"Preserve historical news and its references. Any cleanup requires a separately reviewed, firm-scoped plan.",
+ database_writes:0
+}));
+process.exitCode=1;

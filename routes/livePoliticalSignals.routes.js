@@ -2,17 +2,19 @@ import express from "express";
 
 import { pool } from "../db/pool.js";
 
-import { requireAuth } from "../middleware/auth.middleware.js"; 
+import { requireAuth } from "../middleware/auth.middleware.js";
+import { requireFirmAdministrator } from "../middleware/authorization.middleware.js";
+import { manualMetadata, safeArticleUrl, integrityError, ingestionHttpStatus } from "../services/politicalSignalIntegrity.mjs";
 
 import { emitRealtimeEvent } from "../services/realtime.service.js";
 
 import { importPoliticalSignalsFromFec } from "../services/politicalSignalIngestion.service.js";
 
- 
+
 
 const router = express.Router();
 
- 
+
 
 const INACTIVE_WORKSPACE_STATUSES = new Set([
 
@@ -24,25 +26,11 @@ const INACTIVE_WORKSPACE_STATUSES = new Set([
 
 ]);
 
- 
+
 
 function getFirmId(req) {
-
-  return (
-
-    req.auth?.firmId ||
-
-    req.auth?.firm_id ||
-
-    req.user?.firm_id ||
-
-    null
-
-  );
-
+  return req.user?.firm_id ?? null;
 }
-
- 
 
 function text(value = "") {
 
@@ -50,7 +38,7 @@ function text(value = "") {
 
 }
 
- 
+
 
 function normalizeWorkspaceId(value) {
 
@@ -60,11 +48,11 @@ function normalizeWorkspaceId(value) {
 
   }
 
- 
+
 
   const workspaceId = Number(value);
 
- 
+
 
   if (!Number.isInteger(workspaceId) || workspaceId <= 0) {
 
@@ -78,13 +66,13 @@ function normalizeWorkspaceId(value) {
 
   }
 
- 
+
 
   return workspaceId;
 
 }
 
- 
+
 
 async function validateWorkspaceAccess({
 
@@ -98,7 +86,7 @@ async function validateWorkspaceAccess({
 
   if (!workspaceId) return null;
 
- 
+
 
   const result = await pool.query(
 
@@ -134,11 +122,11 @@ async function validateWorkspaceAccess({
 
   );
 
- 
+
 
   const workspace = result.rows?.[0] || null;
 
- 
+
 
   if (!workspace) {
 
@@ -156,7 +144,7 @@ async function validateWorkspaceAccess({
 
   }
 
- 
+
 
   if (requireActive) {
 
@@ -166,7 +154,7 @@ async function validateWorkspaceAccess({
 
     ).toLowerCase();
 
- 
+
 
     if (INACTIVE_WORKSPACE_STATUSES.has(status)) {
 
@@ -186,13 +174,13 @@ async function validateWorkspaceAccess({
 
   }
 
- 
+
 
   return workspace;
 
 }
 
- 
+
 
 function scoreSignal(signal = {}) {
 
@@ -200,11 +188,11 @@ function scoreSignal(signal = {}) {
 
   const type = text(signal.signal_type).toLowerCase();
 
- 
+
 
   let score = 20;
 
- 
+
 
   if (severity === "critical") score += 55;
 
@@ -214,7 +202,7 @@ function scoreSignal(signal = {}) {
 
   else score += 10;
 
- 
+
 
   if (
 
@@ -240,13 +228,13 @@ function scoreSignal(signal = {}) {
 
   }
 
- 
+
 
   if (signal.state) score += 5;
 
   if (signal.county) score += 5;
 
- 
+
 
   return Math.min(
 
@@ -258,7 +246,7 @@ function scoreSignal(signal = {}) {
 
 }
 
- 
+
 
 function riskFromScore(score = 0) {
 
@@ -272,191 +260,13 @@ function riskFromScore(score = 0) {
 
 }
 
- 
 
-async function ensureTables() {
-
-  await pool.query(`
-
-    CREATE TABLE IF NOT EXISTS political_signals (
-
-      id SERIAL PRIMARY KEY,
-
-      firm_id INTEGER,
-
-      workspace_id INTEGER,
-
-      signal_type TEXT NOT NULL DEFAULT 'general',
-
-      source TEXT DEFAULT 'Manual',
-
-      title TEXT NOT NULL,
-
-      summary TEXT,
-
-      state TEXT,
-
-      county TEXT,
-
-      severity TEXT DEFAULT 'medium',
-
-      signal_score INTEGER DEFAULT 0,
-
-      risk TEXT DEFAULT 'Stable',
-
-      url TEXT,
-
-      metadata JSONB DEFAULT '{}'::jsonb,
-
-      observed_at TIMESTAMP DEFAULT NOW(),
-
-      created_at TIMESTAMP DEFAULT NOW(),
-
-      updated_at TIMESTAMP DEFAULT NOW()
-
-    )
-
-  `);
-
- 
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS firm_id INTEGER`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS workspace_id INTEGER`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS signal_type TEXT DEFAULT 'general'`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS source TEXT DEFAULT 'Manual'`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS title TEXT`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS summary TEXT`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS state TEXT`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS county TEXT`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS severity TEXT DEFAULT 'medium'`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS signal_score INTEGER DEFAULT 0`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS risk TEXT DEFAULT 'Stable'`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS url TEXT`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS metadata JSONB DEFAULT '{}'::jsonb`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS observed_at TIMESTAMP DEFAULT NOW()`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS created_at TIMESTAMP DEFAULT NOW()`
-
-  );
-
-  await pool.query(
-
-    `ALTER TABLE political_signals ADD COLUMN IF NOT EXISTS updated_at TIMESTAMP DEFAULT NOW()`
-
-  );
-
- 
-
-  await pool.query(
-
-    `CREATE INDEX IF NOT EXISTS idx_political_signals_firm_id ON political_signals(firm_id)`
-
-  );
-
-  await pool.query(
-
-    `CREATE INDEX IF NOT EXISTS idx_political_signals_workspace_id ON political_signals(workspace_id)`
-
-  );
-
-  await pool.query(
-
-    `CREATE INDEX IF NOT EXISTS idx_political_signals_state ON political_signals(state)`
-
-  );
-
-  await pool.query(
-
-    `CREATE INDEX IF NOT EXISTS idx_political_signals_type ON political_signals(signal_type)`
-
-  );
-
-  await pool.query(
-
-    `CREATE INDEX IF NOT EXISTS idx_political_signals_observed ON political_signals(observed_at DESC)`
-
-  );
-
-}
-
- 
 
 function sendRouteError(res, error, fallbackMessage) {
 
   const statusCode = Number(error?.statusCode) || 500;
 
- 
+
 
   return res.status(statusCode).json({
 
@@ -470,11 +280,11 @@ function sendRouteError(res, error, fallbackMessage) {
 
         : error?.message || fallbackMessage,
 
-    code: error?.code || undefined,
+    code: statusCode < 500 || /^NI12_[A-Z_]+$/.test(error?.code || "") ? error?.code : undefined,
 
     detail:
 
-      process.env.NODE_ENV === "production"
+      statusCode >= 500 || process.env.NODE_ENV === "production"
 
         ? undefined
 
@@ -484,19 +294,19 @@ function sendRouteError(res, error, fallbackMessage) {
 
 }
 
- 
+
 
 router.get("/dashboard", requireAuth, async (req, res) => {
 
   try {
 
-    await ensureTables();
 
- 
+
+
 
     const firmId = Number(getFirmId(req));
 
- 
+
 
     if (!Number.isInteger(firmId) || firmId <= 0) {
 
@@ -508,19 +318,19 @@ router.get("/dashboard", requireAuth, async (req, res) => {
 
     }
 
- 
+
 
     const result = await pool.query(
 
       `
 
-        SELECT *
+        SELECT *, COUNT(*) OVER()::int AS ni12_total_available
 
-        FROM political_signals
+        FROM public.political_signals
 
         WHERE firm_id = $1
 
-        ORDER BY observed_at DESC, created_at DESC
+        ORDER BY observed_at DESC, created_at DESC, id DESC
 
         LIMIT 250
 
@@ -530,11 +340,13 @@ router.get("/dashboard", requireAuth, async (req, res) => {
 
     );
 
- 
 
-    const rows = result.rows || [];
 
- 
+    const raw = result.rows || [];
+    const totalAvailable = raw[0]?.ni12_total_available ?? 0;
+    const rows = raw.map(({ ni12_total_available, ...row }) => ({ ...row, url: safeArticleUrl(row.url) }));
+
+
 
     const avg = rows.length
 
@@ -554,7 +366,7 @@ router.get("/dashboard", requireAuth, async (req, res) => {
 
       : 0;
 
- 
+
 
     const byType = rows.reduce((acc, item) => {
 
@@ -564,9 +376,9 @@ router.get("/dashboard", requireAuth, async (req, res) => {
 
       return acc;
 
-    }, {});
+    }, Object.create(null));
 
- 
+
 
     const byState = rows.reduce((acc, item) => {
 
@@ -576,9 +388,9 @@ router.get("/dashboard", requireAuth, async (req, res) => {
 
       return acc;
 
-    }, {});
+    }, Object.create(null));
 
- 
+
 
     return res.json({
 
@@ -587,6 +399,8 @@ router.get("/dashboard", requireAuth, async (req, res) => {
       summary: {
 
         total_signals: rows.length,
+        total_available: totalAvailable,
+        window_limit: 250,
 
         critical: rows.filter(
 
@@ -608,7 +422,7 @@ router.get("/dashboard", requireAuth, async (req, res) => {
 
         average_signal_score: avg,
 
-        national_risk: riskFromScore(avg),
+        national_risk: rows.length ? riskFromScore(avg) : "Unknown",
 
         by_type: byType,
 
@@ -638,19 +452,19 @@ router.get("/dashboard", requireAuth, async (req, res) => {
 
 });
 
- 
+
 
 router.get("/workspace/:id", requireAuth, async (req, res) => {
 
   try {
 
-    await ensureTables();
 
- 
+
+
 
     const firmId = Number(getFirmId(req));
 
- 
+
 
     if (!Number.isInteger(firmId) || firmId <= 0) {
 
@@ -662,7 +476,7 @@ router.get("/workspace/:id", requireAuth, async (req, res) => {
 
     }
 
- 
+
 
     const workspaceId = normalizeWorkspaceId(
 
@@ -670,7 +484,7 @@ router.get("/workspace/:id", requireAuth, async (req, res) => {
 
     );
 
- 
+
 
     const workspace = await validateWorkspaceAccess({
 
@@ -682,7 +496,7 @@ router.get("/workspace/:id", requireAuth, async (req, res) => {
 
     });
 
- 
+
 
     const result = await pool.query(
 
@@ -690,13 +504,13 @@ router.get("/workspace/:id", requireAuth, async (req, res) => {
 
         SELECT *
 
-        FROM political_signals
+        FROM public.political_signals
 
         WHERE firm_id = $1
 
           AND workspace_id = $2
 
-        ORDER BY observed_at DESC, created_at DESC
+        ORDER BY observed_at DESC, created_at DESC, id DESC
 
         LIMIT 150
 
@@ -706,7 +520,7 @@ router.get("/workspace/:id", requireAuth, async (req, res) => {
 
     );
 
- 
+
 
     return res.json({
 
@@ -734,19 +548,19 @@ router.get("/workspace/:id", requireAuth, async (req, res) => {
 
 });
 
- 
+
 
 router.get("/state/:state", requireAuth, async (req, res) => {
 
   try {
 
-    await ensureTables();
 
- 
+
+
 
     const firmId = Number(getFirmId(req));
 
- 
+
 
     if (!Number.isInteger(firmId) || firmId <= 0) {
 
@@ -758,11 +572,11 @@ router.get("/state/:state", requireAuth, async (req, res) => {
 
     }
 
- 
+
 
     const state = text(req.params.state).toUpperCase();
 
- 
+
 
     const result = await pool.query(
 
@@ -770,13 +584,13 @@ router.get("/state/:state", requireAuth, async (req, res) => {
 
         SELECT *
 
-        FROM political_signals
+        FROM public.political_signals
 
         WHERE firm_id = $1
 
           AND UPPER(COALESCE(state, '')) = $2
 
-        ORDER BY observed_at DESC, created_at DESC
+        ORDER BY observed_at DESC, created_at DESC, id DESC
 
         LIMIT 150
 
@@ -786,7 +600,7 @@ router.get("/state/:state", requireAuth, async (req, res) => {
 
     );
 
- 
+
 
     return res.json({
 
@@ -814,19 +628,19 @@ router.get("/state/:state", requireAuth, async (req, res) => {
 
 });
 
- 
+
 
 router.post("/", requireAuth, async (req, res) => {
 
   try {
 
-    await ensureTables();
 
- 
+
+
 
     const firmId = Number(getFirmId(req));
 
- 
+
 
     if (!Number.isInteger(firmId) || firmId <= 0) {
 
@@ -838,11 +652,16 @@ router.post("/", requireAuth, async (req, res) => {
 
     }
 
- 
 
-    const title = text(req.body.title);
 
- 
+    const title = text(req.body?.title);
+    const requestedUrl = text(req.body?.url);
+    if (requestedUrl && !safeArticleUrl(requestedUrl)) {
+      throw integrityError("NI12_INVALID_ARTICLE_URL");
+    }
+    const metadata = manualMetadata(req.body?.metadata);
+
+
 
     if (!title) {
 
@@ -854,7 +673,7 @@ router.post("/", requireAuth, async (req, res) => {
 
     }
 
- 
+
 
     const workspaceId = normalizeWorkspaceId(
 
@@ -862,7 +681,7 @@ router.post("/", requireAuth, async (req, res) => {
 
     );
 
- 
+
 
     const workspace = await validateWorkspaceAccess({
 
@@ -874,7 +693,7 @@ router.post("/", requireAuth, async (req, res) => {
 
     });
 
- 
+
 
     const payload = {
 
@@ -904,33 +723,24 @@ router.post("/", requireAuth, async (req, res) => {
 
       severity: text(req.body.severity) || "medium",
 
-      url: text(req.body.url) || null,
+      url: requestedUrl || null,
 
-      metadata:
-
-        req.body.metadata &&
-
-        typeof req.body.metadata === "object"
-
-          ? req.body.metadata
-
-          : {},
-
+      metadata,
     };
 
- 
+
 
     const signalScore = scoreSignal(payload);
 
     const risk = riskFromScore(signalScore);
 
- 
+
 
     const created = await pool.query(
 
       `
 
-        INSERT INTO political_signals (
+        INSERT INTO public.political_signals (
 
           firm_id,
 
@@ -1010,11 +820,11 @@ router.post("/", requireAuth, async (req, res) => {
 
     );
 
- 
+
 
     const signal = created.rows[0];
 
- 
+
 
     emitRealtimeEvent({
 
@@ -1036,7 +846,7 @@ router.post("/", requireAuth, async (req, res) => {
 
     });
 
- 
+
 
     return res.status(201).json({
 
@@ -1062,15 +872,15 @@ router.post("/", requireAuth, async (req, res) => {
 
 });
 
- 
 
-router.post("/ingest/fec", requireAuth, async (req, res) => {
+
+router.post("/ingest/fec", requireAuth, requireFirmAdministrator, async (req, res) => {
 
   try {
 
     const firmId = Number(getFirmId(req));
 
- 
+
 
     if (!Number.isInteger(firmId) || firmId <= 0) {
 
@@ -1082,19 +892,19 @@ router.post("/ingest/fec", requireAuth, async (req, res) => {
 
     }
 
- 
+
 
     const result = await importPoliticalSignalsFromFec({
 
       firmId,
 
-      limit: Number(req.body?.limit || 500),
+      limit: req.body?.limit,
 
     });
 
- 
 
-    return res.json(result);
+
+    return res.status(ingestionHttpStatus(result)).json(result);
 
   } catch (error) {
 
@@ -1112,7 +922,7 @@ router.post("/ingest/fec", requireAuth, async (req, res) => {
 
 });
 
- 
+
 
 export default router;
 

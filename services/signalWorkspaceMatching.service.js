@@ -125,7 +125,7 @@ async function loadSignals({ firmId, onlyUnmatched = true, limit = 1000 }) {
   const { rows } = await pool.query(
     `
       SELECT *
-      FROM political_signals
+      FROM public.political_signals
       WHERE firm_id = $1
       ${onlyUnmatched ? "AND workspace_id IS NULL" : ""}
       ORDER BY observed_at DESC NULLS LAST, created_at DESC NULLS LAST
@@ -150,7 +150,7 @@ export async function getSignalWorkspaceMatchingDashboard({ firmId }) {
         COUNT(*) FILTER (WHERE workspace_id IS NULL)::int AS unmatched,
         COUNT(*) FILTER (WHERE signal_type = 'news')::int AS news,
         COUNT(*) FILTER (WHERE signal_type IN ('fec','fundraising'))::int AS fec
-      FROM political_signals
+      FROM public.political_signals
       WHERE firm_id = $1
     `,
     [firmId]
@@ -170,8 +170,8 @@ export async function getSignalWorkspaceMatchingDashboard({ firmId }) {
         ps.workspace_id,
         ps.observed_at,
         w.name AS workspace_name
-      FROM political_signals ps
-      LEFT JOIN workspaces w ON w.id = ps.workspace_id
+      FROM public.political_signals ps
+      LEFT JOIN workspaces w ON w.id = ps.workspace_id AND w.firm_id = ps.firm_id
       WHERE ps.firm_id = $1
       ORDER BY ps.observed_at DESC NULLS LAST, ps.created_at DESC NULLS LAST
       LIMIT 100
@@ -234,7 +234,7 @@ export async function runSignalWorkspaceMatching({
 
     await pool.query(
       `
-        UPDATE political_signals
+        UPDATE public.political_signals
         SET
           workspace_id = $1,
           metadata = COALESCE(metadata, '{}'::jsonb) || $2::jsonb,

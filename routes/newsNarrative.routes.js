@@ -1,49 +1,25 @@
 import express from "express";
 import { requireAuth } from "../middleware/auth.middleware.js";
-import {
-  getNarrativeDashboard,
-  importNewsNarrativeSignals,
-} from "../services/newsNarrativeIngestion.service.js";
+import { requireFirmAdministrator } from "../middleware/authorization.middleware.js";
+import { getNarrativeDashboard, importNewsNarrativeSignals } from "../services/newsNarrativeIngestion.service.js";
+import { positiveFirmId, ingestionHttpStatus, safeRouteCode } from "../services/politicalSignalIntegrity.mjs";
 
-const router = express.Router();
-
-function getFirmId(req) {
-  return req.auth?.firmId || req.auth?.firm_id || req.user?.firm_id || null;
+const router=express.Router();
+function errorResponse(res,e,message){
+ const status=[400,403,503].includes(e?.statusCode)?e.statusCode:500;
+ return res.status(status).json({ok:false,error:message,code:safeRouteCode(e)});
 }
-
-router.get("/dashboard", requireAuth, async (req, res) => {
-  try {
-    const firmId = getFirmId(req);
-    if (!firmId) return res.status(401).json({ error: "Missing firm context" });
-
-    const data = await getNarrativeDashboard({ firmId });
-    return res.json({ ok: true, ...data });
-  } catch (error) {
-    return res.status(500).json({
-      error: "Failed to load news narrative dashboard.",
-      detail: error.message,
-    });
-  }
+router.get("/dashboard",requireAuth,async(req,res)=>{
+ try {
+   const firmId=positiveFirmId(req.user?.firm_id);
+   return res.json({ok:true,...await getNarrativeDashboard({firmId})});
+ }catch(e){return errorResponse(res,e,"Failed to load news narrative dashboard.");}
 });
-
-router.post("/ingest", requireAuth, async (req, res) => {
-  try {
-    const firmId = getFirmId(req);
-    if (!firmId) return res.status(401).json({ error: "Missing firm context" });
-
-    const result = await importNewsNarrativeSignals({
-      firmId,
-      feeds: Array.isArray(req.body?.feeds) && req.body.feeds.length ? req.body.feeds : undefined,
-      limitPerFeed: Number(req.body?.limit || 25),
-    });
-
-    return res.json(result);
-  } catch (error) {
-    return res.status(500).json({
-      error: "Failed to ingest news narrative signals.",
-      detail: error.message,
-    });
-  }
+router.post("/ingest",requireAuth,requireFirmAdministrator,async(req,res)=>{
+ try {
+   const firmId=positiveFirmId(req.user?.firm_id);
+   const result=await importNewsNarrativeSignals({firmId,feeds:req.body?.feeds,limitPerFeed:req.body?.limit});
+   return res.status(ingestionHttpStatus(result)).json(result);
+ }catch(e){return errorResponse(res,e,"Failed to ingest news narrative signals.");}
 });
-
 export default router;

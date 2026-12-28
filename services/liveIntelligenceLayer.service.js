@@ -73,10 +73,11 @@ export async function getLiveIntelligenceLayer({ user = {} }) {
     FROM fec_candidates
   `);
 
-  const signals = await safeQuery(`
-    SELECT COUNT(*)::int AS count, MAX(COALESCE(updated_at, created_at)) AS last_seen
-    FROM political_signals
-  `);
+  // Signals are firm-owned; no global fallback or refresh timestamp masquerading as observation.
+  const signals = firmId ? await safeQuery(`
+    SELECT COUNT(*)::int AS count, MAX(observed_at) AS last_seen
+    FROM public.political_signals WHERE firm_id=$1
+  `, [firmId]) : [];
 
   const vendors = await safeQuery(`
     SELECT COUNT(*)::int AS count, MAX(COALESCE(updated_at, last_imported_at, created_at)) AS last_seen

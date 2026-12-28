@@ -176,7 +176,7 @@ export async function runLaunchAutomationRefresh({ user = {} } = {}) {
   const firmId = getFirmId(user);
   if (!firmId) throw new Error("Missing firm context.");
 
-  await safeQuery(`UPDATE political_signals SET created_at = NOW() WHERE firm_id = $1`, [firmId]);
+  // Reading existing signals does not make them newly observed or published.
   await safeQuery(`UPDATE intelligence_reports SET updated_at = NOW() WHERE firm_id = $1`, [firmId]);
   await safeQuery(`UPDATE notification_events SET created_at = NOW() WHERE firm_id = $1 AND created_at IS NULL`, [firmId]);
   await safeQuery(`UPDATE workspaces SET updated_at = NOW() WHERE firm_id = $1`, [firmId]);

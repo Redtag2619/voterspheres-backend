@@ -1,6 +1,6 @@
 import { pool } from "../db/pool.js";
 import { ensurePoliticalSignalsTable } from "./politicalSignalIngestion.service.js";
-import { assertOwnedWorkspace, positiveId } from "../middleware/authorization.middleware.js"; 
+import { assertOwnedWorkspace, positiveId } from "../middleware/authorization.middleware.js";
 
 function getFirmId(user = {}) {
   return user.firmId || user.firm_id || user.firm?.id || null;
@@ -80,7 +80,7 @@ export async function getNarrativeRapidResponseDashboard({ user = {} }) {
     `
       SELECT r.*, ps.title AS signal_title, ps.url AS signal_url, ps.signal_type, ps.risk AS signal_risk
       FROM narrative_rapid_responses r
-      LEFT JOIN political_signals ps ON ps.id = r.political_signal_id
+      LEFT JOIN public.political_signals ps ON ps.id = r.political_signal_id AND ps.firm_id = r.firm_id
       WHERE r.firm_id = $1
       ORDER BY r.updated_at DESC, r.created_at DESC
       LIMIT 200
@@ -91,7 +91,7 @@ export async function getNarrativeRapidResponseDashboard({ user = {} }) {
   const signalRows = await pool.query(
     `
       SELECT ps.*
-      FROM political_signals ps
+      FROM public.political_signals ps
       LEFT JOIN narrative_rapid_responses r
         ON r.political_signal_id = ps.id
        AND r.firm_id = ps.firm_id
@@ -136,7 +136,7 @@ export async function createNarrativeRapidResponse({ user = {}, payload = {} }) 
 
   if (payload.political_signal_id) {
     const signalRes = await pool.query(
-      `SELECT * FROM political_signals WHERE id = $1 AND firm_id = $2 LIMIT 1`,
+      `SELECT * FROM public.political_signals WHERE id = $1 AND firm_id = $2 LIMIT 1`,
       [payload.political_signal_id, firmId]
     );
     signal = signalRes.rows[0] || null;
