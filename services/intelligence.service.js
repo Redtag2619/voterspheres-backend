@@ -429,8 +429,43 @@ export async function getMailOpsSignals(limit = 25) {
   );
 }
 
-export async function getIntelligenceMap() {
-  const rows = await getLiveFundraising(1000);
+// Explicit map cycles match the public Power Rankings cycle selector.
+const ELECTION_MAP_CYCLES = new Set([2026, 2028, 2030, 2032]);
+const ELECTION_MAP_ROW_LIMIT = 1000;
+
+function normalizeElectionMapCycle(value) {
+  // Preserve the configured default for existing dashboard callers.
+  if (value === undefined) return undefined;
+  if ((typeof value !== "string" && typeof value !== "number") ||
+      !/^(2026|2028|2030|2032)$/.test(String(value))) {
+    throw Object.assign(new Error("Invalid election map cycle."), { code: "INVALID_ELECTION_MAP_CYCLE" });
+  }
+  return Number(value);
+}
+
+export async function getIntelligenceMap(filters = {}) {
+  const requestedCycle = normalizeElectionMapCycle(filters?.cycle);
+  const payload = await getFundraisingLeaderboard({
+    limit: ELECTION_MAP_ROW_LIMIT,
+    ...(requestedCycle === undefined ? {} : { cycle: requestedCycle }),
+  });
+  const cycle = Number(payload?.cycle);
+  const rows = payload?.leaderboard;
+  const validCycle = Number.isSafeInteger(cycle) && cycle >= 1900 && cycle <= 2200 &&
+    (requestedCycle === undefined || (ELECTION_MAP_CYCLES.has(cycle) && cycle === requestedCycle));
+  if (payload?.ok !== true || !validCycle || !Array.isArray(rows) ||
+      rows.length > ELECTION_MAP_ROW_LIMIT ||
+      rows.some(row => !row || Number(row.election_year) !== cycle)) {
+    // Legacy dashboard compositions still receive the original empty summary
+    // on read failure; the HTTP map route must not present it as valid coverage.
+    return {
+      ok: false,
+      cycle: requestedCycle ?? (validCycle ? cycle : null),
+      candidate_row_limit: ELECTION_MAP_ROW_LIMIT,
+      summary: { trackedStates: 0, overlays: 0, last_synced_at: null },
+      battlegrounds: [],
+    };
+  }
   const groups = new Map();
 
   for (const row of rows) {
@@ -463,6 +498,7 @@ export async function getIntelligenceMap() {
     group.candidates.push({
 
       candidate_id: row.candidate_id,
+      election_year: cycle,
       name: row.name || "Unknown Candidate",
       party: row.party || "N/A",
       receipts: n(row.receipts),
@@ -499,6 +535,7 @@ export async function getIntelligenceMap() {
       return {
         state: group.state,
         office: group.office,
+        cycle,
         overlayScore,
         overlayTier: makeOverlayTier(overlayScore),
         totalReceipts: group.totalReceipts,
@@ -510,6 +547,11 @@ export async function getIntelligenceMap() {
     .sort((a, b) => b.overlayScore - a.overlayScore);
 
   return {
+    ok: true,
+    cycle,
+    candidate_row_limit: ELECTION_MAP_ROW_LIMIT,
+    candidate_rows_considered: rows.length,
+    candidate_row_limit_reached: rows.length === ELECTION_MAP_ROW_LIMIT,
     summary: {
       trackedStates: new Set(battlegrounds.map((item) => item.state)).size,
       overlays: battlegrounds.length,

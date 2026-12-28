@@ -135,11 +135,19 @@ router.get("/rankings/directory", async (req, res) => {
   }
 });
 
-router.get("/map", async (_req, res) => {
+router.get("/map", async (req, res) => {
+  res.set("Cache-Control", "no-store");
   try {
-    res.json(await getIntelligenceMap());
+    const map = await getIntelligenceMap({ cycle: req.query?.cycle });
+    if (!map.ok) {
+      return res.status(503).json({ ok: false, error: "Election map data is unavailable." });
+    }
+    return res.json(map);
   } catch (error) {
-    sendError(res, error, "Failed to load intelligence map");
+    if (error?.code === "INVALID_ELECTION_MAP_CYCLE") {
+      return res.status(400).json({ ok: false, error: "Select a supported election year (2026, 2028, 2030 or 2032)." });
+    }
+    return res.status(503).json({ ok: false, error: "Election map data is unavailable." });
   }
 });
 
