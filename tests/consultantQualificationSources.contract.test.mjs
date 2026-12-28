@@ -30,7 +30,7 @@ const now=qual.todayUtc(),anchor='2026-12-27',offset=(d,n)=>new Date(Date.parse(
 const specialties=Object.keys(qual.SPECIALTIES);
 function syntheticManifest(){
  const rows=firms.flatMap((key,i)=>{
-  const firm=index.get(key),values=[specialties[0],specialties[1],...(i<140?[specialties[2]]:[])];
+  const firm=index.get(key),values=[specialties[0],specialties[1],...(i<136?[specialties[2]]:[])];
   return values.map((value,j)=>{
    const claim={directory_key:key,firm_name:firm.name,kind:'service',value,source_kind:'firm_published',
     source_url:'https://'+firm.host+(i<19&&j===1?'/synthetic-extra-source/':'/'),source_publisher:firm.name,
@@ -41,8 +41,8 @@ function syntheticManifest(){
  return qual.makeManifest(rows);
 }
 const manifest=syntheticManifest(),syntheticRegistry={...registry,baseline_manifest_sha256:manifest.content_sha256};
-assert.equal(manifest.records.length,732);
-assert.equal(new Set(manifest.records.map(r=>r.claim.source_url)).size,315);
+assert.equal(manifest.records.length,736);
+assert.equal(new Set(manifest.records.map(r=>r.claim.source_url)).size,319);
 const plan=(asOf=anchor,mode='daily')=>makePlan({manifest,registry:syntheticRegistry,asOf,mode});
 const one=(url='https://public-source.org/page')=>({source_url:url,source_group:'approved_evidence',claim_ids:['fixture1'],directory_keys:['directory:web:public-source.org']});
 const selected=(targets=[one()])=>({targets,selected_targets:targets.length});
@@ -89,33 +89,35 @@ const noMutations=r=>{
  assert(!JSON.stringify(r).includes('Synthetic fixture reviewer'));assert(!JSON.stringify(r).includes('Synthetic source-monitor fixture only'));
 };
 
-test('production pins, exact CM.5.1 executable and nine closed exception identities match',()=>{
+test('production pins, exact CM.5.1 executable and five closed exception identities match',()=>{
  assert.equal(PINS.cm51_deployed_commit,'da262d0');
- assert.equal(PINS.manifest_sha256,'eef6dbc3754e391c458328b8c073468c23a8d1aaf383f13432c328cc29ba7868');
+ assert.equal(PINS.manifest_sha256,'1a83652a39ee3aa5784f718d690b181e77f3e0e6298f179271dddc05b6d00b66');
  assert.equal(hash(normalize(fs.readFileSync(path.join(repo,freshnessPath)))),PINS.freshness_module_sha256);
  assert.equal(hash(normalize(fs.readFileSync(registryPath))),PINS.exception_registry_sha256);
- assert.equal(firms.length,296);assert.equal(exceptions.size,9);
+ assert.equal(firms.length,300);assert.equal(exceptions.size,5);
  assert(registry.exceptions.every(r=>r.status==='withheld_source_exception'));
 });
-test('315 approved URL targets are deduplicated from 732 claims, plus nine exceptions',()=>{
- const p=plan();assert.equal(p.total_source_urls,324);assert.equal(p.approved_source_urls,315);
- assert.equal(p.exception_source_urls,9);assert.equal(p.selected_targets,22);
+test('319 approved URL targets are deduplicated from 736 claims, plus five exceptions',()=>{
+ const p=plan();assert.equal(p.total_source_urls,324);assert.equal(p.approved_source_urls,319);
+ assert.equal(p.exception_source_urls,5);assert.equal(p.selected_targets,22);
  assert.equal(p.selected_approved_sources,21);assert.equal(p.selected_exception_sources,1);
- assert.equal(p.approved_evidence_rotation_days,15);assert.equal(p.exception_rotation_days,9);
+ assert.equal(p.approved_evidence_rotation_days,16);assert.equal(p.exception_rotation_days,5);
  assert.equal(plan().plan_sha256,p.plan_sha256);
 });
-test('15 consecutive UTC days cover all approved URLs exactly once, 9 days cover every exception',()=>{
+test('16 consecutive UTC days cover all approved URLs exactly once, 5 days cover every exception',()=>{
  const included=[],held=[];
- for(let i=0;i<15;i++){const day=plan(offset(anchor,i));included.push(...day.targets.filter(t=>t.source_group==='approved_evidence'));if(i<9)held.push(...day.targets.filter(t=>t.source_group==='withheld_exception'));}
- assert.equal(included.length,315);assert.equal(new Set(included.map(t=>t.source_url)).size,315);
- assert.equal(included.reduce((n,t)=>n+t.claim_ids.length,0),732);
- assert.equal(held.length,9);assert.equal(new Set(held.map(t=>t.directory_keys[0])).size,9);
- assert.equal(plan(offset(anchor,15)).approved_slice,1);
- assert.equal(plan(offset(anchor,9)).exception_slice,1);
+ for(let i=0;i<16;i++){const day=plan(offset(anchor,i));included.push(...day.targets.filter(t=>t.source_group==='approved_evidence'));if(i<5)held.push(...day.targets.filter(t=>t.source_group==='withheld_exception'));}
+ assert.equal(included.length,319);assert.equal(new Set(included.map(t=>t.source_url)).size,319);
+ assert.equal(included.reduce((n,t)=>n+t.claim_ids.length,0),736);
+ assert.equal(held.length,5);assert.equal(new Set(held.map(t=>t.directory_keys[0])).size,5);
+ assert.equal(plan(offset(anchor,15)).selected_approved_sources,4);
+ assert.equal(plan(offset(anchor,15)).selected_targets,5);
+ assert.equal(plan(offset(anchor,16)).approved_slice,1);
+ assert.equal(plan(offset(anchor,5)).exception_slice,1);
  assert.throws(()=>plan('2026-12-26'),error('INVALID_MONITOR_DATE'));
 });
-test('exception-only plan selects all nine hold sources, never approved claims',()=>{
- const p=plan(anchor,'exceptions_only');assert.equal(p.selected_targets,9);
+test('exception-only plan selects all five hold sources, never approved claims',()=>{
+ const p=plan(anchor,'exceptions_only');assert.equal(p.selected_targets,5);
  assert.equal(p.selected_linked_claims,0);assert.equal(p.approved_slice,null);
  assert(p.targets.every(t=>t.source_group==='withheld_exception'&&t.next_review_requirement));
 });
@@ -252,7 +254,7 @@ test('global phase budget stops later targets and records partial run instead of
 });
 test('exception transport success never closes the hold',async()=>{
  const a=adapter();const p=plan(anchor,'exceptions_only');const r=await checkPlan(p,a.transport);
- assert.equal(r.results.length,9);assert(r.results.every(x=>x.exception_status==='withheld_source_exception'&&x.linked_claim_count===0&&x.next_review_requirement));
+ assert.equal(r.results.length,5);assert(r.results.every(x=>x.exception_status==='withheld_source_exception'&&x.linked_claim_count===0&&x.next_review_requirement));
  assert.equal(r.exit_code,0);
 });
 test('strict CLI flags reject arbitrary URLs, dates, budget overrides, writes and combined modes',()=>{
@@ -274,13 +276,13 @@ test('isolated offline preflight reads no network, writes no repo files, and val
  const r=await f.run([],a.transport);noMutations(r);
  assert.equal(r.status,'source_check_plan_ready');assert.equal(r.exit_code,0);assert.equal(r.baseline.verified,true);
  assert.equal(r.plan.total_source_urls,324);assert.equal(r.plan.selected_targets,22);assert.equal(r.source_network_requests,0);assert.equal(r.dns_queries,0);
- assert.equal(r.build,'CM52-SOURCE-AVAILABILITY-MONITOR-2');assert.equal(r.network_policy.dns_resolution_method,'system_lookup_isolated_child_process');
+ assert.equal(r.build,'CM52-SOURCE-AVAILABILITY-MONITOR-3');assert.equal(r.network_policy.dns_resolution_method,'system_lookup_isolated_child_process');
  assert.equal(r.network_policy.dns_override_or_direct_resolver_fallback,false);
  assert.deepEqual(f.fileHashes(),before);
 });
 test('isolated live daily and exception checks are read-only and re-validate after every run',async t=>{
  const f=isolated(t),before=f.fileHashes();
- for(const [args,n] of [[['--live'],22],[['--live','--exceptions-only'],9]]){
+ for(const [args,n] of [[['--live'],22],[['--live','--exceptions-only'],5]]){
   const a=adapter(),r=await f.run(args,a.transport);noMutations(r);assert.equal(r.exit_code,0);
   assert.equal(r.run.results.length,n);assert.equal(r.source_network_requests,n);assert.equal(r.dns_queries,n);
   assert.equal(r.integrity.postflight_validated,true);assert.equal(r.integrity.inputs_unchanged_during_live_run,true);

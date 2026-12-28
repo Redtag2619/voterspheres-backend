@@ -6,13 +6,18 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 import {createHash} from 'node:crypto';
 import {LIMITS,digest,makePlan,checkPlan,safeSourceUrl} from './sourceAvailabilityCore.mjs';
 
-export const BUILD='CM52-SOURCE-AVAILABILITY-MONITOR-2';
+export const BUILD='CM52-SOURCE-AVAILABILITY-MONITOR-3';
 export const PINS=Object.freeze({
- cm51_deployed_commit:'da262d0',manifest_sha256:'eef6dbc3754e391c458328b8c073468c23a8d1aaf383f13432c328cc29ba7868',
- identity_sha256:'454ce5039e6794bd2a90fa1712cf293907ba0d5839e43440ee2a80a5e7a494f4',
- freshness_module_sha256:'b8405698bc9646ff49030655b579d468960fa6b27ed221a90e32f6c87622a5ac',
- exception_registry_sha256:'b22c73b8afcaf85cdd6ebd2edff07fed09e37fb6a659843c09ccb2eb5ef12007',
- cm49_reconciliation_sha256:'7c535efbc521eb39df4f9b0721b14c78e7f023d285dc99627245cd1d00189d31'
+ cm51_deployed_commit:"da262d0",
+ identity_sha256:"454ce5039e6794bd2a90fa1712cf293907ba0d5839e43440ee2a80a5e7a494f4",
+ cm49_reconciliation_sha256:"7c535efbc521eb39df4f9b0721b14c78e7f023d285dc99627245cd1d00189d31",
+ manifest_sha256:"1a83652a39ee3aa5784f718d690b181e77f3e0e6298f179271dddc05b6d00b66",
+ freshness_module_sha256:"3cc36a8fe641e3294fa2d844135dfdb0fbcf75e7a7df37894de3d505bdb3d01b",
+ exception_registry_sha256:"14a9da8d4ae183a8eb4db0e59c8cbf5275fb9e24249fd9e76747d82795cc9e01",
+ published_claims:736,
+ documented_firms:300,
+ exception_firms:5,
+ approved_source_urls:319
 });
 const MANIFEST='data/consultantQualifications.json',FRESHNESS='scripts/consultant-qualifications/monitorFreshness.mjs';
 const registryFile=fileURLToPath(new URL('./sourceExceptions.json',import.meta.url));
@@ -46,7 +51,7 @@ function safeBytes(root,rel){
 export function validateRegistry(registry,fresh,pins=PINS){
  check(exact(registry,['schema','baseline_manifest_sha256','cm49_reconciliation_sha256','exceptions'])&&
   registry.schema==='cm52-closed-research-exceptions-v1'&&registry.baseline_manifest_sha256===pins.manifest_sha256&&
-  registry.cm49_reconciliation_sha256===pins.cm49_reconciliation_sha256&&Array.isArray(registry.exceptions)&&registry.exceptions.length===9,'EXCEPTION_REGISTRY_INVALID');
+  registry.cm49_reconciliation_sha256===pins.cm49_reconciliation_sha256&&Array.isArray(registry.exceptions)&&registry.exceptions.length===pins.exception_firms,'EXCEPTION_REGISTRY_INVALID');
  const seen=new Set();
  for(const r of registry.exceptions){
   check(exact(r,['directory_key','firm_name','source_url','status','next_review_requirement'])&&typeof r.directory_key==='string'&&
@@ -78,12 +83,12 @@ export async function preflight({root=process.cwd(),asOf=utcToday(),pins=PINS,re
   throw new MonitorError('CM51_BASELINE_REJECTED_'+code);
  }
  check(fresh.ok===true&&fresh.baseline.verified===true&&fresh.baseline.current_manifest_sha256===pins.manifest_sha256&&
-  fresh.baseline.canonical_identity_sha256===pins.identity_sha256&&fresh.inventory.canonical_firms===305&&fresh.inventory.published_claims===732&&
-  fresh.inventory.historically_documented_firms===296&&fresh.inventory.source_exception_firms===9&&fresh.integrity.inputs_unchanged_during_run===true,'CM51_BASELINE_INCOMPATIBLE');
+  fresh.baseline.canonical_identity_sha256===pins.identity_sha256&&fresh.inventory.canonical_firms===305&&fresh.inventory.published_claims===pins.published_claims&&
+  fresh.inventory.historically_documented_firms===pins.documented_firms&&fresh.inventory.source_exception_firms===pins.exception_firms&&fresh.integrity.inputs_unchanged_during_run===true,'CM51_BASELINE_INCOMPATIBLE');
  const manifestBytes=safeBytes(rroot,MANIFEST);
  let manifest,registry;
  try{manifest=parse(manifestBytes);registry=parse(regBytes);}catch{throw new MonitorError('MONITOR_JSON_INVALID');}
- check(exact(manifest,['schema','records','content_sha256'])&&Array.isArray(manifest.records)&&manifest.records.length===732&&
+ check(exact(manifest,['schema','records','content_sha256'])&&Array.isArray(manifest.records)&&manifest.records.length===pins.published_claims&&
   manifest.content_sha256===pins.manifest_sha256&&digest({schema:manifest.schema,records:manifest.records})===pins.manifest_sha256,'MANIFEST_CONTENT_PIN_MISMATCH');
  validateRegistry(registry,fresh,pins);
  check(hash(safeBytes(rroot,FRESHNESS))===hash(freshBytes)&&hash(safeBytes(regRoot,path.basename(registryPath)))===hash(regBytes),'INPUT_CHANGED_DURING_PREFLIGHT');
@@ -130,8 +135,8 @@ export async function execute({args=[],root=process.cwd(),asOf=utcToday(),pins=P
    baseline:{verified:true,cm51_deployed_commit:pins.cm51_deployed_commit,manifest_sha256:pins.manifest_sha256,
     canonical_identity_sha256:pins.identity_sha256,normalized_exception_registry_file_sha256:pins.exception_registry_sha256,
     checksum_is_authentication:false},
-   inventory:{canonical_firms:305,published_claims:732,historically_documented_firms:296,active_claims:before.fresh.inventory.active_claims,
-    active_documented_firms:before.fresh.inventory.active_documented_firms,source_exception_firms:9,qualification_freshness_status:before.fresh.status},
+   inventory:{canonical_firms:305,published_claims:pins.published_claims,historically_documented_firms:pins.documented_firms,active_claims:before.fresh.inventory.active_claims,
+    active_documented_firms:before.fresh.inventory.active_documented_firms,source_exception_firms:pins.exception_firms,qualification_freshness_status:before.fresh.status},
    network_policy:rules(),plan:summarizedPlan(plan),all_source_urls_covered_this_run:false,
    note:'HTTP responses assess reachability only. No source content, current service scope, professional quality or exception resolution is certified.'};
   if(!options.live)return {...info,...protection(),ok:true,status:'source_check_plan_ready',exit_code:0,

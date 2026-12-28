@@ -342,7 +342,7 @@
       "reviewer": "mark stephens"
     },
     {
-      "id": "39fb38d611ca8c1a2f9b30c4b14ee375ed85b542a1dc07e52e6a4b5a76046d11",
+      "id": "cecc0fe530e03aba1f12f6bd67597a4e88362b2fcbaf19525fa14de64f73dcd1",
       "claim": {
         "directory_key": "directory:web:changeresearch.com",
         "firm_name": "Change Research",
@@ -351,11 +351,11 @@
         "source_kind": "firm_published",
         "source_url": "https://changeresearch.com/services/custom-polls",
         "source_publisher": "Change Research",
-        "source_observed_on": "2026-12-26",
-        "evidence_summary": "The custom polling service page describes designing and conducting surveys to measure public opinion.",
+        "source_observed_on": "2026-12-28",
+        "evidence_summary": "The Custom Polls service page describes designing and conducting customized public opinion surveys based on client research questions.",
         "valid_until": null
       },
-      "reviewed_on": "2026-12-26",
+      "reviewed_on": "2026-12-28",
       "reviewer": "mark stephens"
     },
     {
@@ -444,7 +444,7 @@
       "reviewer": "mark stephens"
     },
     {
-      "id": "6ac32b2b7fbfe1852a63ae1b2ddbedb7b79f672d26e0a624cbd432cd9643b2cd",
+      "id": "86e3e823a534319827537be9b44382dfd8dc3a526d375ab0e3cd3584203394a8",
       "claim": {
         "directory_key": "directory:web:changeresearch.com",
         "firm_name": "Change Research",
@@ -453,15 +453,15 @@
         "source_kind": "firm_published",
         "source_url": "https://changeresearch.com/services/custom-polls",
         "source_publisher": "Change Research",
-        "source_observed_on": "2026-12-26",
-        "evidence_summary": "The firm describes analyst briefings, survey tables and cross-tabulated results delivered through its data portal.",
+        "source_observed_on": "2026-12-28",
+        "evidence_summary": "The Custom Polls page describes survey results delivered through its data portal, including cross-tabulations, downloadable reports and analyst briefings.",
         "valid_until": null
       },
-      "reviewed_on": "2026-12-26",
+      "reviewed_on": "2026-12-28",
       "reviewer": "mark stephens"
     },
     {
-      "id": "913405e59cb187b8d238d1a1783f1eef518c5607374442565161e209c3d070d4",
+      "id": "d25040627fd6f92d744098349b0f10799f10c3d41d05e9c03fcea0fea973ac84",
       "claim": {
         "directory_key": "directory:web:changeresearch.com",
         "firm_name": "Change Research",
@@ -470,11 +470,11 @@
         "source_kind": "firm_published",
         "source_url": "https://changeresearch.com/company",
         "source_publisher": "Change Research",
-        "source_observed_on": "2026-12-26",
-        "evidence_summary": "The company history explicitly lists 2017 as the founding year.",
+        "source_observed_on": "2026-12-28",
+        "evidence_summary": "The official company history explicitly identifies 2017 as the founding year.",
         "valid_until": null
       },
-      "reviewed_on": "2026-12-26",
+      "reviewed_on": "2026-12-28",
       "reviewer": "mark stephens"
     },
     {
@@ -546,7 +546,7 @@
       "reviewer": "mark stephens"
     },
     {
-      "id": "cb58cfd992d9651fa870589eead3f37183b11057ef694d61a0fb15526efd4eab",
+      "id": "b9030b27b0df090d7b233392c134bfc0b2ebd844c8302d793586ad84baa7f13b",
       "claim": {
         "directory_key": "directory:web:changeresearch.com",
         "firm_name": "Change Research",
@@ -555,11 +555,11 @@
         "source_kind": "firm_published",
         "source_url": "https://changeresearch.com/services/custom-polls",
         "source_publisher": "Change Research",
-        "source_observed_on": "2026-12-26",
-        "evidence_summary": "The page identifies Dynamic Online Sampling as its survey recruitment approach.",
+        "source_observed_on": "2026-12-28",
+        "evidence_summary": "The Custom Polls page identifies Dynamic Online Sampling as the methodology used to recruit survey respondents for each geographic sample.",
         "valid_until": null
       },
-      "reviewed_on": "2026-12-26",
+      "reviewed_on": "2026-12-28",
       "reviewer": "mark stephens"
     },
     {
@@ -12444,7 +12444,75 @@
       },
       "reviewed_on": "2026-12-27",
       "reviewer": "mark stephens"
+    },
+    {
+      "id": "7d7bea2cc364a034ac1360faad04a57258c6695ee10d0b8bc2f94626f8e3f5e9",
+      "claim": {
+        "directory_key": "directory:web:somethingelse.com",
+        "firm_name": "Something Else Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://somethingelse.com/what-we-do/",
+        "source_publisher": "Something Else Strategies",
+        "source_observed_on": "2026-12-28",
+        "evidence_summary": "The firm describes developing customized creative and storytelling for clients on its What We Do page.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-28",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "7f570eff80e00bc44db005f02eeaa3fe71ce96e964df433e46519279198b3ae2",
+      "claim": {
+        "directory_key": "directory:web:torres-ky.com",
+        "firm_name": "Torres Consulting, L.L.C.",
+        "kind": "service",
+        "value": "project_management",
+        "source_kind": "firm_published",
+        "source_url": "https://www.torres-ky.com/",
+        "source_publisher": "Torres Consulting, L.L.C.",
+        "source_observed_on": "2026-12-28",
+        "evidence_summary": "The firm lists program implementation among its offered services and describes its capacity to manage client initiatives.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-28",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "9d44a6e8b8d6c00997309b34887080a4e5e1698dc906fc022145617fccf83d10",
+      "claim": {
+        "directory_key": "directory:web:doylestrategiesllc.com",
+        "firm_name": "Doyle Strategies",
+        "kind": "service",
+        "value": "creative_production",
+        "source_kind": "firm_published",
+        "source_url": "https://www.doylestrategiesllc.com/",
+        "source_publisher": "Doyle Strategies",
+        "source_observed_on": "2026-12-28",
+        "evidence_summary": "The firm describes developing advertisements for clients and providing media services and ongoing client support.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-28",
+      "reviewer": "mark stephens"
+    },
+    {
+      "id": "d93ea98f07f0f987186a233e4084d12711099499fe26458ba62b636901f77a63",
+      "claim": {
+        "directory_key": "directory:web:breaksomething.net",
+        "firm_name": "Break Something",
+        "kind": "service",
+        "value": "digital_services",
+        "source_kind": "firm_published",
+        "source_url": "https://breaksomething.net/",
+        "source_publisher": "Break Something",
+        "source_observed_on": "2026-12-28",
+        "evidence_summary": "The firm describes itself as a full-service advertising agency specializing in digital tactics and as a provider of online fundraising services.",
+        "valid_until": null
+      },
+      "reviewed_on": "2026-12-28",
+      "reviewer": "mark stephens"
     }
   ],
-  "content_sha256": "eef6dbc3754e391c458328b8c073468c23a8d1aaf383f13432c328cc29ba7868"
+  "content_sha256": "1a83652a39ee3aa5784f718d690b181e77f3e0e6298f179271dddc05b6d00b66"
 }

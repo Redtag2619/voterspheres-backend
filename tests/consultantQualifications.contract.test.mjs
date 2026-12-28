@@ -19,9 +19,9 @@ function fake(inventory=rows()){
  return {pool:{connect:async()=>client},calls};
 }
 const reader=layer=>createDirectoryReader({load:async()=>({prior,deps}),loadQualifications:()=>layer});
-test('actual canonical index reconciles all 305 identities; initial installed manifest intentionally contains zero approvals',()=>{
+test('actual canonical index reconciles all 305 identities; installed qualification layer is available',()=>{
  assert.equal(index.size,305);const d=loadQualificationLayer(root,prior,deps);assert.equal(d.status,'available');
- // The initial release is empty; later manually reviewed manifests may legitimately add claims.
+ // Reviewed manifests evolve; inactive evidence is intentionally withheld at runtime.
  assert(Array.isArray(d.records));
 });
 test('candidate IDs tied to exact evidence and canonical identities; worksheet starts entirely pending',()=>{

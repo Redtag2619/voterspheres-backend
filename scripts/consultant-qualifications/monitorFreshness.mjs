@@ -5,7 +5,7 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {pathToFileURL} from 'node:url';
 
-export const BUILD='CM51-QUALIFICATION-FRESHNESS-MONITOR-1';
+export const BUILD='CM51-QUALIFICATION-FRESHNESS-MONITOR-2';
 const DAY=86400000, MAX_FILE=5_000_000, DETAIL_LIMIT=20;
 const MANIFEST='data/consultantQualifications.json';
 const CONFIG='scripts/contact-enrichment/coverage5b-baseline.json';
@@ -19,21 +19,11 @@ const PINS=Object.freeze({
 // Approved CM.4 closeout from Render commit 0c42cd6. An intentional renewal or
 // directory change needs a new reviewed, version-controlled baseline; no CLI pin override.
 export const BASELINE=Object.freeze({
- commit:'0c42cd6',
- manifest_sha256:'eef6dbc3754e391c458328b8c073468c23a8d1aaf383f13432c328cc29ba7868',
- identity_sha256:'454ce5039e6794bd2a90fa1712cf293907ba0d5839e43440ee2a80a5e7a494f4',
- canonical_firms:305, published_claims:732, documented_firms:296,
- exception_keys:Object.freeze([
-  'directory:web:breaksomething.net',
-  'directory:web:brightlinecomms.com',
-  'directory:web:doylestrategiesllc.com',
-  'directory:web:jtdstrategies.com',
-  'directory:web:mhbmedia.com',
-  'directory:web:screenstrategiesmedia.com',
-  'directory:web:somethingelse.com',
-  'directory:web:sweeneycampaigns.com',
-  'directory:web:torres-ky.com'
- ])
+ commit:"0c42cd6",
+ manifest_sha256:"1a83652a39ee3aa5784f718d690b181e77f3e0e6298f179271dddc05b6d00b66",
+ identity_sha256:"454ce5039e6794bd2a90fa1712cf293907ba0d5839e43440ee2a80a5e7a494f4",
+ canonical_firms:305, published_claims:736, documented_firms:300,
+ exception_keys:Object.freeze(["directory:web:brightlinecomms.com","directory:web:jtdstrategies.com","directory:web:mhbmedia.com","directory:web:screenstrategiesmedia.com","directory:web:sweeneycampaigns.com"])
 });
 class MonitorError extends Error{constructor(code){super(code);this.code=code;}}
 const check=(ok,code)=>{if(!ok)throw new MonitorError(code);};

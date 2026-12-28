@@ -79,13 +79,13 @@ export function makePlan({manifest,registry,asOf,mode='daily'}){
   return {source_url:u.href,source_group:'withheld_exception',claim_ids:[],directory_keys:[r.directory_key],next_review_requirement:r.next_review_requirement};
  }).sort((a,b)=>cmp(a.directory_keys[0],b.directory_keys[0]));
  check(new Set(exceptions.map(x=>x.source_url)).size===exceptions.length,'DUPLICATE_EXCEPTION_SOURCE');
- check(approved.length===315&&exceptions.length===9&&manifest.records.length===732,'SOURCE_URL_BASELINE_COUNT_MISMATCH');
+ check(approved.length===319&&exceptions.length===5&&manifest.records.length===736,'SOURCE_URL_BASELINE_COUNT_MISMATCH');
  const day=(Date.parse(asOf)-Date.parse(ANCHOR))/DAY,slices=Math.ceil(approved.length/LIMITS.evidencePerDay);
- const evidenceSlice=day%slices,exceptionSlice=day%exceptions.length;
- const targets=mode==='daily'?[...approved.slice(evidenceSlice*LIMITS.evidencePerDay,(evidenceSlice+1)*LIMITS.evidencePerDay),exceptions[exceptionSlice]]:exceptions;
+ const evidenceSlice=day%slices,exceptionSlice=exceptions.length?day%exceptions.length:null;
+ const targets=mode==='daily'?[...approved.slice(evidenceSlice*LIMITS.evidencePerDay,(evidenceSlice+1)*LIMITS.evidencePerDay),...(exceptionSlice===null?[]:[exceptions[exceptionSlice]])]:exceptions;
  check(targets.length<=LIMITS.maximumTargets,'TARGET_LIMIT_EXCEEDED');
  const plan={as_of_utc:asOf,scope:mode,manifest_sha256:manifest.content_sha256,exception_registry_content_sha256:digest(registry),rotation_anchor_utc:ANCHOR,approved_evidence_rotation_days:slices,
-  exception_rotation_days:exceptions.length,approved_slice:mode==='daily'?evidenceSlice+1:null,exception_slice:mode==='daily'?exceptionSlice+1:null,
+  exception_rotation_days:exceptions.length,approved_slice:mode==='daily'?evidenceSlice+1:null,exception_slice:mode==='daily'&&exceptionSlice!==null?exceptionSlice+1:null,
   approved_source_urls:approved.length,exception_source_urls:exceptions.length,total_source_urls:approved.length+exceptions.length,
   manifest_claims:manifest.records.length,selected_approved_sources:targets.filter(x=>x.source_group==='approved_evidence').length,
   selected_exception_sources:targets.filter(x=>x.source_group==='withheld_exception').length,

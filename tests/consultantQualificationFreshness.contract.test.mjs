@@ -37,7 +37,7 @@ const fixtureRecord=(key,value,source=now,review=source,extra={})=>{
 const fixtureCred=(key,source=now,until=offset(source,20))=>fixtureRecord(key,'Synthetic credential',source,source,{
  kind:'credential',source_kind:'issuer_published',source_url:'https://aapor.org/',source_publisher:'Synthetic issuer',valid_until:until});
 function fullManifest(source=now){
- const records=ids.flatMap((k,i)=>[fixtureRecord(k,specialties[0],source),fixtureRecord(k,specialties[1],source),...(i<140?[fixtureRecord(k,specialties[2],source)]:[])]);
+ const records=ids.flatMap((k,i)=>[fixtureRecord(k,specialties[0],source),fixtureRecord(k,specialties[1],source),...(i<136?[fixtureRecord(k,specialties[2],source)]:[])]);
  return qual.makeManifest(records);
 }
 function fixtureBaseline(m){
@@ -46,8 +46,8 @@ function fixtureBaseline(m){
   documented_firms:documented.size,exception_keys:[...index.keys()].filter(k=>!documented.has(k)).sort()};
 }
 const full=fullManifest();
-assert.equal(full.records.length,732);
-assert.equal(new Set(full.records.map(r=>r.claim.directory_key)).size,296);
+assert.equal(full.records.length,736);
+assert.equal(new Set(full.records.map(r=>r.claim.directory_key)).size,300);
 const evaluate=(m,asOf=now,options={})=>evaluateFreshness({manifest:m,index,prior,qual,asOf,baseline:fixtureBaseline(m),...options});
 function isolated(t,m=full){
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'vs-cm51-test-'));
@@ -76,22 +76,22 @@ const assertSafe=r=>{
  assert(!JSON.stringify(r).includes('Synthetic freshness test fixture only'));
 };
 
-test('production CM.4 closeout pins match Render and the canonical identity partition',()=>{
+test('CM.5.4 reviewed production pins retain the CM.4 historical anchor and the canonical identity partition',()=>{
  assert.equal(BASELINE.commit,'0c42cd6');
- assert.equal(BASELINE.manifest_sha256,'eef6dbc3754e391c458328b8c073468c23a8d1aaf383f13432c328cc29ba7868');
- assert.equal(index.size,305);assert.equal(BASELINE.canonical_firms,305);assert.equal(BASELINE.published_claims,732);
- assert.equal(BASELINE.documented_firms,296);assert.equal(BASELINE.exception_keys.length,9);
+ assert.equal(BASELINE.manifest_sha256,'1a83652a39ee3aa5784f718d690b181e77f3e0e6298f179271dddc05b6d00b66');
+ assert.equal(index.size,305);assert.equal(BASELINE.canonical_firms,305);assert.equal(BASELINE.published_claims,736);
+ assert.equal(BASELINE.documented_firms,300);assert.equal(BASELINE.exception_keys.length,5);
  assert.equal(fixtureBaseline(full).identity_sha256,qual.digest([...index].sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0)));
  assert.deepEqual(fixtureBaseline(full).exception_keys,[...BASELINE.exception_keys]);
  assert(Object.isFrozen(BASELINE));assert(Object.isFrozen(BASELINE.exception_keys));
 });
-test('healthy full synthetic baseline reconciles 732 records, 296 active firms, 9 exceptions',()=>{
+test('healthy full synthetic baseline reconciles 736 records, 300 active firms, 5 exceptions',()=>{
  const r=evaluate(full);assertSafe(r);
  assert.equal(r.status,'healthy');assert.equal(r.exit_code,0);assert.equal(r.ok,true);
- assert.equal(r.inventory.canonical_firms,305);assert.equal(r.inventory.published_claims,732);
- assert.equal(r.inventory.historically_documented_firms,296);assert.equal(r.inventory.active_documented_firms,296);
- assert.equal(r.inventory.active_documentation_pct,97.05);assert.equal(r.inventory.expired_claims,0);
- assert.equal(r.inventory.source_exception_firms,9);assert.equal(r.inventory.firms_without_active_claims,9);
+ assert.equal(r.inventory.canonical_firms,305);assert.equal(r.inventory.published_claims,736);
+ assert.equal(r.inventory.historically_documented_firms,300);assert.equal(r.inventory.active_documented_firms,300);
+ assert.equal(r.inventory.active_documentation_pct,98.36);assert.equal(r.inventory.expired_claims,0);
+ assert.equal(r.inventory.source_exception_firms,5);assert.equal(r.inventory.firms_without_active_claims,5);
  assert.equal(r.freshness.earliest_future_inactive_on,offset(now,366));
  assert.deepEqual(r.alerts,[]);assert.equal(r.action_items.count,0);
 });
@@ -120,10 +120,10 @@ test('credential valid_until is inclusive; first inactive date and limiting reas
 test('warning thresholds at 30, 60 and 90 days are inclusive, day 91 is healthy',()=>{
  for(const [days,band] of [[91,'beyond_90_days'],[90,'61_to_90_days'],[61,'61_to_90_days'],[60,'31_to_60_days'],[31,'31_to_60_days'],[30,'within_30_days'],[1,'within_30_days']]){
   const r=evaluate(full,offset(now,366-days));
-  assert.equal(r.exit_code,days===91?0:2);assert.equal(r.freshness.mutually_exclusive_claim_bands[band],732);
-  assert.equal(r.freshness.claims_inactive_within_90_days,days<=90?732:0);
-  assert.equal(r.freshness.claims_inactive_within_60_days,days<=60?732:0);
-  assert.equal(r.freshness.claims_inactive_within_30_days,days<=30?732:0);
+  assert.equal(r.exit_code,days===91?0:2);assert.equal(r.freshness.mutually_exclusive_claim_bands[band],736);
+  assert.equal(r.freshness.claims_inactive_within_90_days,days<=90?736:0);
+  assert.equal(r.freshness.claims_inactive_within_60_days,days<=60?736:0);
+  assert.equal(r.freshness.claims_inactive_within_30_days,days<=30?736:0);
  }
 });
 test('mixed deadlines separate cumulative windows, exclusive bins, and expired rows',()=>{
@@ -149,11 +149,11 @@ test('historically documented and active firm counts are separate; last-active-c
 });
 test('default alerts are bounded; details return all affected claim metadata with no reviewer, source URL or evidence text',()=>{
  const day=offset(now,366),brief=evaluate(full,day),detail=evaluate(full,day,{details:true});
- assert.equal(brief.action_items.count,732);assert.equal(brief.action_items.returned,20);assert.equal(brief.action_items.truncated,true);
- assert.equal(detail.action_items.returned,732);assert.equal(detail.action_items.truncated,false);assertSafe(detail);
+ assert.equal(brief.action_items.count,736);assert.equal(brief.action_items.returned,20);assert.equal(brief.action_items.truncated,true);
+ assert.equal(detail.action_items.returned,736);assert.equal(detail.action_items.truncated,false);assertSafe(detail);
  assert(detail.action_items.items.every(x=>!('reviewer'in x)&&!('source_url'in x)&&!('evidence_summary'in x)));
- assert.equal(detail.inventory.active_documented_firms,0);assert.equal(detail.inventory.historically_documented_firms,296);
- assert.equal(detail.inventory.source_exception_firms,9);
+ assert.equal(detail.inventory.active_documented_firms,0);assert.equal(detail.inventory.historically_documented_firms,300);
+ assert.equal(detail.inventory.source_exception_firms,5);
 });
 test('calendar arithmetic follows UTC through leap day without a calendar-year shortcut',()=>{
  const row=fixtureRecord(first,specialties[0],'2028-02-29','2028-02-29');
@@ -176,7 +176,7 @@ test('a structurally valid, recomputed but unapproved manifest change fails the 
 });
 test('canonical identity drift and exception-partition or count drift are detected',()=>{
  assert.throws(()=>evaluate(full,now,{baseline:{...fixtureBaseline(full),identity_sha256:'0'.repeat(64)}}),error('CANONICAL_IDENTITY_PIN_MISMATCH'));
- assert.throws(()=>evaluate(full,now,{baseline:{...fixtureBaseline(full),published_claims:731}}),error('CM49_BASELINE_COUNT_MISMATCH'));
+ assert.throws(()=>evaluate(full,now,{baseline:{...fixtureBaseline(full),published_claims:735}}),error('CM49_BASELINE_COUNT_MISMATCH'));
  assert.throws(()=>evaluate(full,now,{baseline:{...fixtureBaseline(full),exception_keys:[]}}),error('CM49_EXCEPTION_PARTITION_MISMATCH'));
 });
 test('future evidence and duplicate approved claims are rejected by the runtime validator',()=>{
@@ -217,7 +217,7 @@ test('isolated CLI fixture exercises health, warning and expiry exits with synth
   const m=fullManifest(offset(now,-age)),f=isolated(t,m);
   // Test-only CLI copy with the synthetic fixture checksum; never ship or install this copy.
   const script=path.join(f.root,'synthetic-cli.mjs');
-  fs.writeFileSync(script,fs.readFileSync(cli,'utf8').replace(BASELINE.manifest_sha256,m.content_sha256).replace("commit:'0c42cd6'","commit:'synthetic-fixture'"));
+  fs.writeFileSync(script,fs.readFileSync(cli,'utf8').replace(BASELINE.manifest_sha256,m.content_sha256).replace('commit:"0c42cd6"','commit:"synthetic-fixture"'));
   const before=f.inventory(),r=f.run(['--details'],script);
   assert.equal(r.exit,exit);assert.equal(r.report.status,status);assert.equal(r.report.exit_code,exit);assertSafe(r.report);
   assert.deepEqual(f.inventory(),before);
