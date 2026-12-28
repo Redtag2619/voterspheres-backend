@@ -679,6 +679,14 @@ export async function getIntelligenceRankings(filters = {}) {
   };
 }
 
+// Dedicated lightweight read of public fundraising rows; no PAC enrichment.
+export async function getIntelligenceRankingsDirectory(filters = {}) {
+  const { readPowerRankingsDirectory } = await import("./publicPowerRankingsDirectory.mjs");
+  return readPowerRankingsDirectory(filters, (sql, values) =>
+    dashboardReadQuery(sql, values, (text, params) => pool.query(text, params))
+  );
+}
+
 export async function getCandidateIntelligenceSummary(filters = {}) {
   const rows = await safeQuery(
     `

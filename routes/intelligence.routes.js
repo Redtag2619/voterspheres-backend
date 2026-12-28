@@ -10,6 +10,7 @@ import {
   getIntelligenceForecast,
   getIntelligenceMap,
   getIntelligenceRankings,
+  getIntelligenceRankingsDirectory,
   getIntelligenceSummary,
   getLiveFundraising
 } from "../services/intelligence.service.js";
@@ -116,6 +117,21 @@ router.get("/rankings", async (req, res) => {
     res.json(await getIntelligenceRankings(req.query || {}));
   } catch (error) {
     sendError(res, error, "Failed to load intelligence rankings");
+  }
+});
+
+// Versioned, paginated public research view; the original rankings route is unchanged.
+router.get("/rankings/directory", async (req, res) => {
+  res.set("Cache-Control", "no-store");
+  if (!req.user) return res.status(401).json({ ok: false, error: "Authentication required." });
+  if (!req.user.firm_id) return res.status(403).json({ ok: false, error: "Firm account required." });
+  try {
+    return res.json(await getIntelligenceRankingsDirectory(req.query || {}));
+  } catch (error) {
+    if (error?.code === "INVALID_PUBLIC_RANKINGS_QUERY") {
+      return res.status(400).json({ ok: false, error: "Invalid rankings search or page." });
+    }
+    return res.status(503).json({ ok: false, error: "Public rankings are currently unavailable." });
   }
 });
 
