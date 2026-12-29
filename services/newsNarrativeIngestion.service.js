@@ -1,9 +1,10 @@
+import { createTrackedImporter } from "./politicalSignalIngestionHistory.mjs";
 import axios from "axios";
 import { pool } from "../db/pool.js";
 import { positiveFirmId, safeArticleUrl } from "./politicalSignalIntegrity.mjs";
 import { createNewsImporter } from "./politicalSignalNewsCore.mjs";
 
-export const importNewsNarrativeSignals=createNewsImporter(pool,(url,options)=>axios.get(url,options));
+export const importNewsNarrativeSignals=createTrackedImporter(pool,"news",createNewsImporter(pool,(url,options)=>axios.get(url,options)));
 
 export async function getNarrativeDashboard({firmId}) {
  const tenant=positiveFirmId(firmId);

@@ -1,3 +1,4 @@
+import { createTrackedImporter } from "./politicalSignalIngestionHistory.mjs";
 import { pool } from "../db/pool.js";
 import { createFecImporter } from "./politicalSignalFecObservations.mjs";
 
@@ -10,4 +11,4 @@ export async function ensurePoliticalSignalsTable() {
 // This captured deployment has no amount fields in fec_candidates or candidates.
 // Preserve legacy candidate-observation keys; never label missing amounts as $0,
 // fabricate a cycle, or inject finance amounts from an unverified source.
-export const importPoliticalSignalsFromFec=createFecImporter(pool);
+export const importPoliticalSignalsFromFec=createTrackedImporter(pool,"fec",createFecImporter(pool));

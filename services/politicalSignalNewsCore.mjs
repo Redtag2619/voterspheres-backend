@@ -152,6 +152,13 @@ function observation(item,feed){
   state:detectState(`${item.title} ${item.summary}`),severity:narrative.severity,signal_score:narrative.score,risk:narrative.risk,url,observed_at:published,
   metadata:{dedupe_key:"news:"+url,feed_url:feed,narrative_direction:narrative.direction,classification_method:"keyword_heuristic_unverified",negative_terms:narrative.negativeHits,positive_terms:narrative.positiveHits,issue_terms:narrative.issueHits,published_at:published,ingestion_method:"approved_rss_ni12"}};
 }
+function requestFailure(error){
+ const raw=error?.response?.status;
+ const http_status=Number.isInteger(raw)&&raw>=100&&raw<=599?raw:null;
+ const failure_code=http_status===429?"rate_limited":http_status!==null?"http_failed":
+  ["ECONNABORTED","ETIMEDOUT","ERR_CANCELED"].includes(error?.code)?"timeout":"request_failed";
+ return {failure_code,http_status};
+}
 export function createNewsImporter(db,fetchFeed) {
  return async function ingest({firmId,feeds,limitPerFeed}={}){
   const sources=selectedFeeds(feeds),limit=boundedLimit(limitPerFeed,25,100);
@@ -159,12 +166,21 @@ export function createNewsImporter(db,fetchFeed) {
   await requireIndex(db); // no provider request before the scoped index is available
   const outcomes=[];let scanned=0,inserted=0,skipped=0,withheld=0,failed=0,writeFailed=false;
   for(const feed of sources){
-    if(writeFailed){outcomes.push({feed,status:"not_attempted_after_write_failure",scanned:0,inserted:0,skipped:0,withheld:0,failed:0});continue;}
-    const outcome={feed,status:"completed",scanned:0,inserted:0,skipped:0,withheld:0,failed:0};
+    if(writeFailed){outcomes.push({feed,status:"not_attempted_after_write_failure",started_at:null,finished_at:null,failure_code:null,http_status:null,scanned:0,inserted:0,skipped:0,withheld:0,failed:0});continue;}
+    const outcome={feed,status:"completed",started_at:new Date().toISOString(),finished_at:null,failure_code:null,http_status:null,scanned:0,inserted:0,skipped:0,withheld:0,failed:0};
     outcomes.push(outcome);
+    try {
     let items;
-    try {const response=await fetchFeed(feed,RSS_REQUEST_OPTIONS);items=readFeed(response.data,limit);}
-    catch {outcome.status="source_failed";continue;}
+    let response;
+    try {response=await fetchFeed(feed,RSS_REQUEST_OPTIONS);}
+    catch(error) {Object.assign(outcome,requestFailure(error),{status:"source_failed"});continue;}
+    const status=response?.status;
+    outcome.http_status=Number.isInteger(status)&&status>=100&&status<=599?status:null;
+    if(outcome.http_status!==null&&(outcome.http_status<200||outcome.http_status>=300)){
+      outcome.status="source_failed";outcome.failure_code=outcome.http_status===429?"rate_limited":"http_failed";continue;
+    }
+    try {items=readFeed(response?.data,limit);}
+    catch {outcome.status="source_failed";outcome.failure_code="rss_rejected";continue;}
     for(const item of items){
       scanned++;outcome.scanned++;
       const row=observation(item,feed);
@@ -172,9 +188,10 @@ export function createNewsImporter(db,fetchFeed) {
       try {
         if(await insertAtomically(db,tenant,row)){inserted++;outcome.inserted++;}
         else {skipped++;outcome.skipped++;}
-      }catch {failed++;outcome.failed++;outcome.status="write_failed";writeFailed=true;break;}
+      }catch {failed++;outcome.failed++;outcome.status="write_failed";outcome.failure_code="signal_write_failed";writeFailed=true;break;}
     }
     if(!items.length)outcome.status="no_source_items";
+    }finally{outcome.finished_at=new Date().toISOString();}
   }
   const complete=outcomes.filter(o=>["completed","no_source_items"].includes(o.status)).length;
   const anyFailure=complete!==sources.length;
