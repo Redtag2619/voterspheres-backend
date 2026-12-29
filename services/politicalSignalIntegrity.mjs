@@ -60,7 +60,17 @@ export function safeArticleUrl(raw) {
    return ["http:","https:"].includes(url.protocol)&&url.hostname&&!url.username&&!url.password?raw:null;
  }catch{return null;}
 }
-const reserved=new Set(["dedupe_key","feed_url","narrative_direction","negative_terms","positive_terms","issue_terms","published_at","classification_method","source_table","candidate_id","candidate_name","cycle","amount","amount_available","raw","workspace_match","source_observed_at","ingestion_method"]);
+const reserved=new Set(["ni251_evidence_classification","dedupe_key","feed_url","narrative_direction","negative_terms","positive_terms","issue_terms","published_at","classification_method","source_table","candidate_id","candidate_name","cycle","amount","amount_available","raw","workspace_match","source_observed_at","ingestion_method"]);
+// Manual intake cannot manufacture a public RSS record or a reviewed acceptance fixture.
+export function manualSignalType(value) {
+ const type=String(value??"").trim()||"general";
+ if(["news","acceptance_test"].includes(type.toLowerCase())){
+  const e=integrityError("NI12_MANUAL_SIGNAL_TYPE_NOT_ALLOWED");
+  e.message="Use a manual non-news signal type. Published news must enter through the news ingestion workflow.";
+  throw e;
+ }
+ return type;
+}
 export function manualMetadata(value) {
  if(value===undefined||value===null)return {};
  if(typeof value!=="object"||Array.isArray(value)||Object.keys(value).some(k=>reserved.has(k)||k==="__proto__"||k==="constructor"||k==="prototype"))

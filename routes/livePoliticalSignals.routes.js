@@ -7,7 +7,7 @@ import { pool } from "../db/pool.js";
 
 import { requireAuth } from "../middleware/auth.middleware.js";
 import { requireFirmAdministrator } from "../middleware/authorization.middleware.js";
-import { manualMetadata, safeArticleUrl, integrityError, ingestionHttpStatus } from "../services/politicalSignalIntegrity.mjs";
+import { manualMetadata, manualSignalType, safeArticleUrl, integrityError, ingestionHttpStatus } from "../services/politicalSignalIntegrity.mjs";
 
 import { emitRealtimeEvent } from "../services/realtime.service.js";
 
@@ -667,6 +667,7 @@ router.post("/", requireAuth, async (req, res) => {
       throw integrityError("NI12_INVALID_ARTICLE_URL");
     }
     const metadata = manualMetadata(req.body?.metadata);
+    const signalType = manualSignalType(req.body?.signal_type);
 
 
 
@@ -710,7 +711,7 @@ router.post("/", requireAuth, async (req, res) => {
 
       signal_type:
 
-        text(req.body.signal_type) || "general",
+        signalType,
 
       source: text(req.body.source) || "Manual",
 
