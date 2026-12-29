@@ -1,5 +1,6 @@
 import { requireEntitlement } from "../middleware/subscriptionEntitlement.middleware.js";
 import { createSignalDirectoryHandler } from "../services/politicalSignalDirectoryRoute.mjs";
+import { createReliabilityDashboardHandler } from "../services/politicalSignalReliabilityDashboard.mjs";
 import express from "express";
 
 import { pool } from "../db/pool.js";
@@ -299,6 +300,8 @@ function sendRouteError(res, error, fallbackMessage) {
 
 
 router.get("/directory", requireAuth, requireEntitlement("political_signals"), createSignalDirectoryHandler(pool, "all"));
+
+router.get("/reliability", requireAuth, requireFirmAdministrator, requireEntitlement("political_signals"), requireEntitlement("narrative_intelligence"), createReliabilityDashboardHandler(pool));
 
 router.get("/dashboard", requireAuth, async (req, res) => {
 
