@@ -236,7 +236,12 @@ app.use(
 app.use(cors(corsOptions));
 // Use the exact same allowlist for browser preflight requests.
 app.options("*", cors(corsOptions));
-app.use(morgan(process.env.NODE_ENV === "production" ? "combined" : "dev"));
+// Omit query strings and redact client portal credentials embedded in paths.
+morgan.token("vs-safe-path", req => {
+  const pathname=String(req.originalUrl || req.url || "/").split("?")[0];
+  return pathname.replace(/(\/api\/client-portal\/public\/)[^/]+/i, "$1[redacted]");
+});
+app.use(morgan(':remote-addr - [:date[clf]] ":method :vs-safe-path HTTP/:http-version" :status :res[content-length] :response-time ms'));
 
 app.post(
 

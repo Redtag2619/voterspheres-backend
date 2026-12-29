@@ -135,12 +135,9 @@ export function normalizePlan(value = "free") {
 }
 
 export function isPlatformAdmin(user = {}) {
-  const roleMatch = ["platform_admin", "super_admin"].includes(clean(user.role).toLowerCase());
-  const allowedEmails = clean(process.env.PLATFORM_ADMIN_EMAILS)
-    .split(",")
-    .map((email) => email.trim().toLowerCase())
-    .filter(Boolean);
-  return roleMatch || allowedEmails.includes(clean(user.email).toLowerCase());
+  // Only a current database-backed platform role may bypass subscription limits.
+  // Email addresses, firm-administrator roles and JWT role claims are not grants.
+  return ["platform_admin", "super_admin"].includes(clean(user?.role).toLowerCase());
 }
 
 export function hasMinimumPlan(currentPlan, minimumPlan = "starter") {
@@ -183,10 +180,18 @@ async function getOverrides(firmId) {
 
 export async function resolveFirmEntitlements({ firmId, planTier, user } = {}) {
   const platformAdmin = isPlatformAdmin(user);
-  const plan = getPlanDefinition(platformAdmin ? "enterprise" : planTier);
+  // Legacy active manual/beta firms retain their explicitly assigned plan.
+  // Explicitly canceled or inactive firms cannot regain capability through overrides.
+  // Past-due grace policy is deliberately unchanged pending operator approval.
+  const firmStatus = clean(user?.firm_status).toLowerCase();
+  const subscriptionStatus = clean(user?.subscription_status).toLowerCase();
+  const inactive = ["inactive","canceled","cancelled","disabled","suspended"].includes(firmStatus)
+    || ["inactive","canceled","cancelled","unpaid","incomplete","incomplete_expired","paused"].includes(subscriptionStatus);
+  const hasFirm = Number.isSafeInteger(Number(firmId)) && Number(firmId)>0;
+  const plan = getPlanDefinition(platformAdmin ? "enterprise" : hasFirm && !inactive ? planTier : "free");
   const entitlementSet = new Set(plan.entitlements);
   const limits = { ...plan.limits };
-  const overrides = platformAdmin ? [] : await getOverrides(firmId);
+  const overrides = platformAdmin || !hasFirm || inactive ? [] : await getOverrides(firmId);
 
   for (const override of overrides) {
     if (override.enabled) entitlementSet.add(override.entitlement_key);

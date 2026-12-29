@@ -67,7 +67,8 @@ const RULES = [
 ];
 
 function findRule(path = "") {
-  return RULES.find((rule) => path === rule.prefix || path.startsWith(`${rule.prefix}/`));
+  const normalized = String(path).toLowerCase();
+  return RULES.find((rule) => normalized === rule.prefix || normalized.startsWith(`${rule.prefix}/`));
 }
 
 function usageAmount(rule, req) {

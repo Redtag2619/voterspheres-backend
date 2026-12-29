@@ -1,8 +1,10 @@
 import {normalizeFirmSignupRole} from '../services/firmRolePolicy.js';
 import express from "express";
+import { requireAuth, getJwtSecret } from "../middleware/auth.middleware.js";
+import { requirePlatformOperator } from "../middleware/authorization.middleware.js";
+import { makeResetToken, resetResponse, resetTokenDigest, validResetPassword, redeemResetToken } from "../services/passwordRecoverySR12.mjs";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
-import crypto from "crypto";
 import nodemailer from "nodemailer";
 
 const router = express.Router();
@@ -306,7 +308,7 @@ async function ensureUniqueFirmSlug(baseSlug) {
 }
 
 function signToken(user) {
-  const secret = process.env.JWT_SECRET || "dev-secret";
+  const secret = getJwtSecret();
   return jwt.sign(
     {
       id: user.id,
@@ -315,7 +317,7 @@ function signToken(user) {
       firm_id: user.firm_id
     },
     secret,
-    { expiresIn: "7d" }
+    { expiresIn: "7d", algorithm: "HS256" }
   );
 }
 
@@ -385,7 +387,7 @@ async function sendPasswordResetEmail({ email, first_name, reset_link }) {
   return { sent: true };
 }
 
-router.get("/debug/db", async (_req, res) => {
+router.get("/debug/db", requireAuth, requirePlatformOperator, async (_req, res) => {
   try {
     const { db, source } = await getDb();
 
@@ -418,6 +420,7 @@ router.post("/signup", async (req, res) => {
     }
 
     const signupRole = normalizeFirmSignupRole(role);
+    getJwtSecret();
 
     try {
       await assertBetaSignupAccess(email, invite_code);
@@ -539,6 +542,7 @@ router.post("/login", async (req, res) => {
           last_name,
           email,
           password_hash,
+          is_active,
           role,
           firm_id
         from users
@@ -550,7 +554,7 @@ router.post("/login", async (req, res) => {
 
     const user = result.rows?.[0];
 
-    if (!user) {
+    if (!user || user.is_active === false) {
       return res.status(401).json({ error: "invalid email or password" });
     }
 
@@ -581,207 +585,65 @@ router.post("/login", async (req, res) => {
 });
 
 router.post("/forgot-password", async (req, res) => {
+  const email = normalizeEmail(req.body?.email || "");
+  if (!email) return res.status(400).json({ error: "Email is required" });
+  let digest = null;
   try {
+    // If SMTP is unavailable, do not create an undeliverable credential.
+    if (!createTransporter()) return res.status(200).json(resetResponse());
     await ensureAuthTables();
-
-    const email = normalizeEmail(req.body?.email || "");
-
-    if (!email) {
-      return res.status(400).json({ error: "Email is required" });
-    }
-
-    const userResult = await safeQuery(
-      `
-        SELECT id, first_name, email
-        FROM users
-        WHERE LOWER(email) = LOWER($1)
-        LIMIT 1
-      `,
-      [email]
-    );
-
-    const user = userResult.rows?.[0] || null;
-
-    if (!user) {
-      return res.status(200).json({
-        success: true,
-        message: "If that account exists, a reset link has been sent."
-      });
-    }
-
+    const result = await safeQuery(
+      "SELECT id, first_name, email FROM users WHERE LOWER(email)=LOWER($1) AND is_active IS DISTINCT FROM FALSE LIMIT 1",
+      [email]);
+    const user = result.rows?.[0];
+    if (!user) return res.status(200).json(resetResponse());
+    const issued = makeResetToken();
+    digest = issued.digest;
     await safeQuery(
-      `
-        UPDATE password_reset_tokens
-        SET used_at = NOW()
-        WHERE user_id = $1
-          AND used_at IS NULL
-      `,
-      [user.id]
-    );
-
-    const resetToken = crypto.randomBytes(32).toString("hex");
-    const expiresAt = new Date(Date.now() + 60 * 60 * 1000);
-
-    await safeQuery(
-      `
-        INSERT INTO password_reset_tokens (
-          user_id,
-          email,
-          reset_token,
-          expires_at,
-          created_at
-        )
-        VALUES ($1,$2,$3,$4,NOW())
-      `,
-      [user.id, user.email, resetToken, expiresAt]
-    );
-
-    const resetLink = `${getAppBaseUrl()}/reset-password?token=${resetToken}`;
-    const mailResult = await sendPasswordResetEmail({
-      email: user.email,
-      first_name: user.first_name,
-      reset_link: resetLink
+      "INSERT INTO password_reset_tokens (user_id,email,reset_token,expires_at,created_at) VALUES ($1,$2,$3,$4,NOW())",
+      [user.id,user.email,digest,new Date(Date.now()+3600000)]);
+    const mail = await sendPasswordResetEmail({
+      email:user.email, first_name:user.first_name,
+      reset_link:`${getAppBaseUrl()}/reset-password?token=${issued.token}`
     });
-
-    return res.status(200).json({
-      success: true,
-      message: "If that account exists, a reset link has been sent.",
-      email_sent: mailResult.sent,
-      email_status: mailResult.reason || "sent",
-      reset_link: mailResult.sent ? undefined : resetLink
-    });
-  } catch (error) {
-    return res.status(500).json({
-      error: error.message || "Forgot password failed"
-    });
+    if (!mail.sent) throw new Error("RESET_DELIVERY_UNAVAILABLE");
+    // Do not invalidate earlier delivered links from an unauthenticated request.
+    return res.status(200).json(resetResponse());
+  } catch {
+    if(digest) {
+      try { await safeQuery("UPDATE password_reset_tokens SET used_at=NOW() WHERE reset_token=$1 AND used_at IS NULL",[digest]); }
+      catch { console.error("[auth] reset credential cleanup failed"); }
+    }
+    console.error("[auth] password recovery delivery unavailable");
+    return res.status(200).json(resetResponse());
   }
 });
 
 router.post("/reset-password", async (req, res) => {
+  const digest = resetTokenDigest(req.body?.token);
+  const password = req.body?.password;
+  if (!validResetPassword(password)) return res.status(400).json({error:"Password must be at least 8 characters and at most 72 UTF-8 bytes."});
+  if (!digest) return res.status(400).json({error:"Invalid or expired reset link. Request a new link."});
   try {
     await ensureAuthTables();
-
-    const token = String(req.body?.token || "").trim();
-    const password = String(req.body?.password || "");
-
-    if (!token || !password) {
-      return res.status(400).json({ error: "Token and password are required" });
+    const eligible = await safeQuery("SELECT 1 FROM password_reset_tokens WHERE reset_token=$1 AND used_at IS NULL AND expires_at>NOW()",[digest]);
+    if (eligible.rows?.length !== 1) return res.status(400).json({error:"Invalid or expired reset link. Request a new link."});
+    const {db} = await getDb();
+    const hash = await bcrypt.hash(password,10);
+    if (!(await redeemResetToken(db,digest,hash))) {
+      return res.status(400).json({error:"Invalid or expired reset link. Request a new link."});
     }
-
-    if (password.length < 8) {
-      return res.status(400).json({ error: "Password must be at least 8 characters." });
-    }
-
-    const tokenResult = await safeQuery(
-      `
-        SELECT *
-        FROM password_reset_tokens
-        WHERE reset_token = $1
-        LIMIT 1
-      `,
-      [token]
-    );
-
-    const resetRow = tokenResult.rows?.[0] || null;
-
-    if (!resetRow) {
-      return res.status(400).json({ error: "Invalid reset token." });
-    }
-
-    if (resetRow.used_at) {
-      return res.status(400).json({ error: "This reset link has already been used." });
-    }
-
-    if (new Date(resetRow.expires_at).getTime() < Date.now()) {
-      return res.status(400).json({ error: "This reset link has expired." });
-    }
-
-    const passwordHash = await bcrypt.hash(password, 10);
-
-    await safeQuery(
-      `
-        UPDATE users
-        SET password_hash = $1
-        WHERE id = $2
-      `,
-      [passwordHash, resetRow.user_id]
-    );
-
-    await safeQuery(
-      `
-        UPDATE password_reset_tokens
-        SET used_at = NOW()
-        WHERE id = $1
-      `,
-      [resetRow.id]
-    );
-
-    await safeQuery(
-      `
-        UPDATE password_reset_tokens
-        SET used_at = NOW()
-        WHERE user_id = $1
-          AND id <> $2
-          AND used_at IS NULL
-      `,
-      [resetRow.user_id, resetRow.id]
-    );
-
-    return res.status(200).json({
-      success: true,
-      message: "Password reset successful. You can now log in."
-    });
-  } catch (error) {
-    return res.status(500).json({
-      error: error.message || "Reset password failed"
-    });
+    return res.status(200).json({success:true,message:"Password reset successful. You can now log in."});
+  } catch {
+    return res.status(500).json({error:"Reset password failed. Please request a new link."});
   }
 });
 
-router.get("/me", async (req, res) => {
-  try {
-    const auth = req.headers.authorization || "";
-    const token = auth.startsWith("Bearer ") ? auth.slice(7) : null;
-
-    if (!token) {
-      return res.status(401).json({ error: "Missing bearer token" });
-    }
-
-    const secret = process.env.JWT_SECRET || "dev-secret";
-    const decoded = jwt.verify(token, secret);
-
-    const result = await safeQuery(
-      `
-        select
-          u.id,
-          u.first_name,
-          u.last_name,
-          u.email,
-          u.role,
-          u.firm_id,
-          f.name as firm_name,
-          f.plan_tier,
-          f.status
-        from users u
-        left join firms f on f.id = u.firm_id
-        where u.id = $1
-        limit 1
-      `,
-      [decoded.id]
-    );
-
-    const user = result.rows?.[0];
-
-    if (!user) {
-      return res.status(404).json({ error: "User not found" });
-    }
-
-    return res.status(200).json(user);
-  } catch (error) {
-    return res.status(401).json({
-      error: error.message || "Unauthorized"
-    });
-  }
+router.get("/me", requireAuth, (req,res) => {
+  const { id, first_name, last_name, email, role, firm_id, firm_name,
+    plan_tier, firm_status, subscription_status, current_period_end } = req.user;
+  return res.status(200).json({ id, first_name, last_name, email, role, firm_id,
+    firm_name, plan_tier, status:firm_status, subscription_status, current_period_end });
 });
 
 export default router;

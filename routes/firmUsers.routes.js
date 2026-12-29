@@ -438,17 +438,8 @@ router.post("/:id/send-password-reset", async (req, res) => {
 
     if (platformAccount(user)) return res.status(403).json({error:"Platform account resets are not available through firm administration"});
 
+    if (!createTransporter()) return res.status(503).json({error:"Password reset email unavailable."});
     await ensurePasswordResetTable();
-
-    await safeQuery(
-      `
-        UPDATE password_reset_tokens
-        SET used_at = NOW()
-        WHERE user_id = $1
-          AND used_at IS NULL
-      `,
-      [user.id]
-    );
 
     const token = crypto.randomBytes(32).toString("hex");
     const expires = new Date(Date.now() + 60 * 60 * 1000);
@@ -463,7 +454,7 @@ router.post("/:id/send-password-reset", async (req, res) => {
         )
         VALUES ($1,$2,$3,$4)
       `,
-      [user.id, user.email, token, expires]
+      [user.id, user.email, "sha256:" + crypto.createHash("sha256").update(token).digest("hex"), expires]
     );
 
     const resetLink = `${getAppBaseUrl()}/reset-password?token=${token}`;
@@ -474,15 +465,19 @@ router.post("/:id/send-password-reset", async (req, res) => {
       reset_link: resetLink
     });
 
+    if (!mail.sent) {
+      await safeQuery("UPDATE password_reset_tokens SET used_at=NOW() WHERE reset_token=$1 AND used_at IS NULL",
+        ["sha256:" + crypto.createHash("sha256").update(token).digest("hex")]);
+      return res.status(503).json({error:"Password reset email unavailable. No manual link is issued."});
+    }
     return res.json({
-      success: true,
-      email_sent: mail.sent,
-      email_status: mail.reason || "sent",
-      reset_link: mail.sent ? undefined : resetLink
+      success: Boolean(mail.sent),
+      email_sent: Boolean(mail.sent),
+      email_status: mail.sent ? "sent" : "unavailable"
     });
   } catch (error) {
     return res.status(500).json({
-      error: error.message || "Failed to send reset"
+      error: "Failed to send reset"
     });
   }
 });

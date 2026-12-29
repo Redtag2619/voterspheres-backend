@@ -1,5 +1,6 @@
 import express from "express";
 import { requireAuth } from "../middleware/auth.middleware.js";
+import { requireFirmAdministrator, requireFirmContext } from "../middleware/authorization.middleware.js";
 import {
   createClientPortalAccess,
   getClientPortalDashboardByToken,
@@ -10,7 +11,7 @@ import {
 
 const router = express.Router();
 
-router.get("/admin/clients", requireAuth, async (req, res) => {
+router.get("/admin/clients", requireAuth, requireFirmAdministrator, requireFirmContext, async (req, res) => {
   try {
     const clients = await listClientPortalAccess({
       user: req.user || req.auth || {},
@@ -26,7 +27,7 @@ router.get("/admin/clients", requireAuth, async (req, res) => {
   }
 });
 
-router.post("/admin/clients", requireAuth, async (req, res) => {
+router.post("/admin/clients", requireAuth, requireFirmAdministrator, requireFirmContext, async (req, res) => {
   try {
     const client = await createClientPortalAccess({
       user: req.user || req.auth || {},
@@ -43,7 +44,7 @@ router.post("/admin/clients", requireAuth, async (req, res) => {
   }
 });
 
-router.put("/admin/clients/:id", requireAuth, async (req, res) => {
+router.put("/admin/clients/:id", requireAuth, requireFirmAdministrator, requireFirmContext, async (req, res) => {
   try {
     const client = await updateClientPortalAccess({
       user: req.user || req.auth || {},
@@ -61,7 +62,7 @@ router.put("/admin/clients/:id", requireAuth, async (req, res) => {
   }
 });
 
-router.put("/admin/clients/:id/revoke", requireAuth, async (req, res) => {
+router.put("/admin/clients/:id/revoke", requireAuth, requireFirmAdministrator, requireFirmContext, async (req, res) => {
   try {
     const client = await revokeClientPortalAccess({
       user: req.user || req.auth || {},

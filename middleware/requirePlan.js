@@ -1,19 +1,11 @@
+import { isPlatformAdmin, normalizePlan, resolveFirmEntitlements } from "../services/subscriptionEntitlements.service.js";
+
 const PLAN_LEVELS = {
   free: 0,
   starter: 1,
   pro: 2,
   enterprise: 3,
 };
-
-function normalizePlan(plan) {
-  const value = String(plan || "free").toLowerCase().trim();
-
-  if (["starter", "basic"].includes(value)) return "starter";
-  if (["pro", "professional"].includes(value)) return "pro";
-  if (["enterprise", "business"].includes(value)) return "enterprise";
-
-  return "free";
-}
 
 function hasRequiredPlan(currentPlan, requiredPlan) {
   const current = PLAN_LEVELS[normalizePlan(currentPlan)] ?? 0;
@@ -22,8 +14,14 @@ function hasRequiredPlan(currentPlan, requiredPlan) {
 }
 
 export function requirePlan(requiredPlan = "starter") {
-  return (req, res, next) => {
-    const currentPlan = req.auth?.planTier || "free";
+  return async (req, res, next) => {
+    if (!req.user?.id) return res.status(401).json({ error: "Authentication required" });
+    if (isPlatformAdmin(req.user)) return next();
+    let access;
+    try {
+      access = await resolveFirmEntitlements({firmId:req.user.firm_id,planTier:req.user.plan_tier,user:req.user});
+    } catch (error) { return next(error); }
+    const currentPlan = access.plan;
 
     if (!hasRequiredPlan(currentPlan, requiredPlan)) {
       return res.status(403).json({

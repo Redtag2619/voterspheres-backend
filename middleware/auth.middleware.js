@@ -23,7 +23,7 @@ function extractToken(req) {
   return queryToken || "";
 }
 
-function getJwtSecret() {
+export function getJwtSecret() {
   const secret = String(
     process.env.JWT_SECRET || ""
   ).trim();
@@ -78,7 +78,7 @@ function normalizeRole(value = "") {
 }
 
 function normalizePlanTier(value = "") {
-  return clean(value || "starter").toLowerCase();
+  return clean(value || "free").toLowerCase();
 }
 
 function normalizeFirmStatus(value = "") {
@@ -182,8 +182,7 @@ export async function requireAuth(
      * The database is authoritative for current user identity
      * and firm ownership.
      *
-     * Token firm claims are retained only as a compatibility
-     * fallback if the user record has no firm_id.
+     * Token firm claims are never used as a fallback.
      */
     const userResult = await pool.query(
       `
@@ -193,6 +192,7 @@ export async function requireAuth(
           u.last_name,
           u.email,
           u.role,
+          u.is_active,
           u.firm_id
         FROM users u
         WHERE u.id = $1
@@ -204,7 +204,7 @@ export async function requireAuth(
     const user =
       userResult.rows?.[0] || null;
 
-    if (!user) {
+    if (!user || user.is_active === false) {
       return unauthorized(
         res,
         "User not found"

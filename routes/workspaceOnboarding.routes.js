@@ -1,6 +1,16 @@
 import express from "express";
 import { pool } from "../db/pool.js";
 import { requireAuth } from "../middleware/auth.middleware.js";
+import { assertOwnedWorkspace, currentFirmId, positiveId } from "../middleware/authorization.middleware.js";
+async function requireOwnedWorkspace(req,res,next) {
+  const firmId=currentFirmId(req), workspaceId=positiveId(req.params.workspaceId);
+  if (!firmId) return res.status(403).json({error:"Firm access required"});
+  if (!workspaceId) return res.status(400).json({error:"Invalid workspace id"});
+  try {
+    if (!(await assertOwnedWorkspace(workspaceId,firmId))) return res.status(404).json({error:"Workspace not found"});
+    return next();
+  } catch { return res.status(503).json({error:"Workspace access unavailable"}); }
+}
 
 const router = express.Router();
 
@@ -251,7 +261,7 @@ async function insertActivity({
   return serializeActivity(result.rows[0]);
 }
 
-router.get("/:workspaceId/onboarding-checklist", requireAuth, async (req, res) => {
+router.get("/:workspaceId/onboarding-checklist", requireAuth, requireOwnedWorkspace, async (req, res) => {
   try {
     await ensureWorkspaceOnboardingTables();
 
@@ -283,7 +293,7 @@ router.get("/:workspaceId/onboarding-checklist", requireAuth, async (req, res) =
   }
 });
 
-router.get("/:workspaceId/onboarding-activity", requireAuth, async (req, res) => {
+router.get("/:workspaceId/onboarding-activity", requireAuth, requireOwnedWorkspace, async (req, res) => {
   try {
     await ensureWorkspaceOnboardingTables();
 
@@ -316,6 +326,7 @@ router.get("/:workspaceId/onboarding-activity", requireAuth, async (req, res) =>
 router.put(
   "/:workspaceId/onboarding-checklist/:itemId",
   requireAuth,
+  requireOwnedWorkspace,
   async (req, res) => {
     try {
       await ensureWorkspaceOnboardingTables();
@@ -443,7 +454,7 @@ router.put(
   }
 );
 
-router.delete("/:workspaceId/onboarding-checklist", requireAuth, async (req, res) => {
+router.delete("/:workspaceId/onboarding-checklist", requireAuth, requireOwnedWorkspace, async (req, res) => {
   try {
     await ensureWorkspaceOnboardingTables();
 

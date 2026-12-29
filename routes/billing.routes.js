@@ -10,6 +10,7 @@ import {
   stripe
 } from "../services/billingPlan.service.js";
 import { requireAuth } from "../middleware/auth.middleware.js";
+import { requireFirmAdministrator, requireFirmContext } from "../middleware/authorization.middleware.js";
 
 const router = express.Router();
 
@@ -30,8 +31,8 @@ function publicAppUrl(req) {
     process.env.FRONTEND_URL ||
     process.env.VERCEL_FRONTEND_URL ||
     process.env.PUBLIC_URL ||
-    req.headers.origin ||
-    "http://localhost:5173"
+    process.env.FRONTEND_APP_URL ||
+    (process.env.NODE_ENV === "production" ? "https://www.voterspheres.org" : "http://localhost:5173")
   ).replace(/\/$/, "");
 }
 
@@ -81,7 +82,7 @@ router.get("/config", async (req, res) => {
   }
 });
 
-router.get("/debug/me", requireAuth, async (req, res) => {
+router.get("/debug/me", requireAuth, requireFirmAdministrator, requireFirmContext, async (req, res) => {
   try {
     await ensureBillingColumns();
 
@@ -119,7 +120,7 @@ router.get("/debug/me", requireAuth, async (req, res) => {
   }
 });
 
-router.post("/checkout-session", requireAuth, async (req, res) => {
+router.post("/checkout-session", requireAuth, requireFirmAdministrator, requireFirmContext, async (req, res) => {
   try {
     if (!stripe) {
       return res.status(500).json({ error: "Missing STRIPE_SECRET_KEY" });
@@ -185,13 +186,7 @@ router.post("/checkout-session", requireAuth, async (req, res) => {
       }
     });
 
-    return res.json({
-      ok: true,
-      id: session.id,
-      url: session.url,
-      checkout_url: session.url,
-      session
-    });
+    return res.json({ok:true,id:session.id,url:session.url,checkout_url:session.url});
   } catch (error) {
     return res.status(500).json({
       error: error.message || "Failed to create checkout session"
@@ -199,7 +194,7 @@ router.post("/checkout-session", requireAuth, async (req, res) => {
   }
 });
 
-router.post("/portal-session", requireAuth, async (req, res) => {
+router.post("/portal-session", requireAuth, requireFirmAdministrator, requireFirmContext, async (req, res) => {
   try {
     if (!stripe) {
       return res.status(500).json({ error: "Missing STRIPE_SECRET_KEY" });
@@ -234,8 +229,7 @@ router.post("/portal-session", requireAuth, async (req, res) => {
     return res.json({
       ok: true,
       url: session.url,
-      portal_url: session.url,
-      session
+      portal_url: session.url
     });
   } catch (error) {
     return res.status(500).json({
