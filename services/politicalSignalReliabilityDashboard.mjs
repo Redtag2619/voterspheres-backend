@@ -12,6 +12,22 @@ const observations=["total","news","non_news","fec_or_fundraising","source_group
 const sourceFields=["source_id","latest_status","known_attempts","successful_attempts","failed_attempts","unconfirmed_runs","last_success_at","last_failure_at","consecutive_failures","failure_streak_lower_bound","recovery_events_in_window"];
 const alertFields=["alert_key","code","scope","state","severity","reason","activation_count","first_detected_at","last_observed_at","last_changed_at"];
 const pick=numbers;
+// NI23 audit exposes existing PostgreSQL timestamp columns as Date instances.
+// Normalize only these three typed values at the JSON boundary; the shared contract
+// continues to enforce canonical syntax, ordering, and the observation cutoff.
+const alertDateFields=["first_detected_at","last_observed_at","last_changed_at"];
+function projectAlert(row){
+ const alert=pick(row,alertFields);
+ for(const field of alertDateFields){
+  const value=alert[field];
+  if(value instanceof Date){
+   if(!Number.isFinite(value.getTime()))throw Error("NI24_INVALID_DASHBOARD");
+   alert[field]=value.toISOString();
+  }
+ }
+ return alert;
+}
+
 export async function readReliabilityDashboard(pool,firmValue,{monitor=monitorAlerts,inventoryReader=readInventory,historyReader=readHistory,policy=parsePolicy(process.env)}={}){
  const firmId=explicitFirm(firmValue);let inventory,history;
  const a=await monitor(pool,{mode:"audit",firmId,probe:false,policy,failOnCritical:false},{
@@ -29,7 +45,7 @@ export async function readReliabilityDashboard(pool,firmValue,{monitor=monitorAl
   run_window_per_kind:history.run_window_per_kind,
   runs:Object.fromEntries(["news","fec"].map(k=>[k,pick(history.inventory[k],runCounts)])),
   sources:a.observations.ingestion_sources.map(s=>pick(s,sourceFields)),
-  alerts:a.alerts.map(r=>pick(r,alertFields)),
+  alerts:a.alerts.map(projectAlert),
   active_conditions:a.active_conditions.map(r=>pick(r,["alert_key","severity","reason"])),
   unknown_conditions:[...a.unknown_conditions],
   retained_active_unobserved:[...a.retained_active_unobserved]};

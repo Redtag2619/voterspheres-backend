@@ -127,3 +127,35 @@ test("NI21 age-condition codes containing digits are accepted by the contract",a
  const d=await read(fixture(),history(),s);
  assert.ok(d.active_conditions.some(x=>x.alert_key==="NO_NEWS_RECORDED_WITHIN_72H:firm"));
 });
+test("PostgreSQL Date-valued active and resolved alert timestamps serialize to canonical ISO without modifying stored rows",async()=>{
+ const db=fixture();
+ const first=await monitorAlerts(db,{mode:"record",firmId:7,policy:DEFAULT_POLICY},readers(history(),snapshot({news_missing_link:2})));
+ assert.equal(first.ok,true);
+ const second=await monitorAlerts(db,{mode:"record",firmId:7,policy:DEFAULT_POLICY},readers(history(),snapshot({news_missing_key:2})));
+ assert.equal(second.ok,true);assert.equal(db.rows.length,2);
+ const dateFields=["first_detected_at","last_observed_at","last_changed_at"];
+ for(const r of db.rows)for(const k of dateFields)r[k]=new Date(r[k]);
+ const saved=structuredClone(db.rows);
+ const callsBefore=db.calls.length;
+ const d=await read(db,history(),snapshot({news_missing_key:2}));
+ assert.equal(d.stored_state.active,1);assert.equal(d.stored_state.resolved,1);
+ assert.equal(d.projected_state.active,1);assert.equal(d.projected_state.resolved,1);
+ for(const r of d.alerts){
+  const original=saved.find(x=>x.alert_key===r.alert_key);
+  for(const k of dateFields)assert.equal(r[k],original[k].toISOString());
+ }
+ assert.deepEqual(db.rows,saved);
+ assert.ok(db.calls.slice(callsBefore).every(([sql])=>!/(?:^INSERT|^UPDATE|^CREATE|^COMMIT|advisory_xact_lock|FOR UPDATE)/i.test(sql.trim())));
+ assert.equal(validateReliabilityDashboard(JSON.parse(JSON.stringify(d))).stored_state.active,1);
+});
+test("normalization is limited to actual Date objects; invalid, numeric, noncanonical or unordered times fail closed",async()=>{
+ const db=fixture();
+ const s=snapshot({news_missing_link:2}),h=history();
+ await monitorAlerts(db,{mode:"record",firmId:7,policy:DEFAULT_POLICY},readers(h,s));
+ const mutate=async(value,key="first_detected_at")=>readReliabilityDashboard(db,7,{policy:DEFAULT_POLICY,inventoryReader:async()=>s,historyReader:async()=>h,monitor:async(...args)=>{
+  const result=await monitorAlerts(...args);assert.equal(result.ok,true);
+  result.alerts[0][key]=value;return result;
+ }});
+ for(const v of [new Date(NaN),0,"2026-12-29T12:00:00Z",null])await assert.rejects(()=>mutate(v),/NI24_INVALID_DASHBOARD/);
+ await assert.rejects(()=>mutate(new Date("2099-01-01T00:00:00.000Z")),/NI24_INVALID_DASHBOARD/);
+});
