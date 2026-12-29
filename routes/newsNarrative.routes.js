@@ -1,3 +1,6 @@
+import { requireEntitlement } from "../middleware/subscriptionEntitlement.middleware.js";
+import { createSignalDirectoryHandler } from "../services/politicalSignalDirectoryRoute.mjs";
+import { pool } from "../db/pool.js";
 import express from "express";
 import { requireAuth } from "../middleware/auth.middleware.js";
 import { requireFirmAdministrator } from "../middleware/authorization.middleware.js";
@@ -9,6 +12,8 @@ function errorResponse(res,e,message){
  const status=[400,403,503].includes(e?.statusCode)?e.statusCode:500;
  return res.status(status).json({ok:false,error:message,code:safeRouteCode(e)});
 }
+router.get("/directory", requireAuth, requireEntitlement("narrative_intelligence"), createSignalDirectoryHandler(pool, "news"));
+
 router.get("/dashboard",requireAuth,async(req,res)=>{
  try {
    const firmId=positiveFirmId(req.user?.firm_id);

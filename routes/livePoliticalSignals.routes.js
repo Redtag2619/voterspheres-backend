@@ -1,3 +1,5 @@
+import { requireEntitlement } from "../middleware/subscriptionEntitlement.middleware.js";
+import { createSignalDirectoryHandler } from "../services/politicalSignalDirectoryRoute.mjs";
 import express from "express";
 
 import { pool } from "../db/pool.js";
@@ -295,6 +297,8 @@ function sendRouteError(res, error, fallbackMessage) {
 }
 
 
+
+router.get("/directory", requireAuth, requireEntitlement("political_signals"), createSignalDirectoryHandler(pool, "all"));
 
 router.get("/dashboard", requireAuth, async (req, res) => {
 
