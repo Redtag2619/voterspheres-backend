@@ -23,7 +23,9 @@ import {
   getCandidateIntelligenceSummary,
   dispatchCandidateIntelligenceAlerts,
 } from "../services/candidateIntelligence.service.js";
-import { requirePlatformOperator } from "../middleware/authorization.middleware.js";
+import { requirePlatformOperator, requireCurrentRoles } from "../middleware/authorization.middleware.js";
+import pool from "../config/database.js";
+import { createCampaignTeamHandler } from "../services/candidateCampaignTeam.mjs";
 import {
   normalizeFederalElectionCycle,
   sendElectionCycleError,
@@ -345,6 +347,9 @@ router.post("/:id/enrich-profile", requirePlatformOperator, async (req, res) => 
     });
   }
 });
+
+// Shared candidate profile writes are reserved for platform administrators (SR.1.2).
+router.patch("/:id/campaign-team", requireCurrentRoles("platform_admin", "super_admin"), createCampaignTeamHandler(pool));
 
 router.post("/:id/manual-profile", requirePlatformOperator, async (req, res) => {
   try {

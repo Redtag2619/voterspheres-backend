@@ -618,10 +618,7 @@ export async function enrichCandidateProfile(candidateId, options = {}) {
         campaign_address = COALESCE(EXCLUDED.campaign_address, candidate_profiles.campaign_address),
         phone = COALESCE(EXCLUDED.phone, candidate_profiles.phone),
         email = COALESCE(EXCLUDED.email, candidate_profiles.email),
-        chief_of_staff_name = COALESCE(EXCLUDED.chief_of_staff_name, candidate_profiles.chief_of_staff_name),
-        campaign_manager_name = COALESCE(EXCLUDED.campaign_manager_name, candidate_profiles.campaign_manager_name),
-        finance_director_name = COALESCE(EXCLUDED.finance_director_name, candidate_profiles.finance_director_name),
-        political_director_name = COALESCE(EXCLUDED.political_director_name, candidate_profiles.political_director_name),
+        -- Staff names are manually maintained; do not overwrite them with a stale refresh snapshot.
         press_contact_name = COALESCE(EXCLUDED.press_contact_name, candidate_profiles.press_contact_name),
         press_contact_email = COALESCE(EXCLUDED.press_contact_email, candidate_profiles.press_contact_email),
         facebook_url = COALESCE(EXCLUDED.facebook_url, candidate_profiles.facebook_url),
