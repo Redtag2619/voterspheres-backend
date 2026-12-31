@@ -2,6 +2,7 @@ import { runResumableMoneyImports } from "../services/resumableMoneyImports.serv
 import { readMoneyImportCoverage } from "../services/moneyImportCoverage.js";
 import {financeElectionCycle} from "../utils/financeElectionCycle.js";
 import express from "express";
+import {readMapDonorPreview} from "../services/electionMapDonorPreview.mjs";
 import { requirePlatformOperator } from "../middleware/authorization.middleware.js"; 
 import { pool } from "../db/pool.js";
 
@@ -443,6 +444,23 @@ router.get("/network", async (req, res) => {
   } catch (error) {
     res.status(error.statusCode || 500).json({
       error: error.message || "Failed to load donor network",
+    });
+  }
+});
+
+// Map preview is mounted behind the same authenticated finance entitlement.
+router.get("/network/map-preview", async (req, res) => {
+  res.set("Cache-Control", "no-store");
+  try {
+    res.json(await readMapDonorPreview(pool, req.query));
+  } catch (error) {
+    const status = error.statusCode === 400 ? 400 : 503;
+    res.status(status).json({
+      ok: false,
+      code: status === 400 ? "INVALID_MAP_DONOR_SCOPE" :
+        error.code === "MAP_DONOR_READ_TIMEOUT" ? "MAP_DONOR_READ_TIMEOUT" : "MAP_DONOR_UNAVAILABLE",
+      error: status === 400 ? "A valid candidate, state and election cycle are required." :
+        "Stored donor data could not be loaded. Retry the donor preview.",
     });
   }
 });
