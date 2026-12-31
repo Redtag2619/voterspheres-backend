@@ -1,5 +1,5 @@
 import express from "express";
-import { requirePlatformOperator } from "../middleware/authorization.middleware.js"; 
+import { requirePlatformOperator, requireFirmContext } from "../middleware/authorization.middleware.js";
 import { pool } from "../db/pool.js";
 
 const router = express.Router();
@@ -108,45 +108,11 @@ async function ensureVendorsTable() {
   await pool.query(`CREATE INDEX IF NOT EXISTS idx_vendors_status ON vendors(status)`);
 }
 
-async function seedVendorsIfEmpty() {
-  await ensureVendorsTable();
-
-  const { rows } = await pool.query(`SELECT COUNT(*)::int AS total FROM vendors`);
-  if (Number(rows[0]?.total || 0) > 0) return;
-
-  await pool.query(`
-    INSERT INTO vendors (
-      vendor_name,
-      name,
-      category,
-      status,
-      state,
-      city,
-      website,
-      email,
-      phone,
-      services,
-      capabilities,
-      coverage_area,
-      contract_value,
-      source,
-      source_updated_at
-    )
-    VALUES
-      ('Patriot Direct Mail','Patriot Direct Mail','Mail','active','GA','Atlanta','https://example.com','hello@example.com','','USPS political mail, high-volume drops, postal logistics','Direct mail, USPS escalation, campaign mail tracking','Southeast',85000,'manual_live_seed',NOW()),
-      ('Victory Digital','Victory Digital','Digital','active','AZ','Phoenix','https://example.com','hello@example.com','','Programmatic ads, voter targeting, persuasion audiences','Digital advertising, voter targeting, reporting','National',120000,'manual_live_seed',NOW()),
-      ('Liberty Field Ops','Liberty Field Ops','Field','active','PA','Harrisburg','https://example.com','hello@example.com','','Door-to-door canvassing, GOTV, voter contact','Field operations, canvassing, GOTV','Mid-Atlantic',64000,'manual_live_seed',NOW()),
-      ('Capitol Media Group','Capitol Media Group','Media Buying','watch','DC','Washington','https://example.com','hello@example.com','','TV, radio, streaming ad placement','Media buying, broadcast, streaming','National',175000,'manual_live_seed',NOW())
-  `);
-}
-
 /* --------------------------
    VENDOR INTELLIGENCE SCORING
 -------------------------- */
-router.get("/intelligence/scoring", async (_req, res) => {
+router.get("/intelligence/scoring", requireFirmContext, async (req, res) => {
   try {
-    await seedVendorsIfEmpty();
-
     const completedTasks = await pool.query(`
       SELECT
         id,
@@ -156,9 +122,10 @@ router.get("/intelligence/scoring", async (_req, res) => {
         metadata->>'vendor_action_id' AS vendor_action_id,
         updated_at
       FROM tasks
-      WHERE LOWER(COALESCE(status, '')) = 'complete'
+      WHERE firm_id = $1
+        AND LOWER(COALESCE(status, '')) = 'complete'
         AND metadata->>'vendor_action_id' IS NOT NULL
-    `);
+    `, [req.tenant.firmId]);
 
     const completedTaskByActionId = new Map(
       completedTasks.rows
@@ -348,8 +315,6 @@ router.get("/intelligence/scoring", async (_req, res) => {
 -------------------------- */
 router.get("/states", async (_req, res) => {
   try {
-    await seedVendorsIfEmpty();
-
     const { rows } = await pool.query(`
       SELECT DISTINCT state
       FROM vendors
@@ -371,8 +336,6 @@ router.get("/states", async (_req, res) => {
 -------------------------- */
 router.get("/dropdowns/categories", async (_req, res) => {
   try {
-    await seedVendorsIfEmpty();
-
     const { rows } = await pool.query(`
       SELECT DISTINCT category
       FROM vendors
@@ -390,8 +353,6 @@ router.get("/dropdowns/categories", async (_req, res) => {
 
 router.get("/dropdowns/statuses", async (_req, res) => {
   try {
-    await seedVendorsIfEmpty();
-
     const { rows } = await pool.query(`
       SELECT DISTINCT status
       FROM vendors
@@ -412,8 +373,6 @@ router.get("/dropdowns/statuses", async (_req, res) => {
 -------------------------- */
 router.get("/", async (req, res) => {
   try {
-    await seedVendorsIfEmpty();
-
     const {
       q = "",
       search = "",
@@ -530,7 +489,7 @@ router.get("/", async (req, res) => {
 -------------------------- */
 router.post("/import", requirePlatformOperator, async (_req, res) => {
   try {
-    await seedVendorsIfEmpty();
+    await ensureVendorsTable();
 
     res.json({
       ok: true,
@@ -546,8 +505,6 @@ router.post("/import", requirePlatformOperator, async (_req, res) => {
 -------------------------- */
 router.post("/intelligence/dispatch-alerts", requirePlatformOperator, async (_req, res) => {
   try {
-    await seedVendorsIfEmpty();
-
     const { publishRealtimeEvent } = await import("../lib/realtime.bus.js");
 
     const completedTasks = await pool.query(`

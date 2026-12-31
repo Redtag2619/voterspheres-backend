@@ -1,50 +1,6 @@
 import pool from "../config/database.js";
 import { configuredFederalElectionCycle } from "../utils/electionCycle.js";
 
-async function ensureCandidateProfilesColumns() {
-  await pool.query(`
-    CREATE TABLE IF NOT EXISTS candidate_profiles (
-      id SERIAL PRIMARY KEY,
-      candidate_id INTEGER UNIQUE REFERENCES candidates(id) ON DELETE CASCADE,
-      created_at TIMESTAMP DEFAULT NOW(),
-      updated_at TIMESTAMP DEFAULT NOW()
-    )
-  `);
-
-  await pool.query(`
-    ALTER TABLE candidate_profiles
-      ADD COLUMN IF NOT EXISTS campaign_website TEXT,
-      ADD COLUMN IF NOT EXISTS official_website TEXT,
-      ADD COLUMN IF NOT EXISTS office_address TEXT,
-      ADD COLUMN IF NOT EXISTS campaign_address TEXT,
-      ADD COLUMN IF NOT EXISTS phone TEXT,
-      ADD COLUMN IF NOT EXISTS email TEXT,
-      ADD COLUMN IF NOT EXISTS chief_of_staff_name TEXT,
-      ADD COLUMN IF NOT EXISTS campaign_manager_name TEXT,
-      ADD COLUMN IF NOT EXISTS finance_director_name TEXT,
-      ADD COLUMN IF NOT EXISTS political_director_name TEXT,
-      ADD COLUMN IF NOT EXISTS press_contact_name TEXT,
-      ADD COLUMN IF NOT EXISTS press_contact_email TEXT,
-      ADD COLUMN IF NOT EXISTS facebook_url TEXT,
-      ADD COLUMN IF NOT EXISTS x_url TEXT,
-      ADD COLUMN IF NOT EXISTS instagram_url TEXT,
-      ADD COLUMN IF NOT EXISTS youtube_url TEXT,
-      ADD COLUMN IF NOT EXISTS linkedin_url TEXT,
-      ADD COLUMN IF NOT EXISTS tiktok_url TEXT,
-      ADD COLUMN IF NOT EXISTS contact_source_url TEXT,
-      ADD COLUMN IF NOT EXISTS source_label TEXT DEFAULT 'campaign_site_live',
-      ADD COLUMN IF NOT EXISTS admin_locked BOOLEAN DEFAULT false,
-      ADD COLUMN IF NOT EXISTS locked_fields JSONB DEFAULT '{}'::jsonb,
-      ADD COLUMN IF NOT EXISTS contact_confidence NUMERIC DEFAULT 0,
-      ADD COLUMN IF NOT EXISTS scraped_pages JSONB DEFAULT '[]'::jsonb,
-      ADD COLUMN IF NOT EXISTS is_verified BOOLEAN DEFAULT false,
-      ADD COLUMN IF NOT EXISTS verified_by TEXT,
-      ADD COLUMN IF NOT EXISTS verified_at TIMESTAMP,
-      ADD COLUMN IF NOT EXISTS internal_notes TEXT,
-      ADD COLUMN IF NOT EXISTS last_scraped_at TIMESTAMP
-  `);
-}
-
 function normalizePage(value) {
   return Math.max(Number(value) || 1, 1);
 }
@@ -214,8 +170,6 @@ function candidateSelectSql() {
 }
 
 export async function fetchCandidates(query = {}) {
-  await ensureCandidateProfilesColumns();
-
   const page = normalizePage(query.page);
   const limit = normalizeLimit(query.limit);
   const offset = (page - 1) * limit;
@@ -258,8 +212,6 @@ export async function fetchCandidates(query = {}) {
 }
 
 export async function fetchCandidateById(id) {
-  await ensureCandidateProfilesColumns();
-
   const candidateSql = `
     SELECT
       ${candidateSelectSql()}
@@ -395,8 +347,6 @@ export async function fetchCandidateParties() {
 
 
 export async function getCandidateContactCoverage(filters = {}) {
-  await ensureCandidateProfilesColumns();
-
   const params = [];
   const where = [];
 
