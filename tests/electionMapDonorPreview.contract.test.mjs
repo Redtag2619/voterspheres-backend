@@ -61,14 +61,15 @@ test("pool contention times out and releases late connection",async()=>{
  resolve({release:()=>released++});await new Promise(r=>setImmediate(r));
  assert.equal(released,1);
 });
-test("authenticated finance route mount retained; standalone legacy network untouched",()=>{
+test("authenticated finance route mount retained; standalone network delegates bounded read",()=>{
  const read=p=>fs.readFileSync(new URL("../"+p,import.meta.url),"utf8");
  assert.match(read("index.js"),/app\.use\("\/api\/donors", requireAuth, donorsRoutes\)/);
  assert.match(read("middleware/subscriptionEntitlement.middleware.js"),/prefix: "\/donors", entitlement: "finance_intelligence"/);
  const route=read("routes/donors.routes.js");
  assert.match(route,/router\.get\("\/network\/map-preview",[\s\S]*?readMapDonorPreview\(pool, req\.query\)/);
  assert.match(route,/router\.get\("\/network",[\s\S]*?handleDonorNetwork\(req, res\)/);
- assert.match(route,/readMoneyImportCoverage\(pool,"donors"/);
+ assert.match(route,/readDonorNetwork\(pool, req\.query\)/);
+ assert.match(read("services/donorNetworkReadSR1332B.mjs"),/readMoneyImportCoverage\(client,"donors",scope\.cycle\)/);
 });
 test("benchmark rejects writes and invalid scope before importing dotenv or connecting",async()=>{
  const {spawnSync}=await import("node:child_process");

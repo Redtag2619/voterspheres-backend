@@ -1,5 +1,5 @@
 import { runResumableMoneyImports } from "../services/resumableMoneyImports.service.js";
-import { readMoneyImportCoverage } from "../services/moneyImportCoverage.js";
+import { readDonorNetwork } from "../services/donorNetworkReadSR1332B.mjs";
 import {financeElectionCycle} from "../utils/financeElectionCycle.js";
 import express from "express";
 import {readMapDonorPreview} from "../services/electionMapDonorPreview.mjs";
@@ -421,31 +421,11 @@ router.post("/refresh", requirePlatformOperator, async (req, res) => {
 });
 
 router.get("/network/public", async (req, res) => {
-  try {
-    // No synthetic donor seeding on page reads.
-
-    // Page reads never trigger provider imports.
-
-    return handleDonorNetwork(req, res);
-  } catch (error) {
-    res.status(error.statusCode || 500).json({
-      error: error.message || "Failed to load donor network",
-    });
-  }
+  return handleDonorNetwork(req, res);
 });
 
 router.get("/network", async (req, res) => {
-  try {
-    // No synthetic donor seeding on page reads.
-
-    // Page reads never trigger provider imports.
-
-    return handleDonorNetwork(req, res);
-  } catch (error) {
-    res.status(error.statusCode || 500).json({
-      error: error.message || "Failed to load donor network",
-    });
-  }
+  return handleDonorNetwork(req, res);
 });
 
 // Map preview is mounted behind the same authenticated finance entitlement.
@@ -466,175 +446,19 @@ router.get("/network/map-preview", async (req, res) => {
 });
 
 async function handleDonorNetwork(req, res) {
-  const {
-    state = "",
-    search = "",
-    candidate_id = "",
-    limit = 250,
-  } = req.query;
-
-  const safeLimit = Math.max(
-    1,
-    Math.min(Number(limit) || 250, 500)
-  );
-
-  const values = [
-    text(state),
-    text(search),
-    text(candidate_id),
-    financeElectionCycle(req.query.cycle),
-    safeLimit,
-  ];
-
-  const whereSql = `
-    WHERE
-      cycle = $4
-      AND ($1 = '' OR COALESCE(state,'') = $1)
-
-      AND (
-        $2 = ''
-        OR COALESCE(donor_name,'') ILIKE '%' || $2 || '%'
-        OR COALESCE(donor_type,'') ILIKE '%' || $2 || '%'
-        OR COALESCE(state,'') ILIKE '%' || $2 || '%'
-        OR COALESCE(candidate_name,'') ILIKE '%' || $2 || '%'
-        OR COALESCE(committee_name,'') ILIKE '%' || $2 || '%'
-        OR COALESCE(occupation,'') ILIKE '%' || $2 || '%'
-        OR COALESCE(employer,'') ILIKE '%' || $2 || '%'
-        OR COALESCE(city,'') ILIKE '%' || $2 || '%'
-        OR COALESCE(postal_code,'') ILIKE '%' || $2 || '%'
-      )
-
-      AND (
-        $3 = ''
-        OR COALESCE(candidate_id,'') = $3
-      )
-  `;
-
-  const result = await pool.query(
-    `
-    SELECT
-      id,
-      donor_name,
-      name,
-      donor_type,
-      state,
-      amount,
-      relationship_strength,
-      candidate_id,
-      candidate_name,
-      committee_name,
-      committee_id,
-      occupation,
-      employer,
-      city,
-      source,
-      source_updated_at,
-
-      website_url,
-      linkedin_url,
-      x_url,
-      facebook_url,
-      phone,
-      address_line1,
-      address_line2,
-      postal_code,
-
-      contact_source,
-      contact_verified,
-      contribution_count
-
-    FROM donors_read
-    ${whereSql}
-    ORDER BY amount DESC
-    LIMIT $5
-  `,
-    values
-  );
-
-  const summaryResult = await pool.query(
-    `
-    SELECT
-      COUNT(*)::int AS total_donors,
-      COALESCE(SUM(amount),0)::numeric AS total_amount
-    FROM donors_read
-    ${whereSql}
-  `,
-    values.slice(0, 4)
-  );
-
-  const stateBreakdownResult = await pool.query(
-    `
-    SELECT
-      state,
-      COUNT(*)::int AS donor_count,
-      COALESCE(SUM(amount),0)::numeric AS total_amount
-    FROM donors_read
-    ${whereSql}
-    GROUP BY state
-    ORDER BY total_amount DESC
-    LIMIT 50
-  `,
-    values.slice(0, 4)
-  );
-
-  const committeeBreakdownResult = await pool.query(
-    `
-    SELECT
-      committee_id,
-      committee_name,
-      COUNT(*)::int AS donor_count,
-      COALESCE(SUM(amount),0)::numeric AS total_amount
-    FROM donors_read
-    ${whereSql}
-    GROUP BY committee_id, committee_name
-    ORDER BY total_amount DESC
-    LIMIT 25
-  `,
-    values.slice(0, 4)
-  );
-
-  res.json({
-    cycle: financeElectionCycle(req.query.cycle),
-    coverage: "Published FEC disclosure scopes or legacy snapshot; inspect import_coverage for scope and progress.",
-    import_coverage: await readMoneyImportCoverage(pool,"donors",financeElectionCycle(req.query.cycle)),
-    results: result.rows.map((row) => ({
-      ...row,
-      amount: Number(row.amount || 0),
-      contribution_count: Number(
-        row.contribution_count || 1
-      ),
-    })),
-
-    summary: {
-      total_donors:
-        Number(
-          summaryResult.rows?.[0]?.total_donors || 0
-        ),
-      total_amount:
-        Number(
-          summaryResult.rows?.[0]?.total_amount || 0
-        ),
-    },
-
-    stateBreakdown: stateBreakdownResult.rows.map(
-      (row) => ({
-        ...row,
-        total_amount: Number(
-          row.total_amount || 0
-        ),
-      })
-    ),
-
-    committeeBreakdown:
-      committeeBreakdownResult.rows.map((row) => ({
-        ...row,
-        total_amount: Number(
-          row.total_amount || 0
-        ),
-      })),
-
-    _demo: false,
-  });
+  res.set("Cache-Control", "no-store");
+  try {
+    return res.json(await readDonorNetwork(pool, req.query));
+  } catch (error) {
+    const invalid = error.statusCode === 400;
+    return res.status(invalid ? 400 : 503).json({
+      ok: false,
+      code: invalid ? "INVALID_DONOR_NETWORK_SCOPE" :
+        error.code === "DONOR_NETWORK_TIMEOUT" ? "DONOR_NETWORK_TIMEOUT" : "DONOR_NETWORK_UNAVAILABLE",
+      error: invalid ? "A valid election cycle and donor filter are required." :
+        "Stored donor data could not be loaded. Please retry.",
+    });
+  }
 }
 
 export default router;
